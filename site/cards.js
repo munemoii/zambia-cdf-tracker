@@ -2381,13 +2381,13 @@ window.CDF_CARDS = {
    "neverStarted": 1
   },
   "published": {
-   "named": 39,
+   "named": 60,
    "completed": 22,
    "inProgress": 7,
-   "approved": 10,
+   "approved": 31,
    "stalled": 0,
    "notStated": 0,
-   "held": 0
+   "held": 6
   },
   "publishers": [
    "Nsama Town Council"

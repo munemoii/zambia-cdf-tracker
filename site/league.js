@@ -2,8 +2,8 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4394,
-  "attributed": 4185,
+  "totalProjects": 4415,
+  "attributed": 4206,
   "unattributed": 209,
   "councils": 113,
   "councilCompleted": 968
@@ -780,23 +780,6 @@ window.CDF_LEAGUE = {
    "rank": 42
   },
   {
-   "council": "Nsama Town Council",
-   "named": 39,
-   "completed": 22,
-   "statusPct": 100,
-   "yearPct": 59,
-   "amountPct": 74,
-   "composite": 77.7,
-   "latest": "2024-12-16",
-   "constituencies": [
-    {
-     "name": "Chimbamilonga",
-     "slug": "chimbamilonga"
-    }
-   ],
-   "rank": 43
-  },
-  {
    "council": "Solwezi Municipal Council",
    "named": 27,
    "completed": 3,
@@ -811,7 +794,7 @@ window.CDF_LEAGUE = {
      "slug": "solwezi-central"
     }
    ],
-   "rank": 44
+   "rank": 43
   },
   {
    "council": "Kaoma Town Council",
@@ -828,7 +811,7 @@ window.CDF_LEAGUE = {
      "slug": "mangango"
     }
    ],
-   "rank": 45
+   "rank": 44
   },
   {
    "council": "Kafue Town Council",
@@ -845,7 +828,7 @@ window.CDF_LEAGUE = {
      "slug": "kafue"
     }
    ],
-   "rank": 46
+   "rank": 45
   },
   {
    "council": "Kazungula Town Council",
@@ -862,7 +845,7 @@ window.CDF_LEAGUE = {
      "slug": "katombola"
     }
    ],
-   "rank": 47
+   "rank": 46
   },
   {
    "council": "Mbala Municipal Council",
@@ -879,7 +862,7 @@ window.CDF_LEAGUE = {
      "slug": "mbala"
     }
    ],
-   "rank": 48
+   "rank": 47
   },
   {
    "council": "Chinsali Municipal Council",
@@ -896,7 +879,7 @@ window.CDF_LEAGUE = {
      "slug": "chinsali"
     }
    ],
-   "rank": 49
+   "rank": 48
   },
   {
    "council": "Chibombo Town Council",
@@ -917,7 +900,7 @@ window.CDF_LEAGUE = {
      "slug": "keembe"
     }
    ],
-   "rank": 50
+   "rank": 49
   },
   {
    "council": "Kabompo Town Council",
@@ -934,7 +917,7 @@ window.CDF_LEAGUE = {
      "slug": "kabompo"
     }
    ],
-   "rank": 51
+   "rank": 50
   },
   {
    "council": "Kalabo Town Council",
@@ -955,7 +938,7 @@ window.CDF_LEAGUE = {
      "slug": "liuwa"
     }
    ],
-   "rank": 52
+   "rank": 51
   },
   {
    "council": "Limulunga Town Council",
@@ -970,6 +953,23 @@ window.CDF_LEAGUE = {
     {
      "name": "Luena",
      "slug": "luena"
+    }
+   ],
+   "rank": 52
+  },
+  {
+   "council": "Nsama Town Council",
+   "named": 60,
+   "completed": 22,
+   "statusPct": 100,
+   "yearPct": 73,
+   "amountPct": 48,
+   "composite": 73.7,
+   "latest": "2026-02-23",
+   "constituencies": [
+    {
+     "name": "Chimbamilonga",
+     "slug": "chimbamilonga"
     }
    ],
    "rank": 53
