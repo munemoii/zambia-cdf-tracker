@@ -2,8 +2,8 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_DATA = {
   "meta": {
-    "snapshotDate": "26 November 2026",
-    "lastChecked": "26 November 2026"
+    "snapshotDate": "27 November 2026",
+    "lastChecked": "27 November 2026"
   },
   "years": [
     {
@@ -22470,7 +22470,7 @@ window.CDF_DATA = {
       {
         "name": "Southern",
         "province": "Southern",
-        "totalProjects": 721,
+        "totalProjects": 722,
         "fundingYears": {
           "2021": 2,
           "2022": 48,
@@ -24595,13 +24595,34 @@ window.CDF_DATA = {
           {
             "name": "Chirundu",
             "url": "constituencies/chirundu.html",
-            "count": 3,
+            "count": 4,
             "budgetM": 4.97,
             "statusCounts": {
-              "ongoing": 2,
-              "completed": 1
+              "completed": 2,
+              "ongoing": 2
             },
             "projects": [
+              {
+                "id": 4496,
+                "url": "projects/4496-construction-of-a-1x3-classroom-block-and-an-ablution-block-at-maunga-primary-school.html",
+                "name": "Construction of a 1x3 Classroom Block and an Ablution Block at Maunga Primary School",
+                "ward": "Ibbwemunyama",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Chirundu Town Council",
+                  "title": "CDF DELIVERS: NEW CLASSROOM BLOCK AND ABLUTION BLOCK COMPLETED AT MAUNGA PRIMARY SCHOOL",
+                  "url": "https://www.chirunducouncil.gov.zm/?p=5745",
+                  "date": "2026-11-11"
+                },
+                "fundingYear": null
+              },
               {
                 "id": 1345,
                 "url": "projects/1345-construction-of-a-two-storey-1x6-classroom-block-at-mandenga-primary-school.html",
@@ -78610,16 +78631,16 @@ window.CDF_DATA = {
       {
         "name": "Northern",
         "province": "Northern",
-        "totalProjects": 292,
+        "totalProjects": 289,
         "fundingYears": {
           "2021": 8,
           "2022": 65,
           "2023": 43,
           "2024": 28,
-          "2025": 56,
+          "2025": 53,
           "2026": 50
         },
-        "fundingYearKnown": 250,
+        "fundingYearKnown": 247,
         "constituencies": [
           {
             "name": "Chilubi",
@@ -78845,10 +78866,10 @@ window.CDF_DATA = {
           {
             "name": "Chimbamilonga",
             "url": "constituencies/chimbamilonga.html",
-            "count": 60,
+            "count": 57,
             "budgetM": 13.97,
             "statusCounts": {
-              "approved": 31,
+              "approved": 28,
               "completed": 22,
               "ongoing": 7
             },
@@ -78917,48 +78938,6 @@ window.CDF_DATA = {
                 "fundingYear": null
               },
               {
-                "id": 4474,
-                "url": "projects/4474-completion-of-mutundu-rural-health-centre.html",
-                "name": "Completion of Mutundu Rural Health Centre",
-                "ward": "Katwatwa",
-                "component": "community",
-                "category": "health",
-                "contractor": null,
-                "budgetM": null,
-                "status": "approved",
-                "completionPct": null,
-                "photo": null,
-                "note": null,
-                "source": {
-                  "publisher": "Nsama Town Council",
-                  "title": "Lists of Approved 2025 Community Projects for Chimbamilonga Constituency (stamped 10 Mar 2025, Council Secretary Raphael Kamanga; 9 projects, no amounts published)",
-                  "url": "https://www.nsamacouncil.gov.zm/wp-content/uploads/2025/04/2025-Approved-Chimbamilonga-Communty-Projects.pdf",
-                  "date": "2025-03-10"
-                },
-                "fundingYear": 2025
-              },
-              {
-                "id": 4475,
-                "url": "projects/4475-completion-of-mwando-rural-health-centre.html",
-                "name": "Completion of Mwando Rural Health Centre",
-                "ward": "Nsumbu",
-                "component": "community",
-                "category": "health",
-                "contractor": null,
-                "budgetM": null,
-                "status": "approved",
-                "completionPct": null,
-                "photo": null,
-                "note": null,
-                "source": {
-                  "publisher": "Nsama Town Council",
-                  "title": "Lists of Approved 2025 Community Projects for Chimbamilonga Constituency (stamped 10 Mar 2025, Council Secretary Raphael Kamanga; 9 projects, no amounts published)",
-                  "url": "https://www.nsamacouncil.gov.zm/wp-content/uploads/2025/04/2025-Approved-Chimbamilonga-Communty-Projects.pdf",
-                  "date": "2025-03-10"
-                },
-                "fundingYear": 2025
-              },
-              {
                 "id": 641,
                 "url": "projects/641-completion-of-nsama-guest-house.html",
                 "name": "Completion of Nsama Guest House",
@@ -79001,12 +78980,12 @@ window.CDF_DATA = {
                 "fundingYear": null
               },
               {
-                "id": 4490,
-                "url": "projects/4490-completion-of-a-1x2-crb-at-mupundu-school.html",
-                "name": "Completion of a 1x2 CRB at Mupundu School",
-                "ward": "Mululu",
+                "id": 4495,
+                "url": "projects/4495-completion-of-nsumbu-harbor-landing-jetty.html",
+                "name": "Completion of Nsumbu Harbor Landing Jetty",
+                "ward": "Nsumbu",
                 "component": "community",
-                "category": "education",
+                "category": "infrastructure",
                 "contractor": null,
                 "budgetM": null,
                 "status": "approved",
@@ -79015,11 +78994,11 @@ window.CDF_DATA = {
                 "note": null,
                 "source": {
                   "publisher": "Nsama Town Council",
-                  "title": "List of Approved 2026 CDF Community Projects for Chimbamilonga Constituency (stamped 23 Feb 2026; 18 projects, no amounts published)",
-                  "url": "https://www.nsamacouncil.gov.zm/wp-content/uploads/2026/02/List-of-Approved-2026-Community-projects-.pdf",
-                  "date": "2026-02-23"
+                  "title": "Lists of Approved 2025 Community Projects for Chimbamilonga Constituency (stamped 10 Mar 2025, Council Secretary Raphael Kamanga; 9 projects, no amounts published)",
+                  "url": "https://www.nsamacouncil.gov.zm/wp-content/uploads/2025/04/2025-Approved-Chimbamilonga-Communty-Projects.pdf",
+                  "date": "2025-03-10"
                 },
-                "fundingYear": 2026
+                "fundingYear": 2025
               },
               {
                 "id": 625,
@@ -79041,6 +79020,27 @@ window.CDF_DATA = {
                   "date": "2024-12-16"
                 },
                 "fundingYear": null
+              },
+              {
+                "id": 4490,
+                "url": "projects/4490-completion-of-a-1x3-crb-at-mupundu-school.html",
+                "name": "Completion of a 1x3 CRB at Mupundu School",
+                "ward": "Mululu",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Nsama Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects for Chimbamilonga Constituency (stamped 23 Feb 2026; 18 projects, no amounts published)",
+                  "url": "https://www.nsamacouncil.gov.zm/wp-content/uploads/2026/02/List-of-Approved-2026-Community-projects-.pdf",
+                  "date": "2026-02-23"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 643,
@@ -79482,48 +79482,6 @@ window.CDF_DATA = {
                   "date": "2024-12-16"
                 },
                 "fundingYear": null
-              },
-              {
-                "id": 4476,
-                "url": "projects/4476-construction-of-a-maternity-annex-at-chipundu-rural-health-centre.html",
-                "name": "Construction of a Maternity Annex at Chipundu Rural Health Centre",
-                "ward": "Nsumbu",
-                "component": "community",
-                "category": "health",
-                "contractor": null,
-                "budgetM": null,
-                "status": "approved",
-                "completionPct": null,
-                "photo": null,
-                "note": null,
-                "source": {
-                  "publisher": "Nsama Town Council",
-                  "title": "Lists of Approved 2025 Community Projects for Chimbamilonga Constituency (stamped 10 Mar 2025, Council Secretary Raphael Kamanga; 9 projects, no amounts published)",
-                  "url": "https://www.nsamacouncil.gov.zm/wp-content/uploads/2025/04/2025-Approved-Chimbamilonga-Communty-Projects.pdf",
-                  "date": "2025-03-10"
-                },
-                "fundingYear": 2025
-              },
-              {
-                "id": 4477,
-                "url": "projects/4477-construction-of-a-maternity-annex-at-kapesha-rural-health-centre.html",
-                "name": "Construction of a Maternity Annex at Kapesha Rural Health Centre",
-                "ward": "Nsumbu",
-                "component": "community",
-                "category": "health",
-                "contractor": null,
-                "budgetM": null,
-                "status": "approved",
-                "completionPct": null,
-                "photo": null,
-                "note": null,
-                "source": {
-                  "publisher": "Nsama Town Council",
-                  "title": "Lists of Approved 2025 Community Projects for Chimbamilonga Constituency (stamped 10 Mar 2025, Council Secretary Raphael Kamanga; 9 projects, no amounts published)",
-                  "url": "https://www.nsamacouncil.gov.zm/wp-content/uploads/2025/04/2025-Approved-Chimbamilonga-Communty-Projects.pdf",
-                  "date": "2025-03-10"
-                },
-                "fundingYear": 2025
               },
               {
                 "id": 4493,
@@ -100629,17 +100587,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4415,
+    "totalProjects": 4413,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
       "2022": 539,
       "2023": 480,
       "2024": 694,
-      "2025": 1184,
+      "2025": 1181,
       "2026": 619
     },
-    "fundingYearKnown": 3529
+    "fundingYearKnown": 3526
   },
   "people": {
     "bursaries": [
@@ -100758,12 +100716,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Northern",
-        "tracked": 292,
+        "tracked": 289,
         "completed": 77,
         "underway": 39,
-        "approved": 173,
+        "approved": 170,
         "other": 3,
-        "completedPct": 26.4,
+        "completedPct": 26.6,
         "ruralPct": 77.7,
         "urbanPct": 22.3
       },
@@ -100780,12 +100738,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Southern",
-        "tracked": 721,
-        "completed": 218,
+        "tracked": 722,
+        "completed": 219,
         "underway": 38,
         "approved": 463,
         "other": 2,
-        "completedPct": 30.2,
+        "completedPct": 30.3,
         "ruralPct": 74.3,
         "urbanPct": 25.7
       },
@@ -100885,9 +100843,9 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3097,
-        "completed": 889,
-        "pct": 28.7
+        "projects": 3095,
+        "completed": 890,
+        "pct": 28.8
       },
       {
         "label": "Urban provinces",
@@ -100914,23 +100872,23 @@ window.CDF_DATA = {
       },
       {
         "cat": "Water & sanitation",
-        "ruralN": 823,
+        "ruralN": 824,
         "urbanN": 183,
         "ruralPct": 26.6,
         "urbanPct": 21.1
       },
       {
         "cat": "Other community works",
-        "ruralN": 532,
+        "ruralN": 533,
         "urbanN": 180,
         "ruralPct": 17.2,
         "urbanPct": 20.8
       },
       {
         "cat": "Health",
-        "ruralN": 559,
+        "ruralN": 555,
         "urbanN": 143,
-        "ruralPct": 18.0,
+        "ruralPct": 17.9,
         "urbanPct": 16.5
       },
       {
@@ -100950,10 +100908,10 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4415,
+    "total": 4413,
     "statuses": {
-      "approved": 2958,
-      "completed": 1090,
+      "approved": 2955,
+      "completed": 1091,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 308,
