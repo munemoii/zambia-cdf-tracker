@@ -84874,7 +84874,7 @@ window.CDF_DATA = {
       {
         "name": "Luapula",
         "province": "Luapula",
-        "totalProjects": 263,
+        "totalProjects": 264,
         "fundingYears": {
           "2022": 58,
           "2023": 9,
@@ -85634,11 +85634,11 @@ window.CDF_DATA = {
           {
             "name": "Chiengi",
             "url": "constituencies/chiengi.html",
-            "count": 29,
+            "count": 30,
             "budgetM": 26.0,
             "statusCounts": {
               "approved": 17,
-              "completed": 12
+              "completed": 13
             },
             "projects": [
               {
@@ -85869,6 +85869,27 @@ window.CDF_DATA = {
                   "title": "Government commissions and hands over various CDF projects in Chienge District worth K7,362,541.01",
                   "url": "https://www.chiengecouncil.gov.zm/?p=4398",
                   "date": "2025-12-09"
+                },
+                "fundingYear": null
+              },
+              {
+                "id": 4497,
+                "url": "projects/4497-construction-of-a-1x3-classroom-block-at-mulolwa-community-school.html",
+                "name": "Construction of a 1x3 Classroom Block at Mulolwa Community School",
+                "ward": null,
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-27 (Daily Blitz): Chienge Town Council's article 'CDF AN EMERGENCY RESPONSE TO A CRY FOR BASIC LEARNING INFRASTRUCTURE FOR MULOLWA COMMUNITY', read in full by the coordinator, states that Mulolwa Community School received funding from the Constituency Development Fund (CDF) for developmental projects including the construction of a 1 by 3 classroom block, and refers to 'the newly completed 1x3 classroom block' visited by the MP, the CDF Committee and council officers. The article states no amount, no ward and no funding year, so none is published. Previously held (luapula/held.csv) on a single RCV radio report under the broader name 'Construction of Mulolwa Community School'; landed at the proved scope only.",
+                "source": {
+                  "publisher": "Chienge Town Council",
+                  "title": "CDF an Emergency Response to a Cry for Basic Learning Infrastructure for Mulolwa Community (council article, News Updates listing dated 8 Dec 2025)",
+                  "url": "https://chiengecouncil.gov.zm/?p=4246",
+                  "date": "2025-12-08"
                 },
                 "fundingYear": null
               },
@@ -100587,7 +100608,7 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4413,
+    "totalProjects": 4414,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
@@ -100683,12 +100704,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Luapula",
-        "tracked": 263,
-        "completed": 138,
+        "tracked": 264,
+        "completed": 139,
         "underway": 31,
         "approved": 94,
         "other": 0,
-        "completedPct": 52.5,
+        "completedPct": 52.7,
         "ruralPct": 84.9,
         "urbanPct": 15.1
       },
@@ -100843,8 +100864,8 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3095,
-        "completed": 890,
+        "projects": 3096,
+        "completed": 891,
         "pct": 28.8
       },
       {
@@ -100865,9 +100886,9 @@ window.CDF_DATA = {
     "typeMix": [
       {
         "cat": "Education",
-        "ruralN": 945,
+        "ruralN": 946,
         "urbanN": 189,
-        "ruralPct": 30.5,
+        "ruralPct": 30.6,
         "urbanPct": 21.8
       },
       {
@@ -100908,10 +100929,10 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4413,
+    "total": 4414,
     "statuses": {
       "approved": 2955,
-      "completed": 1091,
+      "completed": 1092,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 308,

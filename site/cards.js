@@ -1371,13 +1371,13 @@ window.CDF_CARDS = {
    "neverStarted": 3
   },
   "published": {
-   "named": 29,
-   "completed": 12,
+   "named": 30,
+   "completed": 13,
    "inProgress": 0,
    "approved": 17,
    "stalled": 0,
    "notStated": 0,
-   "held": 53
+   "held": 52
   },
   "publishers": [
    "Chienge Town Council (Ministry of Local Government and Rural Development, Provincial Local Government Officer)",

@@ -2,11 +2,11 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4413,
-  "attributed": 4204,
+  "totalProjects": 4414,
+  "attributed": 4205,
   "unattributed": 209,
   "councils": 113,
-  "councilCompleted": 969
+  "councilCompleted": 970
  },
  "councils": [
   {
@@ -640,23 +640,6 @@ window.CDF_LEAGUE = {
    "rank": 34
   },
   {
-   "council": "Chienge Town Council",
-   "named": 29,
-   "completed": 12,
-   "statusPct": 100,
-   "yearPct": 59,
-   "amountPct": 90,
-   "composite": 83.0,
-   "latest": "2026-05-27",
-   "constituencies": [
-    {
-     "name": "Chiengi",
-     "slug": "chiengi"
-    }
-   ],
-   "rank": 35
-  },
-  {
    "council": "Lumezi Town Council",
    "named": 39,
    "completed": 4,
@@ -671,7 +654,7 @@ window.CDF_LEAGUE = {
      "slug": "lumezi"
     }
    ],
-   "rank": 36
+   "rank": 35
   },
   {
    "council": "Lukulu Town Council",
@@ -686,6 +669,23 @@ window.CDF_LEAGUE = {
     {
      "name": "Lukulu East",
      "slug": "lukulu-east"
+    }
+   ],
+   "rank": 36
+  },
+  {
+   "council": "Chienge Town Council",
+   "named": 30,
+   "completed": 13,
+   "statusPct": 100,
+   "yearPct": 57,
+   "amountPct": 87,
+   "composite": 81.3,
+   "latest": "2026-05-27",
+   "constituencies": [
+    {
+     "name": "Chiengi",
+     "slug": "chiengi"
     }
    ],
    "rank": 37
