@@ -154,6 +154,14 @@ window.CDF_DATA = {
   ],
   "news": [
     {
+      "date": "28 November 2026",
+      "source": "Ministry of Water Development and Sanitation — official Facebook post",
+      "title": "Government proposes buying drilling rigs through CDF: only 4 of the Ministry's 11 rigs are working",
+      "text": "The Government has called on Members of Parliament to support increased investment in water drilling equipment through the Constituency Development Fund, the Ministry of Water Development and Sanitation announced on Saturday 28 November 2026.\n\nSpeaking at an engagement with MPs on challenges affecting the water sector, the Minister — who is not named in the Ministry's post — said inadequate drilling capacity continues to constrain the expansion of water supply, particularly in rural and underserved communities. The Ministry currently has 11 drilling rigs serving Zambia's 10 provinces, but only four are functional, while seven are non-functional.\n\nThe proposal is for the progressive acquisition of drilling rigs through CDF, with a long-term ambition of strengthening drilling capacity at constituency level. Where resources are insufficient, neighbouring constituencies could jointly procure and share equipment. The Minister also urged MPs to consider allocating a specific proportion of CDF towards Water Supply, Sanitation and Hygiene (WASH) interventions, with particular attention to sanitation. No proportion, amount or rig price is stated in the post, and the Government says it is still collecting data on villages without boreholes or piped water schemes to guide where new infrastructure or rehabilitation is prioritised.\n\nThe same post puts the utilities' position in figures: producing 1,000 litres of water costs approximately K19, compared with a tariff of about K7.90 for the same quantity.\n\nWhy it matters here: this is a direction set for future CDF spending, not money released or a project approved — no constituency's record changes on the strength of it, and no tracker figure moves. What it puts on the record is a named ministry asking, in public, for CDF to carry a national equipment gap — 7 of its 11 drilling rigs out of service — and for a dedicated WASH share of constituency allocations. Whether that share appears will be visible in the 2027 CDF project lists councils publish.",
+      "url": "https://www.facebook.com/ministryofwaterzambia/posts/pfbid02NdB23bPbq2ukwgBPZeZyfTDRvYHk5JzMsu2AcNgPvSaJ6xfo4yQ5Dn25rK4eXLzyl",
+      "page": "developments/government-proposes-buying-drilling-rigs-through-cdf-only-4-of-the-ministry-s-11-rigs-are-working.html"
+    },
+    {
       "date": "22 November 2026",
       "source": "ZNBC Today",
       "title": "Mafinga recovers K2.1 million in CDF loan repayments",
