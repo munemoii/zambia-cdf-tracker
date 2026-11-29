@@ -7416,7 +7416,7 @@ window.CDF_DATA = {
                 "status": "approved",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": "Source self-conflict, stated plainly (Blitz Confirm 2026-11-29, first-hand re-read of source 211): the Chasefu District Community Projects CDF 2022 approved list conflicts with itself on this project's hospital name. Its Project Description column (row 14) reads 'Construction of 1 Mortuary, 1 Mourner's Shelter and 1 Water Borne Toilet at Chasefu Mini Hospital', while its Project Site/Location column for the same row reads 'Emusa Minihospital, Luwerezi Ward'. This row follows the site/location column (Emusa Mini Hospital, Luwerezi ward); the description column's 'Chasefu Mini Hospital' wording is the same source's own alternative wording, not a separate project. Neither wording is hidden and the conflict is not treated as settled until the council itself corrects its list.",
                 "source": {
                   "publisher": "Chasefu Town Council (Ministry of Local Government and Rural Development heading)",
                   "title": "Chasefu District Community Projects CDF 2022 (approved community projects PDF)",
