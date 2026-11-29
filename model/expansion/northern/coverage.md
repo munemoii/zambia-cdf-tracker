@@ -138,6 +138,48 @@ reason. Nothing in `held.csv` should go live without review.
   total made up of separately priced building/solar/equipment/incinerator
   components; ward not published).
 
+- **ADDENDUM — verdict hunt decided and reconciled (landed 2026-11-03/04;
+  re-verified row-by-row and annotated 2026-11-29 under Caleb's ruling of
+  2026-11-29).** The section above predates the verdict documents. Lunte's
+  position is now:
+  - **2025 batch — APPROVED (source 654).** The council's published pack
+    "2025 CDF Community Projects — Version 1" carries the Northern Province
+    PLGO approval letters (signed Alfred Nyambose): Notification of Approval
+    05/03/2025 — 11 community projects K18,567,119.77 + 1 disaster project
+    K919,367.35 — and the 3 Apr 2025 conveyance (Ref MLGRD/NP/64/5/14) —
+    5 community projects K5,519,397.30. The attached table names exactly
+    16 community rows + 1 disaster row; the counts match (11 + 5 = 16).
+    Reconciliation of the table, name by name: 11 rows landed as approved
+    FY2025 (DB 3846–3855 community + DB 3856 disaster, source 654);
+    4 rows were already live as completed and were NOT double-entered
+    (DB 2689 Lubala River crossing point, DB 2690 Kaonda Village water
+    scheme, DB 2691 Kafuna Primary School water scheme — source 507;
+    DB 1808 two banana boats — source 143); 2 rows (table rows 5 and 15)
+    are funding-variation entries, not distinct projects — held in
+    held.csv as considered, not rowed.
+  - **2022 batch — APPROVED (source 655), with a self-conflict in the
+    source, stated plainly per Caleb's self-conflict rule (2026-11-22;
+    applied to Lunte 2026-11-29).** The Ministry's own approval pack does
+    not agree with itself: the ministerial approval letter
+    (Ref MLGRD/101/22/103, 29 August 2022) and its Notification of
+    Approval NOR/07/LUNT/103 state that **19** recommended community
+    projects were approved, totalling **K12,716,550.00**; the table
+    attached to the same pack ("2022 CDF Community Project") names
+    **37** projects. Both figures stand on the record because the
+    Ministry has not corrected either one; neither is suppressed or
+    merged. The tracker lists the 37 projects named in the attached
+    table, each as an approved FY2022 project (DB 3857–3893, source 655;
+    the table published no per-project amounts, so none are shown). The
+    same statement is recorded in the note on source 655 in cdf.db.
+  - **Still held for Lunte (5 rows in held.csv), none settled by these
+    packs:** the Moseni Basilio maternity annex completion (news-only
+    completion claim; the official lists place the annex under the 2024
+    allocation without stating completion); the two 2025 variation
+    entries above (not projects); the FY2023 Mutelya 1x2 CRB Phase 2
+    (possible duplicate of live DB 3873 — Caleb's ruling still needed);
+    the FY2023 Mukupa Kaoma strong room (already live as DB 3887 under
+    the 2022 pack — held only as the duplicate record, not double-entered).
+
 ### Lupososhi (Lupososhi Town Council) — 0 main, 0 held
 - **Nothing findable.** Lupososhi is a separate district/council
   (lupososhicouncil.gov.zm); its website carries CDF contact lines and an IDP
