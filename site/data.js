@@ -22478,16 +22478,16 @@ window.CDF_DATA = {
       {
         "name": "Southern",
         "province": "Southern",
-        "totalProjects": 722,
+        "totalProjects": 746,
         "fundingYears": {
           "2021": 2,
           "2022": 48,
           "2023": 53,
           "2024": 135,
           "2025": 219,
-          "2026": 113
+          "2026": 137
         },
-        "fundingYearKnown": 570,
+        "fundingYearKnown": 594,
         "constituencies": [
           {
             "name": "Bweengwa",
@@ -24162,10 +24162,11 @@ window.CDF_DATA = {
           {
             "name": "Chikankata",
             "url": "constituencies/chikankata.html",
-            "count": 20,
+            "count": 44,
             "budgetM": 10.09,
             "statusCounts": {
               "completed": 19,
+              "approved": 24,
               "ongoing": 1
             },
             "projects": [
@@ -24317,6 +24318,27 @@ window.CDF_DATA = {
                 "fundingYear": null
               },
               {
+                "id": 4501,
+                "url": "projects/4501-35km-feeder-road-rehabilitation.html",
+                "name": "35km Feeder Road Rehabilitation",
+                "ward": "All Wards",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
                 "id": 1335,
                 "url": "projects/1335-boarding-facility-at-chikani-secondary-school-2-dormitories-and-2-ablution-blocks.html",
                 "name": "Boarding Facility at Chikani Secondary School (2 Dormitories and 2 Ablution Blocks)",
@@ -24336,6 +24358,90 @@ window.CDF_DATA = {
                   "date": null
                 },
                 "fundingYear": null
+              },
+              {
+                "id": 4505,
+                "url": "projects/4505-completion-of-the-construction-of-a-1x2-semi-detached-housing-unit-for-the-police-post-at-mabwetuba-police-post.html",
+                "name": "Completion of the Construction of a 1x2 Semi-detached Housing Unit for the Police Post at Mabwetuba Police Post",
+                "ward": "Mabwetuba",
+                "component": "community",
+                "category": "security",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4504,
+                "url": "projects/4504-completion-of-the-construction-of-the-skills-centre-administration-block-and-1x2-crb-workshop.html",
+                "name": "Completion of the Construction of the Skills Centre (Administration Block and 1x2 CRB Workshop)",
+                "ward": "Upper Kaleya",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4512,
+                "url": "projects/4512-connection-of-school-to-power-grid-at-turnpike-community-school.html",
+                "name": "Connection of School to Power Grid at Turnpike Community School",
+                "ward": "Turnpike",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4520,
+                "url": "projects/4520-construction-of-3-water-schemes-with-associated-works-at-halwanza-hakwele-and-john-ngandu-villages.html",
+                "name": "Construction of 3 Water Schemes with Associated Works at Halwanza, Hakwele and John Ngandu Villages",
+                "ward": "Munyomezyi",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 1334,
@@ -24359,6 +24465,48 @@ window.CDF_DATA = {
                 "fundingYear": null
               },
               {
+                "id": 4521,
+                "url": "projects/4521-construction-of-water-schemes-with-associated-works-at-wamba-village.html",
+                "name": "Construction of Water Schemes with Associated Works at Wamba Village",
+                "ward": "Musaya",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4524,
+                "url": "projects/4524-construction-of-a-1x2-semi-detached-housing-unit-at-upper-kaleya-community-school.html",
+                "name": "Construction of a 1x2 Semi-detached Housing Unit at Upper Kaleya Community School",
+                "ward": "Upper Kaleya",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
                 "id": 2927,
                 "url": "projects/2927-construction-of-a-1x3-classroom-block-at-nansenga-primary-school.html",
                 "name": "Construction of a 1x3 Classroom Block at Nansenga Primary School",
@@ -24378,6 +24526,342 @@ window.CDF_DATA = {
                   "date": null
                 },
                 "fundingYear": null
+              },
+              {
+                "id": 4516,
+                "url": "projects/4516-construction-of-a-1x3-classroom-block-with-60-double-sitter-desks-at-chitete-community-school.html",
+                "name": "Construction of a 1x3 Classroom Block with 60 Double Sitter Desks at Chitete Community School",
+                "ward": "Chitete",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4517,
+                "url": "projects/4517-construction-of-a-1x3-classroom-block-with-60-double-sitter-desks-at-kaabo-secondary-school.html",
+                "name": "Construction of a 1x3 Classroom Block with 60 Double Sitter Desks at Kaabo Secondary School",
+                "ward": "Kasengo",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4515,
+                "url": "projects/4515-construction-of-a-1x3-classroom-block-with-60-double-sitter-desks-at-lwaala-community-school.html",
+                "name": "Construction of a 1x3 Classroom Block with 60 Double Sitter Desks at Lwaala Community School",
+                "ward": "Chikombola",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4518,
+                "url": "projects/4518-construction-of-a-1x3-science-laboratory-with-associated-works-at-nadezwe-secondary-school.html",
+                "name": "Construction of a 1x3 Science Laboratory with Associated Works at Nadezwe Secondary School",
+                "ward": "Mabwetuba",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4513,
+                "url": "projects/4513-construction-of-a-maize-shed-at-chakanza-community.html",
+                "name": "Construction of a Maize Shed at Chakanza Community",
+                "ward": "Chakanza",
+                "component": "community",
+                "category": "infrastructure",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4514,
+                "url": "projects/4514-construction-of-a-maternity-annex-at-simwambwa-rural-health-post.html",
+                "name": "Construction of a Maternity Annex at Simwambwa Rural Health Post",
+                "ward": "Chikani",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4522,
+                "url": "projects/4522-construction-of-a-maternity-annex-with-associated-works-at-cheeba-rural-health-post.html",
+                "name": "Construction of a Maternity Annex with Associated Works at Cheeba Rural Health Post",
+                "ward": "Namalundu",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4519,
+                "url": "projects/4519-construction-of-a-rural-health-post-with-associated-works-at-mukwela-rural-health-post.html",
+                "name": "Construction of a Rural Health Post with Associated Works at Mukwela Rural Health Post",
+                "ward": "Malala",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4508,
+                "url": "projects/4508-construction-of-a-water-reticulation-system-incinerator-and-procurement-of-assorted-medical-equipment-at-manyonyo-rural-health-post.html",
+                "name": "Construction of a Water Reticulation System, Incinerator and Procurement of Assorted Medical Equipment at Manyonyo Rural Health Post",
+                "ward": "Kasengo",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4506,
+                "url": "projects/4506-construction-of-an-incinerator-and-procurement-of-assorted-medical-equipment-at-nanduba-rural-health-post.html",
+                "name": "Construction of an Incinerator and Procurement of Assorted Medical Equipment at Nanduba Rural Health Post",
+                "ward": "Turnpike",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4523,
+                "url": "projects/4523-construction-of-an-outreach-health-post-at-lusita-rural-health-post.html",
+                "name": "Construction of an Outreach Health Post at Lusita Rural Health Post",
+                "ward": "Nzingu",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4509,
+                "url": "projects/4509-drilling-of-borehole-with-associated-connections-at-nankenya-primary-school.html",
+                "name": "Drilling of Borehole with Associated Connections at Nankenya Primary School",
+                "ward": "Chakanza",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4511,
+                "url": "projects/4511-erection-of-a-wire-fence-for-the-completion-of-a-1x3-crb-special-needs-school-at-nansenga-primary-school.html",
+                "name": "Erection of a Wire Fence for the Completion of a 1x3 CRB Special Needs School at Nansenga Primary School",
+                "ward": "Nansenga",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4510,
+                "url": "projects/4510-improvement-of-water-reticulation-system-at-chilileka-primary-school.html",
+                "name": "Improvement of Water Reticulation System at Chilileka Primary School",
+                "ward": "Musaya",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4502,
+                "url": "projects/4502-insurance-and-maintenance-of-cdf-earth-moving-equipment.html",
+                "name": "Insurance and Maintenance of CDF Earth Moving Equipment",
+                "ward": "All Wards",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4503,
+                "url": "projects/4503-insurance-and-maintenance-of-cdf-monitoring-vehicle.html",
+                "name": "Insurance and Maintenance of CDF Monitoring Vehicle",
+                "ward": "All Wards",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 1343,
@@ -24468,6 +24952,27 @@ window.CDF_DATA = {
                   "date": null
                 },
                 "fundingYear": null
+              },
+              {
+                "id": 4507,
+                "url": "projects/4507-procurement-of-assorted-medical-equipment-for-the-mini-theatre-mortuary-and-radiology-at-nansenga-rural-health-centre.html",
+                "name": "Procurement of Assorted Medical Equipment for the Mini Theatre, Mortuary and Radiology at Nansenga Rural Health Centre",
+                "ward": "Nansenga",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): named on Chikankata Town Council's published 'List of Approved 2026 CDF Community Projects - Chikankata Constituency' (council Facebook post, 15 Jan 2026; council-stamped list read in full firsthand). The list publishes no amounts, so none is carried.",
+                "source": {
+                  "publisher": "Chikankata Town Council",
+                  "title": "List of Approved 2026 CDF Community Projects - Chikankata Constituency (council Facebook post, 15 Jan 2026; council-stamped list images; 24 projects; no amounts published)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ho9hmA6rVJfgmo1wGhzEc5UN9RshogbSTbc1E6z8vn6ywGjKR15eQJLYYVMeej7Ql&id=100068922621163",
+                  "date": "2026-01-15"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 1484,
@@ -78639,16 +79144,16 @@ window.CDF_DATA = {
       {
         "name": "Northern",
         "province": "Northern",
-        "totalProjects": 289,
+        "totalProjects": 292,
         "fundingYears": {
           "2021": 8,
           "2022": 65,
           "2023": 43,
           "2024": 28,
-          "2025": 53,
+          "2025": 56,
           "2026": 50
         },
-        "fundingYearKnown": 247,
+        "fundingYearKnown": 250,
         "constituencies": [
           {
             "name": "Chilubi",
@@ -80783,12 +81288,12 @@ window.CDF_DATA = {
           {
             "name": "Lubansenshi",
             "url": "constituencies/lubansenshi.html",
-            "count": 14,
-            "budgetM": 0.25,
+            "count": 17,
+            "budgetM": 2.05,
             "statusCounts": {
               "approved": 12,
-              "completed": 1,
-              "ongoing": 1
+              "completed": 3,
+              "ongoing": 2
             },
             "projects": [
               {
@@ -80853,6 +81358,27 @@ window.CDF_DATA = {
                   "date": null
                 },
                 "fundingYear": null
+              },
+              {
+                "id": 4500,
+                "url": "projects/4500-construction-of-a-bus-station-phase-2.html",
+                "name": "Construction of a Bus Station (Phase 2)",
+                "ward": "Katopola",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 1.8,
+                "status": "ongoing",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): Luwingu Town Council's website reports the district's first-ever modern bus terminal, built with CDF, as a three-phased project 'currently at Phase Two', with K1.8 million budgeted for the completion of that stage (council News Updates, sources 136/137). Phase 1 is already live as 'Construction of a Modern Bus Terminus (Phase 1)' (ongoing) and Phase 3 as a 2026 approved row; this row is the 2025 Phase 2 stage named on the council's projects list. A Phase 3 completion tender followed in 2026, so the project is plainly not completed. The budget carried is the council's stated Phase Two stage budget, not a total project cost. The held 2024 'Modern Bus Station (Phase 1)' row duplicates the already-live Phase 1 record; its held copy is closed.",
+                "source": {
+                  "publisher": "Luwingu Town Council",
+                  "title": "Luwingu Council Kick Starts Construction Works of First Ever Modern Bus Terminus",
+                  "url": "https://www.luwingucouncil.gov.zm/?p=1914",
+                  "date": null
+                },
+                "fundingYear": 2025
               },
               {
                 "id": 2693,
@@ -80979,6 +81505,48 @@ window.CDF_DATA = {
                   "date": "2026-04-02"
                 },
                 "fundingYear": 2026
+              },
+              {
+                "id": 4498,
+                "url": "projects/4498-procurement-of-motor-grader.html",
+                "name": "Procurement of Motor Grader",
+                "ward": "All Wards",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": null,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): Luwingu Town Council's Facebook handover post of 18 Feb 2026 (read in full firsthand) states that a grader, roller compactor and excavator 'procured using the 2025 Constituency Development Fund (CDF)' were handed over at Kapashi ground, the machinery 'procured in December last year' and worth K10.5 million in total for the three machines. The post names the council, not the constituency; attribution to Lubansenshi rests on the council's own published CDF projects list 2022-2025, which carries exactly this equipment trio as Lubansenshi's 2025 projects. No per-machine amount is published, so none is carried. The excavator is NOT landed: its tender was re-advertised and awarded only on 15 Apr 2026, after this handover, so its procurement identity is unresolved and its held row stays held.",
+                "source": {
+                  "publisher": "Luwingu Town Council",
+                  "title": "Government Hands Over New Earth-Moving Equipment to Luwingu Council (council Facebook post, 18 Feb 2026, Kapashi ground)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0BQiLsLv1moYWjK474AkfYuGakQmc8pRLKwAc1jMbv95zd1guZat5p7euuRFp1qiWl&id=100064316996535",
+                  "date": "2026-02-18"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4499,
+                "url": "projects/4499-procurement-of-roller-compactor.html",
+                "name": "Procurement of Roller Compactor",
+                "ward": "All Wards",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": null,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-11-29 (Daily Blitz): Luwingu Town Council's Facebook handover post of 18 Feb 2026 (read in full firsthand) states that a grader, roller compactor and excavator 'procured using the 2025 Constituency Development Fund (CDF)' were handed over at Kapashi ground, the machinery 'procured in December last year' and worth K10.5 million in total for the three machines. The post names the council, not the constituency; attribution to Lubansenshi rests on the council's own published CDF projects list 2022-2025, which carries exactly this equipment trio as Lubansenshi's 2025 projects. No per-machine amount is published, so none is carried. The excavator is NOT landed: its tender was re-advertised and awarded only on 15 Apr 2026, after this handover, so its procurement identity is unresolved and its held row stays held.",
+                "source": {
+                  "publisher": "Luwingu Town Council",
+                  "title": "Government Hands Over New Earth-Moving Equipment to Luwingu Council (council Facebook post, 18 Feb 2026, Kapashi ground)",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0BQiLsLv1moYWjK474AkfYuGakQmc8pRLKwAc1jMbv95zd1guZat5p7euuRFp1qiWl&id=100064316996535",
+                  "date": "2026-02-18"
+                },
+                "fundingYear": 2025
               },
               {
                 "id": 4471,
@@ -100616,17 +101184,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4414,
+    "totalProjects": 4441,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
       "2022": 539,
       "2023": 480,
       "2024": 694,
-      "2025": 1181,
-      "2026": 619
+      "2025": 1184,
+      "2026": 643
     },
-    "fundingYearKnown": 3526
+    "fundingYearKnown": 3553
   },
   "people": {
     "bursaries": [
@@ -100745,12 +101313,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Northern",
-        "tracked": 289,
-        "completed": 77,
-        "underway": 39,
+        "tracked": 292,
+        "completed": 79,
+        "underway": 40,
         "approved": 170,
         "other": 3,
-        "completedPct": 26.6,
+        "completedPct": 27.1,
         "ruralPct": 77.7,
         "urbanPct": 22.3
       },
@@ -100767,12 +101335,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Southern",
-        "tracked": 722,
+        "tracked": 746,
         "completed": 219,
         "underway": 38,
-        "approved": 463,
+        "approved": 487,
         "other": 2,
-        "completedPct": 30.3,
+        "completedPct": 29.4,
         "ruralPct": 74.3,
         "urbanPct": 25.7
       },
@@ -100872,9 +101440,9 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3096,
-        "completed": 891,
-        "pct": 28.8
+        "projects": 3123,
+        "completed": 893,
+        "pct": 28.6
       },
       {
         "label": "Urban provinces",
@@ -100894,42 +101462,42 @@ window.CDF_DATA = {
     "typeMix": [
       {
         "cat": "Education",
-        "ruralN": 946,
+        "ruralN": 953,
         "urbanN": 189,
-        "ruralPct": 30.6,
+        "ruralPct": 30.5,
         "urbanPct": 21.8
       },
       {
         "cat": "Water & sanitation",
-        "ruralN": 824,
+        "ruralN": 829,
         "urbanN": 183,
-        "ruralPct": 26.6,
+        "ruralPct": 26.5,
         "urbanPct": 21.1
       },
       {
         "cat": "Other community works",
-        "ruralN": 533,
+        "ruralN": 539,
         "urbanN": 180,
-        "ruralPct": 17.2,
+        "ruralPct": 17.3,
         "urbanPct": 20.8
       },
       {
         "cat": "Health",
-        "ruralN": 555,
+        "ruralN": 562,
         "urbanN": 143,
-        "ruralPct": 17.9,
+        "ruralPct": 18.0,
         "urbanPct": 16.5
       },
       {
         "cat": "Roads & bridges",
-        "ruralN": 186,
+        "ruralN": 187,
         "urbanN": 140,
         "ruralPct": 6.0,
         "urbanPct": 16.2
       },
       {
         "cat": "Police & security",
-        "ruralN": 52,
+        "ruralN": 53,
         "urbanN": 31,
         "ruralPct": 1.7,
         "urbanPct": 3.6
@@ -100937,18 +101505,18 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4414,
+    "total": 4441,
     "statuses": {
-      "approved": 2955,
-      "completed": 1092,
+      "approved": 2979,
+      "completed": 1094,
       "funded": 10,
       "in_progress": 38,
-      "ongoing": 308,
+      "ongoing": 309,
       "stalled": 10,
       "unknown": 1
     },
-    "completedPct": 24.7,
-    "approvedPct": 67.2,
+    "completedPct": 24.6,
+    "approvedPct": 67.3,
     "withPhoto": 25,
     "constituencies": 156,
     "provinces": 10

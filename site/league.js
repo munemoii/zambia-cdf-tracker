@@ -2,11 +2,11 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4414,
-  "attributed": 4205,
+  "totalProjects": 4441,
+  "attributed": 4232,
   "unattributed": 209,
   "councils": 113,
-  "councilCompleted": 970
+  "councilCompleted": 972
  },
  "councils": [
   {
@@ -1267,6 +1267,23 @@ window.CDF_LEAGUE = {
    "rank": 69
   },
   {
+   "council": "Luwingu Town Council",
+   "named": 17,
+   "completed": 3,
+   "statusPct": 100,
+   "yearPct": 88,
+   "amountPct": 12,
+   "composite": 66.7,
+   "latest": "2026-04-02",
+   "constituencies": [
+    {
+     "name": "Lubansenshi",
+     "slug": "lubansenshi"
+    }
+   ],
+   "rank": 70
+  },
+  {
    "council": "Nchelenge Town Council",
    "named": 10,
    "completed": 0,
@@ -1281,7 +1298,7 @@ window.CDF_LEAGUE = {
      "slug": "nchelenge"
     }
    ],
-   "rank": 70
+   "rank": 71
   },
   {
    "council": "Chifunabuli Town Council",
@@ -1298,7 +1315,7 @@ window.CDF_LEAGUE = {
      "slug": "chifunabuli"
     }
    ],
-   "rank": 71
+   "rank": 72
   },
   {
    "council": "Ngabwe Town Council",
@@ -1315,7 +1332,7 @@ window.CDF_LEAGUE = {
      "slug": "lufubu"
     }
    ],
-   "rank": 72
+   "rank": 73
   },
   {
    "council": "Chama Town Council",
@@ -1336,7 +1353,7 @@ window.CDF_LEAGUE = {
      "slug": "chama-south"
     }
    ],
-   "rank": 73
+   "rank": 74
   },
   {
    "council": "Mporokoso Town Council",
@@ -1353,7 +1370,7 @@ window.CDF_LEAGUE = {
      "slug": "mporokoso"
     }
    ],
-   "rank": 74
+   "rank": 75
   },
   {
    "council": "Luano Town Council",
@@ -1370,7 +1387,7 @@ window.CDF_LEAGUE = {
      "slug": "mkushi-south"
     }
    ],
-   "rank": 75
+   "rank": 76
   },
   {
    "council": "Monze Town Council",
@@ -1395,7 +1412,7 @@ window.CDF_LEAGUE = {
      "slug": "moomba"
     }
    ],
-   "rank": 76
+   "rank": 77
   },
   {
    "council": "Manyinga Town Council",
@@ -1412,7 +1429,7 @@ window.CDF_LEAGUE = {
      "slug": "manyinga"
     }
    ],
-   "rank": 77
+   "rank": 78
   },
   {
    "council": "Mwense Town Council",
@@ -1433,7 +1450,7 @@ window.CDF_LEAGUE = {
      "slug": "mwense"
     }
    ],
-   "rank": 78
+   "rank": 79
   },
   {
    "council": "Katete Town Council",
@@ -1454,7 +1471,7 @@ window.CDF_LEAGUE = {
      "slug": "mkaika"
     }
    ],
-   "rank": 79
+   "rank": 80
   },
   {
    "council": "Mpongwe Town Council",
@@ -1471,7 +1488,7 @@ window.CDF_LEAGUE = {
      "slug": "mpongwe"
     }
    ],
-   "rank": 80
+   "rank": 81
   },
   {
    "council": "Kalulushi Municipal Council",
@@ -1488,24 +1505,24 @@ window.CDF_LEAGUE = {
      "slug": "kalulushi"
     }
    ],
-   "rank": 81
+   "rank": 82
   },
   {
-   "council": "Luwingu Town Council",
-   "named": 14,
-   "completed": 1,
+   "council": "Chikankata Town Council",
+   "named": 44,
+   "completed": 19,
    "statusPct": 100,
-   "yearPct": 86,
-   "amountPct": 7,
-   "composite": 64.3,
-   "latest": "2026-04-02",
+   "yearPct": 55,
+   "amountPct": 36,
+   "composite": 63.7,
+   "latest": "2026-01-15",
    "constituencies": [
     {
-     "name": "Lubansenshi",
-     "slug": "lubansenshi"
+     "name": "Chikankata",
+     "slug": "chikankata"
     }
    ],
-   "rank": 82
+   "rank": 83
   },
   {
    "council": "Chisamba Town Council",
@@ -1522,7 +1539,7 @@ window.CDF_LEAGUE = {
      "slug": "chisamba"
     }
    ],
-   "rank": 83
+   "rank": 84
   },
   {
    "council": "Senga Hill Town Council",
@@ -1539,7 +1556,7 @@ window.CDF_LEAGUE = {
      "slug": "senga-hill"
     }
    ],
-   "rank": 84
+   "rank": 85
   },
   {
    "council": "Chilubi Town Council",
@@ -1556,7 +1573,7 @@ window.CDF_LEAGUE = {
      "slug": "chilubi"
     }
    ],
-   "rank": 85
+   "rank": 86
   },
   {
    "council": "Namwala Town Council",
@@ -1573,7 +1590,7 @@ window.CDF_LEAGUE = {
      "slug": "namwala"
     }
    ],
-   "rank": 86
+   "rank": 87
   },
   {
    "council": "Chilanga Town Council",
@@ -1590,7 +1607,7 @@ window.CDF_LEAGUE = {
      "slug": "chilanga"
     }
    ],
-   "rank": 87
+   "rank": 88
   },
   {
    "council": "Chasefu Town Council",
@@ -1605,23 +1622,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Chasefu",
      "slug": "chasefu"
-    }
-   ],
-   "rank": 88
-  },
-  {
-   "council": "Chikankata Town Council",
-   "named": 20,
-   "completed": 19,
-   "statusPct": 100,
-   "yearPct": 0,
-   "amountPct": 80,
-   "composite": 60.0,
-   "latest": "2025-02-24",
-   "constituencies": [
-    {
-     "name": "Chikankata",
-     "slug": "chikankata"
     }
    ],
    "rank": 89

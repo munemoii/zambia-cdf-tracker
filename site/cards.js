@@ -2447,13 +2447,13 @@ window.CDF_CARDS = {
    "neverStarted": 1
   },
   "published": {
-   "named": 14,
-   "completed": 1,
-   "inProgress": 1,
+   "named": 17,
+   "completed": 3,
+   "inProgress": 2,
    "approved": 12,
    "stalled": 0,
    "notStated": 0,
-   "held": 65
+   "held": 61
   },
   "publishers": [
    "Luwingu Town Council"
@@ -2671,13 +2671,13 @@ window.CDF_CARDS = {
    "neverStarted": 0
   },
   "published": {
-   "named": 20,
+   "named": 44,
    "completed": 19,
    "inProgress": 1,
-   "approved": 0,
+   "approved": 24,
    "stalled": 0,
    "notStated": 0,
-   "held": 24
+   "held": 23
   },
   "publishers": [
    "Chikankata Town Council"
