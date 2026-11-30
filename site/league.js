@@ -271,7 +271,7 @@ window.CDF_LEAGUE = {
    "yearPct": 96,
    "amountPct": 94,
    "composite": 96.7,
-   "latest": "2026-11-24",
+   "latest": "2026-08-31",
    "constituencies": [
     {
      "name": "Mulobezi",

@@ -74041,12 +74041,12 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": "Commissioned and handed over by Mulobezi Town Council on 24 November 2026 under the 2026 CDF (K1,998,500).",
+                "note": "Commissioned and handed over by Mulobezi Town Council on 28 August 2026 under the 2026 CDF (K1,998,500).",
                 "source": {
                   "publisher": "Mulobezi Town Council",
                   "title": "Mulobezi Town Council Commissions K13.79 Million CDF, ZDSP Equipment",
                   "url": "https://www.mulobezicouncil.gov.zm/?p=3141",
-                  "date": "2026-11-24"
+                  "date": "2026-08-31"
                 },
                 "fundingYear": 2026
               },
@@ -74083,12 +74083,12 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": "Commissioned and handed over by Mulobezi Town Council on 24 November 2026 under the 2026 CDF (K1,896,551.72).",
+                "note": "Commissioned and handed over by Mulobezi Town Council on 28 August 2026 under the 2026 CDF (K1,896,551.72).",
                 "source": {
                   "publisher": "Mulobezi Town Council",
                   "title": "Mulobezi Town Council Commissions K13.79 Million CDF, ZDSP Equipment",
                   "url": "https://www.mulobezicouncil.gov.zm/?p=3141",
-                  "date": "2026-11-24"
+                  "date": "2026-08-31"
                 },
                 "fundingYear": 2026
               },
