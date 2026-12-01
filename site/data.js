@@ -345,7 +345,7 @@ window.CDF_DATA = {
         "name": "Chilanga",
         "url": "constituencies/chilanga.html",
         "count": 22,
-        "budgetM": 6.64,
+        "budgetM": 8.31,
         "statusCounts": {
           "stalled": 1,
           "completed": 17,
@@ -525,18 +525,18 @@ window.CDF_DATA = {
             "id": 165,
             "url": "projects/165-construction-of-makeni-grz-clinic-laboratory.html",
             "name": "Construction of Makeni GRZ Clinic Laboratory",
-            "ward": null,
+            "ward": "Chilongolo",
             "component": "community",
             "category": "health",
             "contractor": null,
-            "budgetM": null,
+            "budgetM": 1.6711,
             "status": "completed",
             "completionPct": null,
             "photo": {
               "url": "/photos/makeni-clinic-laboratory.jpg",
               "credit": "Chilanga Town Council"
             },
-            "note": "Commissioned 22 April 2026 together with Tubalange Police Post, per Chilanga Town Council. Photo identified as the laboratory building within the council's commissioning gallery (the post's other building is the police post, confirmed by its signage).",
+            "note": "Commissioned 22 April 2026 together with Tubalange Police Post, per Chilanga Town Council. Photo identified as the laboratory building within the council's commissioning gallery (the post's other building is the police post, confirmed by its signage). Ward pinned Chilongolo and cost K1,671,114.00 taken from the cited Chilanga Town Council article itself (Daily Blitz 2026-12-01, coordinator live-browser verified): the article names Mr. Nicholas Katampi of Chilongolo Ward, \"where the Makeni GRZ Clinic Laboratory has been constructed\", and states the laboratory was \"constructed at a cost of K1,671,114.00\". The article states no funding year.",
             "source": {
               "publisher": "Chilanga Town Council",
               "title": "Hon. Sipho Hlazo commissions Tubalange Police Post and Makeni GRZ Clinic Laboratory in Chilanga",
@@ -76232,7 +76232,7 @@ window.CDF_DATA = {
             "name": "Senanga",
             "url": "constituencies/senanga.html",
             "count": 56,
-            "budgetM": 26.85,
+            "budgetM": 26.45,
             "statusCounts": {
               "completed": 30,
               "ongoing": 4,
@@ -77382,16 +77382,16 @@ window.CDF_DATA = {
                 "component": "community",
                 "category": "equipment",
                 "contractor": null,
-                "budgetM": 1.9,
+                "budgetM": 1.5,
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": "Marked completed in Senanga Town Council's stakeholder-minutes Appendix 2 capital-projects table (4 Dec 2024), which prints this item's status as completed under the 2023 CDF. Status upgraded from approved in Blitz Run 6.",
+                "note": "Senanga Town Council stakeholder minutes, 4 Dec 2024, Appendix 2 Capital Projects table, row 33: \"Procurement of Water Bowser\", 2023 CDF, status printed \"completed\", contract sum K1,500,000, amount paid K1,800,000.00 (120% — paid figure exceeds contract sum as printed; budget carried is the printed contract sum). Re-cited by Daily Blitz 2026-12-01: the previous citation (source 104, tender evaluation report, 29 Dec 2023) states only a tender recommendation and cannot support the completed status; the minutes table named in this row's earlier note is the actual proof. The table's % column is payment performance, not physical completion, so completion_pct left blank.",
                 "source": {
                   "publisher": "Senanga Town Council",
-                  "title": "Procurement Unit tender evaluation report to the Procurement Committee, 29 December 2023: supply and delivery of earth moving equipment under CDF 2023 (approved budget K9,000,000)",
-                  "url": "https://www.senangacouncil.gov.zm/wp-content/uploads/2024/03/EVALUATION-REPORT-SUPPLY-AND-DELIVERY-OF-EARTH-MOVING-EQUIPMENT-.pdf",
-                  "date": "2023-12-29"
+                  "title": "Minutes of the Community/Citizens Stakeholder Meeting for 2025 Budget Preparation (Appendix 2: Capital Projects status table)",
+                  "url": "http://www.senangacouncil.gov.zm/wp-content/uploads/2025/12/Minutes-of-Community-Citizens-Stakeholder-Engagemnet-Meeting-for-2025-Budget-Preparation.pdf",
+                  "date": "2024-12-04"
                 },
                 "fundingYear": 2023
               },
@@ -91259,7 +91259,7 @@ window.CDF_DATA = {
             "name": "Chilanga",
             "url": "constituencies/chilanga.html",
             "count": 22,
-            "budgetM": 6.64,
+            "budgetM": 8.31,
             "statusCounts": {
               "stalled": 1,
               "completed": 17,
@@ -91439,18 +91439,18 @@ window.CDF_DATA = {
                 "id": 165,
                 "url": "projects/165-construction-of-makeni-grz-clinic-laboratory.html",
                 "name": "Construction of Makeni GRZ Clinic Laboratory",
-                "ward": null,
+                "ward": "Chilongolo",
                 "component": "community",
                 "category": "health",
                 "contractor": null,
-                "budgetM": null,
+                "budgetM": 1.6711,
                 "status": "completed",
                 "completionPct": null,
                 "photo": {
                   "url": "/photos/makeni-clinic-laboratory.jpg",
                   "credit": "Chilanga Town Council"
                 },
-                "note": "Commissioned 22 April 2026 together with Tubalange Police Post, per Chilanga Town Council. Photo identified as the laboratory building within the council's commissioning gallery (the post's other building is the police post, confirmed by its signage).",
+                "note": "Commissioned 22 April 2026 together with Tubalange Police Post, per Chilanga Town Council. Photo identified as the laboratory building within the council's commissioning gallery (the post's other building is the police post, confirmed by its signage). Ward pinned Chilongolo and cost K1,671,114.00 taken from the cited Chilanga Town Council article itself (Daily Blitz 2026-12-01, coordinator live-browser verified): the article names Mr. Nicholas Katampi of Chilongolo Ward, \"where the Makeni GRZ Clinic Laboratory has been constructed\", and states the laboratory was \"constructed at a cost of K1,671,114.00\". The article states no funding year.",
                 "source": {
                   "publisher": "Chilanga Town Council",
                   "title": "Hon. Sipho Hlazo commissions Tubalange Police Post and Makeni GRZ Clinic Laboratory in Chilanga",
