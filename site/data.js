@@ -154,6 +154,14 @@ window.CDF_DATA = {
   ],
   "news": [
     {
+      "date": "1 December 2026",
+      "source": "Ministry of Local Government and Rural Development — official Facebook press release",
+      "title": "Malawian delegation in Zambia to benchmark CDF implementation",
+      "text": "A high-level delegation from Malawi has arrived in Zambia on a four-day benchmarking visit focused on the Constituency Development Fund, the Ministry of Local Government and Rural Development announced in a press release dated Monday 1 December 2026.\n\nThe delegation is led by Malawi's Minister of Local Government, Unity and Culture, Hon. Ben Phiri, MP, and met Zambia's Minister of Local Government and Rural Development, Hon. Gift Sialubalo, MP. The visit covers CDF governance, resource allocation, project identification and implementation, financial management, monitoring, accountability and oversight, and includes field visits to CDF projects in Chilanga and Chongwe Districts.\n\nWhy it matters here: the visit carries no figure — no amount, disbursement or project count is stated, and no constituency's record changes on the strength of it. What it puts on the record is that Zambia's CDF model is now the reference point a neighbouring government has travelled to study, including how projects are identified and overseen — the same published record this tracker follows council by council.",
+      "url": "https://www.facebook.com/MLGZambia/",
+      "page": "developments/malawian-delegation-in-zambia-to-benchmark-cdf-implementation.html"
+    },
+    {
       "date": "28 November 2026",
       "source": "Ministry of Water Development and Sanitation — official Facebook post",
       "title": "Government proposes buying drilling rigs through CDF: only 4 of the Ministry's 11 rigs are working",
