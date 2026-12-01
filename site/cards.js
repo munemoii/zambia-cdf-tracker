@@ -1813,8 +1813,8 @@ window.CDF_CARDS = {
    "neverStarted": 2
   },
   "published": {
-   "named": 4,
-   "completed": 4,
+   "named": 5,
+   "completed": 5,
    "inProgress": 0,
    "approved": 0,
    "stalled": 0,

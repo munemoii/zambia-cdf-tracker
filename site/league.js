@@ -2,11 +2,11 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4441,
-  "attributed": 4232,
+  "totalProjects": 4442,
+  "attributed": 4233,
   "unattributed": 209,
   "councils": 113,
-  "councilCompleted": 972
+  "councilCompleted": 973
  },
  "councils": [
   {
@@ -1682,48 +1682,14 @@ window.CDF_LEAGUE = {
    "rank": 92
   },
   {
-   "council": "Kaputa Town Council",
-   "named": 8,
-   "completed": 1,
-   "statusPct": 100,
-   "yearPct": 75,
-   "amountPct": 0,
-   "composite": 58.3,
-   "latest": "2026-09-27",
-   "constituencies": [
-    {
-     "name": "Kaputa",
-     "slug": "kaputa"
-    }
-   ],
-   "rank": 93
-  },
-  {
-   "council": "Pemba Town Council",
-   "named": 18,
-   "completed": 18,
-   "statusPct": 100,
-   "yearPct": 72,
-   "amountPct": 0,
-   "composite": 57.3,
-   "latest": "2024-12-16",
-   "constituencies": [
-    {
-     "name": "Pemba",
-     "slug": "pemba"
-    }
-   ],
-   "rank": 94
-  },
-  {
    "council": "Lusaka City Council",
-   "named": 19,
-   "completed": 16,
+   "named": 20,
+   "completed": 17,
    "statusPct": 100,
-   "yearPct": 26,
-   "amountPct": 42,
-   "composite": 56.0,
-   "latest": "2025-12-20",
+   "yearPct": 30,
+   "amountPct": 45,
+   "composite": 58.3,
+   "latest": "2026-12-01",
    "constituencies": [
     {
      "name": "Chawama",
@@ -1752,6 +1718,40 @@ window.CDF_LEAGUE = {
     {
      "name": "Munali",
      "slug": "munali"
+    }
+   ],
+   "rank": 93
+  },
+  {
+   "council": "Kaputa Town Council",
+   "named": 8,
+   "completed": 1,
+   "statusPct": 100,
+   "yearPct": 75,
+   "amountPct": 0,
+   "composite": 58.3,
+   "latest": "2026-09-27",
+   "constituencies": [
+    {
+     "name": "Kaputa",
+     "slug": "kaputa"
+    }
+   ],
+   "rank": 94
+  },
+  {
+   "council": "Pemba Town Council",
+   "named": 18,
+   "completed": 18,
+   "statusPct": 100,
+   "yearPct": 72,
+   "amountPct": 0,
+   "composite": 57.3,
+   "latest": "2024-12-16",
+   "constituencies": [
+    {
+     "name": "Pemba",
+     "slug": "pemba"
     }
    ],
    "rank": 95

@@ -155,6 +155,14 @@ window.CDF_DATA = {
   "news": [
     {
       "date": "1 December 2026",
+      "source": "Lusaka City Council — official Facebook post; Ministry of Youth, Sport and Arts — official Facebook post",
+      "title": "Felelimo Football Ground handed over in Roma: council states the cost — K881,404.65 from the 2025 Mandevu CDF",
+      "text": "A CDF football ground in Roma Ward, Lusaka, was completed and handed over on Monday 1 December 2026 — and this one arrives with its price tag stated plainly by the council itself.\n\nLusaka City Council reports the ground was constructed at a total cost of K881,404.65, funded from the 2025 Mandevu Constituency Development Fund, before the delimitation exercise that created Roma Constituency. The works covered a developed football pitch and goalposts, plus supporting infrastructure: a water reticulation system connected to a borehole and a 5,000-litre storage tank. The Minister of Youth and Sport, Hon. Likando Mufalali, MP, was represented at the handover by his Permanent Secretary, Chileshe Kangwa, and Roma MP Ross Kasikili spoke at the ceremony. The Ministry of Youth, Sport and Arts carried its own report of the same handover the same day.\n\nThe cost figure matters because of how it travelled. Through the day, the K881,404.65 figure circulated on news pages and in comment threads questioning what the money had bought, while the ministry's own post stated no cost at all. The council's post is what settles it: the figure is now on the official record, from the authority that ran the project.\n\nWhy it matters here: the project is recorded in this tracker as a named completion — Mandevu constituency, Roma Ward, 2025 CDF, K881,404.65 — sourced to the council's own publication. One naming note: the official posts spell the ground three ways (the ministry and the ground's signage read Felelimo; the council's headline reads Felemimo and its text Felemino), and the tracker files it under the ministry/signage spelling with the variance noted on the project record.",
+      "url": "https://facebook.com/100064458348933/posts/pfbid0KLiLD4x7hhvmM9gu6uTdCVGQghb1ZD2KRGN1RdxPC5VAu1iW6wzqhiSPSzPcXyLSl/",
+      "page": "developments/felelimo-football-ground-handed-over-in-roma-council-states-the-cost-k881-404-65-from-the-2025-mandevu-cdf.html"
+    },
+    {
+      "date": "1 December 2026",
       "source": "Ministry of Local Government and Rural Development — official Facebook press release",
       "title": "Malawian delegation in Zambia to benchmark CDF implementation",
       "text": "A high-level delegation from Malawi has arrived in Zambia on a four-day benchmarking visit focused on the Constituency Development Fund, the Ministry of Local Government and Rural Development announced in a press release dated Monday 1 December 2026.\n\nThe delegation is led by Malawi's Minister of Local Government, Unity and Culture, Hon. Ben Phiri, MP, and met Zambia's Minister of Local Government and Rural Development, Hon. Gift Sialubalo, MP. The visit covers CDF governance, resource allocation, project identification and implementation, financial management, monitoring, accountability and oversight, and includes field visits to CDF projects in Chilanga and Chongwe Districts.\n\nWhy it matters here: the visit carries no figure — no amount, disbursement or project count is stated, and no constituency's record changes on the strength of it. What it puts on the record is that Zambia's CDF model is now the reference point a neighbouring government has travelled to study, including how projects are identified and overseen — the same published record this tracker follows council by council.",
@@ -277,15 +285,15 @@ window.CDF_DATA = {
   "pilot": {
     "name": "Lusaka",
     "province": "Lusaka",
-    "totalProjects": 255,
+    "totalProjects": 256,
     "fundingYears": {
       "2022": 44,
       "2023": 24,
       "2024": 12,
-      "2025": 62,
+      "2025": 63,
       "2026": 57
     },
-    "fundingYearKnown": 199,
+    "fundingYearKnown": 200,
     "constituencies": [
       {
         "name": "Chawama",
@@ -4843,10 +4851,10 @@ window.CDF_DATA = {
       {
         "name": "Mandevu",
         "url": "constituencies/mandevu.html",
-        "count": 4,
-        "budgetM": 2.5,
+        "count": 5,
+        "budgetM": 3.39,
         "statusCounts": {
-          "completed": 4
+          "completed": 5
         },
         "projects": [
           {
@@ -4935,6 +4943,27 @@ window.CDF_DATA = {
               "date": "2025-11-17"
             },
             "fundingYear": null
+          },
+          {
+            "id": 4525,
+            "url": "projects/4525-felelimo-football-ground.html",
+            "name": "Felelimo Football Ground",
+            "ward": "Roma",
+            "component": "community",
+            "category": "recreation",
+            "contractor": null,
+            "budgetM": 0.8814,
+            "status": "completed",
+            "completionPct": null,
+            "photo": null,
+            "note": "Completed and handed over 1 Dec 2026 per Lusaka City Council (source 725) and the Ministry of Youth, Sport and Arts (source 726): developed football pitch, goalposts, water reticulation system connected to a borehole and a 5,000-litre storage tank, Roma Ward, built with the 2025 Mandevu CDF at a total cost of K881,404.65 — before the delimitation that created Roma Constituency, so the project is filed under Mandevu, its funding constituency. Name spelling varies across official posts: ministry/signage 'Felelimo', council headline 'Felemimo', council body 'Felemino'. No photo attached: the council/ministry photos were not extractable as a verified single-project file in this run.",
+            "source": {
+              "publisher": "Lusaka City Council",
+              "title": "FELEMIMO FOOTBALL GROUND COMMISSIONED TO EMPOWER ROMA YOUTH",
+              "url": "https://facebook.com/100064458348933/posts/pfbid0KLiLD4x7hhvmM9gu6uTdCVGQghb1ZD2KRGN1RdxPC5VAu1iW6wzqhiSPSzPcXyLSl/",
+              "date": "2026-12-01"
+            },
+            "fundingYear": 2025
           }
         ]
       },
@@ -91191,15 +91220,15 @@ window.CDF_DATA = {
       {
         "name": "Lusaka",
         "province": "Lusaka",
-        "totalProjects": 255,
+        "totalProjects": 256,
         "fundingYears": {
           "2022": 44,
           "2023": 24,
           "2024": 12,
-          "2025": 62,
+          "2025": 63,
           "2026": 57
         },
-        "fundingYearKnown": 199,
+        "fundingYearKnown": 200,
         "constituencies": [
           {
             "name": "Chawama",
@@ -95757,10 +95786,10 @@ window.CDF_DATA = {
           {
             "name": "Mandevu",
             "url": "constituencies/mandevu.html",
-            "count": 4,
-            "budgetM": 2.5,
+            "count": 5,
+            "budgetM": 3.39,
             "statusCounts": {
-              "completed": 4
+              "completed": 5
             },
             "projects": [
               {
@@ -95849,6 +95878,27 @@ window.CDF_DATA = {
                   "date": "2025-11-17"
                 },
                 "fundingYear": null
+              },
+              {
+                "id": 4525,
+                "url": "projects/4525-felelimo-football-ground.html",
+                "name": "Felelimo Football Ground",
+                "ward": "Roma",
+                "component": "community",
+                "category": "recreation",
+                "contractor": null,
+                "budgetM": 0.8814,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Completed and handed over 1 Dec 2026 per Lusaka City Council (source 725) and the Ministry of Youth, Sport and Arts (source 726): developed football pitch, goalposts, water reticulation system connected to a borehole and a 5,000-litre storage tank, Roma Ward, built with the 2025 Mandevu CDF at a total cost of K881,404.65 — before the delimitation that created Roma Constituency, so the project is filed under Mandevu, its funding constituency. Name spelling varies across official posts: ministry/signage 'Felelimo', council headline 'Felemimo', council body 'Felemino'. No photo attached: the council/ministry photos were not extractable as a verified single-project file in this run.",
+                "source": {
+                  "publisher": "Lusaka City Council",
+                  "title": "FELEMIMO FOOTBALL GROUND COMMISSIONED TO EMPOWER ROMA YOUTH",
+                  "url": "https://facebook.com/100064458348933/posts/pfbid0KLiLD4x7hhvmM9gu6uTdCVGQghb1ZD2KRGN1RdxPC5VAu1iW6wzqhiSPSzPcXyLSl/",
+                  "date": "2026-12-01"
+                },
+                "fundingYear": 2025
               }
             ]
           },
@@ -101192,17 +101242,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4441,
+    "totalProjects": 4442,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
       "2022": 539,
       "2023": 480,
       "2024": 694,
-      "2025": 1184,
+      "2025": 1185,
       "2026": 643
     },
-    "fundingYearKnown": 3553
+    "fundingYearKnown": 3554
   },
   "people": {
     "bursaries": [
@@ -101365,12 +101415,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Lusaka",
-        "tracked": 255,
-        "completed": 80,
+        "tracked": 256,
+        "completed": 81,
         "underway": 36,
         "approved": 137,
         "other": 2,
-        "completedPct": 31.4,
+        "completedPct": 31.6,
         "ruralPct": 18.5,
         "urbanPct": 81.5
       },
@@ -101455,9 +101505,9 @@ window.CDF_DATA = {
       {
         "label": "Urban provinces",
         "provinces": 2,
-        "projects": 866,
-        "completed": 145,
-        "pct": 16.7
+        "projects": 867,
+        "completed": 146,
+        "pct": 16.8
       },
       {
         "label": "In between",
@@ -101485,9 +101535,9 @@ window.CDF_DATA = {
       {
         "cat": "Other community works",
         "ruralN": 539,
-        "urbanN": 180,
+        "urbanN": 181,
         "ruralPct": 17.3,
-        "urbanPct": 20.8
+        "urbanPct": 20.9
       },
       {
         "cat": "Health",
@@ -101501,7 +101551,7 @@ window.CDF_DATA = {
         "ruralN": 187,
         "urbanN": 140,
         "ruralPct": 6.0,
-        "urbanPct": 16.2
+        "urbanPct": 16.1
       },
       {
         "cat": "Police & security",
@@ -101513,17 +101563,17 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4441,
+    "total": 4442,
     "statuses": {
       "approved": 2979,
-      "completed": 1094,
+      "completed": 1095,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 309,
       "stalled": 10,
       "unknown": 1
     },
-    "completedPct": 24.6,
+    "completedPct": 24.7,
     "approvedPct": 67.3,
     "withPhoto": 25,
     "constituencies": 156,
