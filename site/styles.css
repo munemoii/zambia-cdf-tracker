@@ -217,7 +217,7 @@
 .pcard img{width:100%;height:150px;object-fit:cover;border-radius:9px;margin-bottom:10px;display:block}
 .statrow{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;min-width:130px}
-.stat b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:1.5rem;color:var(--green-d)}
+.stat b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:1.5rem;color:var(--green-d);overflow-wrap:anywhere}
 .stat span{font-size:.82rem;color:var(--muted)}
 .cchips{display:flex;flex-wrap:wrap;gap:8px}
 .cchip{border:1.5px solid var(--line);border-radius:999px;padding:6px 13px;font-size:.9rem;font-weight:600;color:var(--ink);text-decoration:none;background:var(--card)}
