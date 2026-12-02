@@ -154,6 +154,14 @@ window.CDF_DATA = {
   ],
   "news": [
     {
+      "date": "2 December 2026",
+      "source": "Vubwi Town Council — clarification letter, 2 December 2026 (via Breeze FM); Lusaka Times, 2 December 2026",
+      "title": "Roof blown off the CDF-funded Mzigawa Police Post in Vubwi — council confirms a 2022 project and plans rehabilitation",
+      "text": "A police post built with Constituency Development Fund money in Vubwi District, Eastern Province, has lost its roof to a storm — days before it was due to enter service — and the council has confirmed the project dates back to the 2022 CDF.\n\nIn a clarification letter dated 2 December 2026, Vubwi Town Council said the roof of the Mzigawa Police Post was blown off, together with the roofs of the Mzigawa Health Post and a Food Reserve Agency shed, in heavy storm winds on 30 November 2026. The council rejected reports describing the post as newly funded: it is, it said, an old project funded under the 2022 enhanced CDF funding cycle. The council said it has engaged the Police Command on the structural and design requirements for the rehabilitation, that the assessment and recommendations have been concluded, and that it is currently mobilising resources for the rehabilitation works. No cost for the original build or the rehabilitation is stated in the letter.\n\nPress coverage went further than the council's account. Lusaka Times reported on 2 December that the building was blown off by strong winds and heavy rain just before it was due to be commissioned, and quoted Eastern Province Police Commanding Officer Robertson Mweemba, who visited the site, questioning the construction and materials and urging councils to involve the police when police infrastructure is built. The tracker records the council's own wording — a blown-off roof, with rehabilitation planned — as the settled fact, and the wider workmanship question as reported, not established.\n\nWhy it matters here: the Mzigawa Police Post does not appear in the tracker's named record — Vubwi's published 2022 lists on the record name a library and a maternity annex at Mzigawa, not a police post — so the project's cost, contractor and inspection history are published nowhere this tracker can point to. The council's letter answers the funding question (2022 CDF) and the next step (rehabilitation, resources being mobilised); the cost question remains open.",
+      "url": "https://www.facebook.com/breezefmchipata/posts/pfbid02t8VpLLeQjgpjWmonK4doVNb7TuyAwp8j32tfJa1NT8GBvea2BR3mntx34xBNnn4yl",
+      "page": "developments/roof-blown-off-the-cdf-funded-mzigawa-police-post-in-vubwi-council-confirms-a-2022-project-and-plans-rehabilitation.html"
+    },
+    {
       "date": "1 December 2026",
       "source": "Ministry of Youth, Sport and Arts — official Facebook press release",
       "title": "Youth Ministry clarifies its role in the Felelimo commissioning: officiating only — cost questions go to the Mandevu CDF Committee",
