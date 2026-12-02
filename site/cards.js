@@ -2803,13 +2803,13 @@ window.CDF_CARDS = {
    "neverStarted": 2
   },
   "published": {
-   "named": 27,
-   "completed": 3,
+   "named": 28,
+   "completed": 4,
    "inProgress": 0,
    "approved": 24,
    "stalled": 0,
    "notStated": 0,
-   "held": 7
+   "held": 6
   },
   "publishers": [
    "Kalomo Town Council"

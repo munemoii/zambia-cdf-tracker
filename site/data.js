@@ -22523,7 +22523,7 @@ window.CDF_DATA = {
       {
         "name": "Southern",
         "province": "Southern",
-        "totalProjects": 746,
+        "totalProjects": 747,
         "fundingYears": {
           "2021": 2,
           "2022": 48,
@@ -27419,11 +27419,11 @@ window.CDF_DATA = {
           {
             "name": "Kalomo Central",
             "url": "constituencies/kalomo-central.html",
-            "count": 27,
-            "budgetM": 25.66,
+            "count": 28,
+            "budgetM": 29.67,
             "statusCounts": {
               "approved": 24,
-              "completed": 3
+              "completed": 4
             },
             "projects": [
               {
@@ -27719,6 +27719,27 @@ window.CDF_DATA = {
                   "date": "2024-06-16"
                 },
                 "fundingYear": 2023
+              },
+              {
+                "id": 4526,
+                "url": "projects/4526-construction-of-kalonda-dam.html",
+                "name": "Construction of Kalonda Dam",
+                "ward": "Kalonda",
+                "component": "community",
+                "category": "water",
+                "contractor": "Lily Ponds",
+                "budgetM": 4.015,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-12-02 (Daily Blitz): Kalomo Town Council's article 'KALONDA DAM COMMISSIONED: TRANSFORMING COMMUNITIES IN KALONDA WARD' (19 Dec 2024), read in full by the coordinator, states the council's successful commissioning of Kalonda Dam in Kalonda Ward of Kalomo Central Constituency and that it was 'Funded under the 2023 and 2024 Constituency Development Funds (CDF), the project received K1,614,994 in 2023 and K2,400,000 in 2024, bringing the total cost to K4,014,994', naming Lily Ponds as the contractor. Funded jointly under the 2023 and 2024 CDF allocations, so no single funding year is published (the DB 2435 pattern). The article states no commissioning date beyond its publication date, so none is published. Previously held (southern/held.csv) on an MP media showcase (Zambian Observer / Africa Press, July 2025) that gave K4.2 million; the council's own total of K4,014,994 is the figure carried.",
+                "source": {
+                  "publisher": "Kalomo Town Council",
+                  "title": "KALONDA DAM COMMISSIONED: TRANSFORMING COMMUNITIES IN KALONDA WARD (council article)",
+                  "url": "https://www.kalomocouncil.gov.zm/?p=2287",
+                  "date": "2024-12-19"
+                },
+                "fundingYear": null
               },
               {
                 "id": 4381,
@@ -76269,7 +76290,7 @@ window.CDF_DATA = {
             "name": "Senanga",
             "url": "constituencies/senanga.html",
             "count": 56,
-            "budgetM": 26.45,
+            "budgetM": 26.85,
             "statusCounts": {
               "completed": 30,
               "ongoing": 4,
@@ -77356,16 +77377,16 @@ window.CDF_DATA = {
                 "component": "community",
                 "category": "equipment",
                 "contractor": null,
-                "budgetM": 3.3,
+                "budgetM": 4.5,
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": "Marked completed in Senanga Town Council's stakeholder-minutes Appendix 2 capital-projects table (4 Dec 2024), which prints this item's status as completed under the 2023 CDF. Status upgraded from approved in Blitz Run 6.",
+                "note": "Re-cited 2026-12-02 (Daily Blitz): Senanga Town Council stakeholder minutes, 4 Dec 2024, Appendix 2 Capital Projects table, row 30: 'Procurement of Motor Grader', 2023 CDF, status printed 'completed', contract sum K4,500,000, amount paid K2,950,000.00 (66%). The previous citation (source 104, the Procurement Unit tender evaluation report, 29 Dec 2023) states only a tender recommendation and cannot support the completed status; the minutes table is the actual proof (same correction as DB 517, 2026-12-01). Budget corrected to the Appendix 2 contract sum: the K3.3 million previously carried was the tender report's approved budget, not a contract sum. The two council documents do not agree on the contract figure: the tender evaluation report records a recommended contract of K2,950,000, which is the figure Appendix 2 prints as the amount paid, while Appendix 2 prints the contract sum as K4,500,000. Both figures are stated here because the council's own publications conflict with each other; the budget carried is the Appendix 2 contract sum, as for DB 517.",
                 "source": {
                   "publisher": "Senanga Town Council",
-                  "title": "Procurement Unit tender evaluation report to the Procurement Committee, 29 December 2023: supply and delivery of earth moving equipment under CDF 2023 (approved budget K9,000,000)",
-                  "url": "https://www.senangacouncil.gov.zm/wp-content/uploads/2024/03/EVALUATION-REPORT-SUPPLY-AND-DELIVERY-OF-EARTH-MOVING-EQUIPMENT-.pdf",
-                  "date": "2023-12-29"
+                  "title": "Minutes of the Community/Citizens Stakeholder Meeting for 2025 Budget Preparation (Appendix 2: Capital Projects status table)",
+                  "url": "http://www.senangacouncil.gov.zm/wp-content/uploads/2025/12/Minutes-of-Community-Citizens-Stakeholder-Engagemnet-Meeting-for-2025-Budget-Preparation.pdf",
+                  "date": "2024-12-04"
                 },
                 "fundingYear": 2023
               },
@@ -77377,16 +77398,16 @@ window.CDF_DATA = {
                 "component": "community",
                 "category": "equipment",
                 "contractor": null,
-                "budgetM": 1.9,
+                "budgetM": 1.5,
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": "Marked completed in Senanga Town Council's stakeholder-minutes Appendix 2 capital-projects table (4 Dec 2024), which prints this item's status as completed under the 2023 CDF. Status upgraded from approved in Blitz Run 6.",
+                "note": "Re-cited 2026-12-02 (Daily Blitz): Senanga Town Council stakeholder minutes, 4 Dec 2024, Appendix 2 Capital Projects table, row 32: 'Procurement of Roller Compactor' (the roller), 2023 CDF, status printed 'completed', contract sum K1,500,000, amount paid K1,800,000.00 (120% - paid figure exceeds contract sum as printed). The previous citation (source 104, tender evaluation report, 29 Dec 2023) states only a tender recommendation and cannot support the completed status; the minutes table is the actual proof (same correction as DB 517, 2026-12-01). Budget corrected to the Appendix 2 contract sum: the K1.9 million previously carried was the tender report's approved budget, not a contract sum.",
                 "source": {
                   "publisher": "Senanga Town Council",
-                  "title": "Procurement Unit tender evaluation report to the Procurement Committee, 29 December 2023: supply and delivery of earth moving equipment under CDF 2023 (approved budget K9,000,000)",
-                  "url": "https://www.senangacouncil.gov.zm/wp-content/uploads/2024/03/EVALUATION-REPORT-SUPPLY-AND-DELIVERY-OF-EARTH-MOVING-EQUIPMENT-.pdf",
-                  "date": "2023-12-29"
+                  "title": "Minutes of the Community/Citizens Stakeholder Meeting for 2025 Budget Preparation (Appendix 2: Capital Projects status table)",
+                  "url": "http://www.senangacouncil.gov.zm/wp-content/uploads/2025/12/Minutes-of-Community-Citizens-Stakeholder-Engagemnet-Meeting-for-2025-Budget-Preparation.pdf",
+                  "date": "2024-12-04"
                 },
                 "fundingYear": 2023
               },
@@ -77398,16 +77419,16 @@ window.CDF_DATA = {
                 "component": "community",
                 "category": "equipment",
                 "contractor": null,
-                "budgetM": 1.9,
+                "budgetM": 1.5,
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": "Marked completed in Senanga Town Council's stakeholder-minutes Appendix 2 capital-projects table (4 Dec 2024), which prints this item's status as completed under the 2023 CDF. Status upgraded from approved in Blitz Run 6.",
+                "note": "Re-cited 2026-12-02 (Daily Blitz): Senanga Town Council stakeholder minutes, 4 Dec 2024, Appendix 2 Capital Projects table, row 31: 'Procurement of TLB Front Loader' (the tractor loader backhoe), 2023 CDF, status printed 'completed', contract sum K1,500,000, amount paid K1,800,000.00 (120% - paid figure exceeds contract sum as printed). The previous citation (source 104, tender evaluation report, 29 Dec 2023) states only a tender recommendation and cannot support the completed status; the minutes table is the actual proof (same correction as DB 517, 2026-12-01). Budget corrected to the Appendix 2 contract sum: the K1.9 million previously carried was the tender report's approved budget, not a contract sum.",
                 "source": {
                   "publisher": "Senanga Town Council",
-                  "title": "Procurement Unit tender evaluation report to the Procurement Committee, 29 December 2023: supply and delivery of earth moving equipment under CDF 2023 (approved budget K9,000,000)",
-                  "url": "https://www.senangacouncil.gov.zm/wp-content/uploads/2024/03/EVALUATION-REPORT-SUPPLY-AND-DELIVERY-OF-EARTH-MOVING-EQUIPMENT-.pdf",
-                  "date": "2023-12-29"
+                  "title": "Minutes of the Community/Citizens Stakeholder Meeting for 2025 Budget Preparation (Appendix 2: Capital Projects status table)",
+                  "url": "http://www.senangacouncil.gov.zm/wp-content/uploads/2025/12/Minutes-of-Community-Citizens-Stakeholder-Engagemnet-Meeting-for-2025-Budget-Preparation.pdf",
+                  "date": "2024-12-04"
                 },
                 "fundingYear": 2023
               },
@@ -89110,7 +89131,7 @@ window.CDF_DATA = {
                 "id": 1690,
                 "url": "projects/1690-construction-of-lweba-bridge.html",
                 "name": "Construction of Lweba Bridge",
-                "ward": "Chibeleka",
+                "ward": "Matanda",
                 "component": "community",
                 "category": "infrastructure",
                 "contractor": null,
@@ -89118,12 +89139,12 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": "Status as published in the Mansa Municipal Council list 'MANSA CENTRAL CDF PROJECTS FROM 2022-2024' (source 526, read 2026-11-03).",
+                "note": "Re-cited and ward corrected 2026-12-02 (Daily Blitz): the completion proof is the Mansa Municipal Council list 'MANSA CENTRAL CDF PROJECTS FROM 2022-2024' (source 526), 2022 section, row 2: 'Construction of Lweba Bridge', budget K536,866.00, status printed 'Completed' (visually verified by the coordinator). The previous citation (source 452, the 12 Apr 2023 CDFC progress report) records the bridge at 'execution stage' and cannot support the completed status. Ward corrected from Chibeleka to Matanda: Matanda is the location the source 452 progress report prints for this bridge; Chibeleka is supported by neither document, and source 526 prints no ward.",
                 "source": {
                   "publisher": "Mansa Municipal Council",
-                  "title": "Mansa Central CDFC Minutes, 12 April 2023 - Progress Report on the 2022 Projects (MMC/CDC/59/04/23), in Mansa Central CDF 2023 Report",
-                  "url": "https://www.mansacouncil.gov.zm/wp-content/uploads/2024/09/Mansa-Central-Constituency-Development-Fund-2023-Report.pdf",
-                  "date": "2023-04-12"
+                  "title": "MANSA CENTRAL CDF PROJECTS FROM 2022-2024 (council project list by funding year, prepared 14 Nov 2025)",
+                  "url": "https://www.mansacouncil.gov.zm/wp-content/uploads/2025/11/MANSA-CENTRAL-CDF-PROJECTS-FROM-2022-2024.pdf",
+                  "date": "2025-11-14"
                 },
                 "fundingYear": 2022
               },
@@ -101250,7 +101271,7 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4442,
+    "totalProjects": 4443,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
@@ -101401,12 +101422,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Southern",
-        "tracked": 746,
-        "completed": 219,
+        "tracked": 747,
+        "completed": 220,
         "underway": 38,
         "approved": 487,
         "other": 2,
-        "completedPct": 29.4,
+        "completedPct": 29.5,
         "ruralPct": 74.3,
         "urbanPct": 25.7
       },
@@ -101506,8 +101527,8 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3123,
-        "completed": 893,
+        "projects": 3124,
+        "completed": 894,
         "pct": 28.6
       },
       {
@@ -101542,7 +101563,7 @@ window.CDF_DATA = {
       },
       {
         "cat": "Other community works",
-        "ruralN": 539,
+        "ruralN": 540,
         "urbanN": 181,
         "ruralPct": 17.3,
         "urbanPct": 20.9
@@ -101571,10 +101592,10 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4442,
+    "total": 4443,
     "statuses": {
       "approved": 2979,
-      "completed": 1095,
+      "completed": 1096,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 309,
