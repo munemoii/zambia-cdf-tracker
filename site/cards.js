@@ -1747,16 +1747,17 @@ window.CDF_CARDS = {
    "neverStarted": 2
   },
   "published": {
-   "named": 44,
-   "completed": 20,
+   "named": 45,
+   "completed": 21,
    "inProgress": 8,
    "approved": 16,
    "stalled": 0,
    "notStated": 0,
-   "held": 2
+   "held": 1
   },
   "publishers": [
-   "Kafue Town Council"
+   "Kafue Town Council",
+   "National Assembly of Zambia"
   ]
  },
  "kanyama": {

@@ -301,15 +301,15 @@ window.CDF_DATA = {
   "pilot": {
     "name": "Lusaka",
     "province": "Lusaka",
-    "totalProjects": 255,
+    "totalProjects": 256,
     "fundingYears": {
       "2022": 44,
-      "2023": 23,
+      "2023": 24,
       "2024": 12,
       "2025": 63,
       "2026": 57
     },
-    "fundingYearKnown": 199,
+    "fundingYearKnown": 200,
     "constituencies": [
       {
         "name": "Chawama",
@@ -3730,10 +3730,10 @@ window.CDF_DATA = {
       {
         "name": "Kafue",
         "url": "constituencies/kafue.html",
-        "count": 44,
+        "count": 45,
         "budgetM": 20.24,
         "statusCounts": {
-          "completed": 20,
+          "completed": 21,
           "approved": 16,
           "in_progress": 8
         },
@@ -4056,6 +4056,27 @@ window.CDF_DATA = {
               "title": "Kafue Town Council Constituency Development Fund Newsletter, May 2024 (2022 and 2023 CDF project update tables)",
               "url": "https://www.kafuecouncil.gov.zm/wp-content/uploads/2024/09/Kafue-Town-Council-CDF-Newsletter-2024-4.pdf",
               "date": "2024-05"
+            },
+            "fundingYear": 2023
+          },
+          {
+            "id": 88,
+            "url": "projects/88-construction-of-health-post-in-chipongwe-with-incinerator-and-water-supply.html",
+            "name": "Construction of health post in Chipongwe with incinerator and water supply",
+            "ward": "Shimabala",
+            "component": "community",
+            "category": "health",
+            "contractor": null,
+            "budgetM": null,
+            "status": "completed",
+            "completionPct": null,
+            "photo": null,
+            "note": "Restored 2026-12-03 (Blitz Confirm pass 27) after demotion earlier the same day. The demotion was right that the row's cited source (source 25, Kafue Town Council CDF Newsletter, May 2024) proves approval only: re-read first-hand this pass, the project appears only in the '2023 CDF PROJECT UPDATE — Approved CDF Projects' table (Shimabala ward, Chipongwe zone; scope of works; no status) and nowhere in the newsletter's constructed-and-handed-over section. But completion is proved by the National Assembly article 'Chipongwe Receives New Health Post' (node/12153), read first-hand this pass: Kafue MP Hon. Mirriam Chonya 'handed over Chipongwe Clinic constructed using the 2023 Constituency Development Fund in Shimabala Ward on Tuesday 15th October, 2024' — the proof recorded as upgrade instruction U2 in Blitz Run 15, which was never cited on the row. The row is restored as completed / FY2023 / Shimabala citing that article; the newsletter remains the source for the approved scope (incinerator and water supply). No amount is published by either source.",
+            "source": {
+              "publisher": "National Assembly of Zambia",
+              "title": "Chipongwe Receives New Health Post (handover of Chipongwe Clinic, 2023 CDF, Shimabala Ward, 15 October 2024)",
+              "url": "https://www.parliament.gov.zm/node/12153",
+              "date": "2024-10-15"
             },
             "fundingYear": 2023
           },
@@ -8408,7 +8429,7 @@ window.CDF_DATA = {
             "name": "Chipangali",
             "url": "constituencies/chipangali.html",
             "count": 5,
-            "budgetM": 4.37,
+            "budgetM": 4.75,
             "statusCounts": {
               "ongoing": 1,
               "completed": 4
@@ -8422,11 +8443,11 @@ window.CDF_DATA = {
                 "component": "community",
                 "category": "sanitation",
                 "contractor": null,
-                "budgetM": 0.7,
+                "budgetM": 1.0869,
                 "status": "ongoing",
                 "completionPct": 75.0,
                 "photo": null,
-                "note": "Landed 2026-12-03 (Daily Blitz): Chipangali Town Council's article 'CDF UPDATE: MKANDA LOCAL COURT ABLUTION BLOCK AT 75% COMPLETION', read in full by the coordinator, states: 'Construction works on the Ablution Block at Mkanda Local Court have reached 75% completion under the Constituency Development Fund (CDF), with a construction contract sum of K700,000.31.' The article states no water reticulation element, no funding year, no ward and no contractor, so none is published. The combined held row 'Ablution and Water Reticulation System at Mkanda Local Court' (eastern/held.csv, from the council's 2024 CDFC recommendation list, with a K350,000 engineer's estimate — an estimate is never a budget) stays held for its unproved combined scope; this row carries only the ablution block the council's article plainly states.",
+                "note": "Corrected 2026-12-03 (Blitz Confirm pass 27): Chipangali Town Council's article 'CDF UPDATE: MKANDA LOCAL COURT ABLUTION BLOCK AT 75% COMPLETION' (?p=4274), re-read first-hand in the live browser in this pass, states: 'Construction works on the Ablution Block at Mkanda Local Court have reached 75% completion under the Constituency Development Fund (CDF). The project which is valued at K1,086,940.76 will improve sanitation and hygiene conditions for court users and staff.' The amount carried is the article's stated value, K1,086,940.76. The figure landed earlier the same day (K700,000.31, described as a contract sum) does not appear in the article as read and has been removed. The article states no water reticulation element, no funding year, no ward and no contractor, so none is published. The combined held row 'Ablution and Water Reticulation System at Mkanda Local Court' (eastern/held.csv, from the council's 2024 CDFC recommendation list, with a K350,000 engineer's estimate — an estimate is never a budget) stays held for its unproved combined scope; this row carries only the ablution block the council's article plainly states.",
                 "source": {
                   "publisher": "Chipangali Town Council",
                   "title": "CDF UPDATE: MKANDA LOCAL COURT ABLUTION BLOCK AT 75% COMPLETION (council article)",
@@ -92182,15 +92203,15 @@ window.CDF_DATA = {
       {
         "name": "Lusaka",
         "province": "Lusaka",
-        "totalProjects": 255,
+        "totalProjects": 256,
         "fundingYears": {
           "2022": 44,
-          "2023": 23,
+          "2023": 24,
           "2024": 12,
           "2025": 63,
           "2026": 57
         },
-        "fundingYearKnown": 199,
+        "fundingYearKnown": 200,
         "constituencies": [
           {
             "name": "Chawama",
@@ -95611,10 +95632,10 @@ window.CDF_DATA = {
           {
             "name": "Kafue",
             "url": "constituencies/kafue.html",
-            "count": 44,
+            "count": 45,
             "budgetM": 20.24,
             "statusCounts": {
-              "completed": 20,
+              "completed": 21,
               "approved": 16,
               "in_progress": 8
             },
@@ -95937,6 +95958,27 @@ window.CDF_DATA = {
                   "title": "Kafue Town Council Constituency Development Fund Newsletter, May 2024 (2022 and 2023 CDF project update tables)",
                   "url": "https://www.kafuecouncil.gov.zm/wp-content/uploads/2024/09/Kafue-Town-Council-CDF-Newsletter-2024-4.pdf",
                   "date": "2024-05"
+                },
+                "fundingYear": 2023
+              },
+              {
+                "id": 88,
+                "url": "projects/88-construction-of-health-post-in-chipongwe-with-incinerator-and-water-supply.html",
+                "name": "Construction of health post in Chipongwe with incinerator and water supply",
+                "ward": "Shimabala",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Restored 2026-12-03 (Blitz Confirm pass 27) after demotion earlier the same day. The demotion was right that the row's cited source (source 25, Kafue Town Council CDF Newsletter, May 2024) proves approval only: re-read first-hand this pass, the project appears only in the '2023 CDF PROJECT UPDATE — Approved CDF Projects' table (Shimabala ward, Chipongwe zone; scope of works; no status) and nowhere in the newsletter's constructed-and-handed-over section. But completion is proved by the National Assembly article 'Chipongwe Receives New Health Post' (node/12153), read first-hand this pass: Kafue MP Hon. Mirriam Chonya 'handed over Chipongwe Clinic constructed using the 2023 Constituency Development Fund in Shimabala Ward on Tuesday 15th October, 2024' — the proof recorded as upgrade instruction U2 in Blitz Run 15, which was never cited on the row. The row is restored as completed / FY2023 / Shimabala citing that article; the newsletter remains the source for the approved scope (incinerator and water supply). No amount is published by either source.",
+                "source": {
+                  "publisher": "National Assembly of Zambia",
+                  "title": "Chipongwe Receives New Health Post (handover of Chipongwe Clinic, 2023 CDF, Shimabala Ward, 15 October 2024)",
+                  "url": "https://www.parliament.gov.zm/node/12153",
+                  "date": "2024-10-15"
                 },
                 "fundingYear": 2023
               },
@@ -102183,17 +102225,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4487,
+    "totalProjects": 4488,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
       "2022": 539,
-      "2023": 479,
+      "2023": 480,
       "2024": 694,
       "2025": 1229,
       "2026": 643
     },
-    "fundingYearKnown": 3597
+    "fundingYearKnown": 3598
   },
   "people": {
     "bursaries": [
@@ -102356,12 +102398,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Lusaka",
-        "tracked": 255,
-        "completed": 80,
+        "tracked": 256,
+        "completed": 81,
         "underway": 36,
         "approved": 137,
         "other": 2,
-        "completedPct": 31.4,
+        "completedPct": 31.6,
         "ruralPct": 18.5,
         "urbanPct": 81.5
       },
@@ -102446,9 +102488,9 @@ window.CDF_DATA = {
       {
         "label": "Urban provinces",
         "provinces": 2,
-        "projects": 910,
-        "completed": 145,
-        "pct": 15.9
+        "projects": 911,
+        "completed": 146,
+        "pct": 16.0
       },
       {
         "label": "In between",
@@ -102469,9 +102511,9 @@ window.CDF_DATA = {
       {
         "cat": "Water & sanitation",
         "ruralN": 830,
-        "urbanN": 195,
+        "urbanN": 196,
         "ruralPct": 26.6,
-        "urbanPct": 21.4
+        "urbanPct": 21.5
       },
       {
         "cat": "Other community works",
@@ -102504,10 +102546,10 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4487,
+    "total": 4488,
     "statuses": {
       "approved": 3023,
-      "completed": 1095,
+      "completed": 1096,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 310,

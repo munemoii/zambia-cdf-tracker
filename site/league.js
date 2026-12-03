@@ -2,9 +2,9 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4487,
+  "totalProjects": 4488,
   "attributed": 4277,
-  "unattributed": 210,
+  "unattributed": 211,
   "councils": 113,
   "councilCompleted": 972
  },
@@ -2090,7 +2090,7 @@ window.CDF_LEAGUE = {
  "excluded": [
   {
    "label": "Parliament and constituency offices",
-   "projects": 85
+   "projects": 86
   },
   {
    "label": "The ministry and its provincial offices",
