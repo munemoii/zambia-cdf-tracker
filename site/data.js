@@ -38511,15 +38511,15 @@ window.CDF_DATA = {
       {
         "name": "Copperbelt",
         "province": "Copperbelt",
-        "totalProjects": 611,
+        "totalProjects": 655,
         "fundingYears": {
           "2022": 27,
           "2023": 144,
           "2024": 129,
-          "2025": 155,
+          "2025": 199,
           "2026": 69
         },
-        "fundingYearKnown": 524,
+        "fundingYearKnown": 568,
         "constituencies": [
           {
             "name": "Bwana Mkubwa",
@@ -41557,11 +41557,11 @@ window.CDF_DATA = {
           {
             "name": "Kafulafuta",
             "url": "constituencies/kafulafuta.html",
-            "count": 12,
+            "count": 34,
             "budgetM": 4.77,
             "statusCounts": {
               "completed": 11,
-              "approved": 1
+              "approved": 23
             },
             "projects": [
               {
@@ -41712,6 +41712,90 @@ window.CDF_DATA = {
                 "fundingYear": 2022
               },
               {
+                "id": 4556,
+                "url": "projects/4556-completion-of-1x3-classroom-block-at-nkambo-primary-school.html",
+                "name": "Completion of 1x3 Classroom Block at Nkambo Primary School",
+                "ward": "Ishitwe",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4553,
+                "url": "projects/4553-completion-of-mobe-culvert-bridge.html",
+                "name": "Completion of Mobe Culvert Bridge",
+                "ward": "Ishitwe",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4550,
+                "url": "projects/4550-completion-of-staff-house-at-bangwe-health-post.html",
+                "name": "Completion of Staff House at Bangwe Health Post",
+                "ward": "Chondwe",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4566,
+                "url": "projects/4566-completion-of-storage-shade-at-mutaba-market.html",
+                "name": "Completion of Storage Shade at Mutaba Market",
+                "ward": "Mutaba",
+                "component": "community",
+                "category": "markets",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
                 "id": 1460,
                 "url": "projects/1460-completion-of-a-staff-house-at-muwaya-primary-school.html",
                 "name": "Completion of a staff house at Muwaya Primary School",
@@ -41733,6 +41817,111 @@ window.CDF_DATA = {
                 "fundingYear": 2022
               },
               {
+                "id": 4561,
+                "url": "projects/4561-construction-of-1x2-classroom-block-at-kutesanya.html",
+                "name": "Construction of 1x2 Classroom Block at Kutesanya",
+                "ward": "Mapalo",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4565,
+                "url": "projects/4565-construction-of-1x2-classroom-block-at-mwambachimo-community-school.html",
+                "name": "Construction of 1x2 Classroom Block at Mwambachimo Community School",
+                "ward": "Miengwe",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4569,
+                "url": "projects/4569-construction-of-1x3-classroom-block-at-lubendo-primary-school.html",
+                "name": "Construction of 1x3 Classroom Block at Lubendo Primary School",
+                "ward": "Mwatishi",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4567,
+                "url": "projects/4567-construction-of-1x3-classroom-block-at-mutaba-secondary-school.html",
+                "name": "Construction of 1x3 Classroom Block at Mutaba Secondary School",
+                "ward": "Mutaba",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4554,
+                "url": "projects/4554-construction-of-ablution-block-at-kalamba-community-school.html",
+                "name": "Construction of Ablution Block at Kalamba Community School",
+                "ward": "Ishitwe",
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
                 "id": 1458,
                 "url": "projects/1458-construction-of-mapalo-health-post.html",
                 "name": "Construction of Mapalo Health Post",
@@ -41752,6 +41941,195 @@ window.CDF_DATA = {
                   "date": "2024-02-17"
                 },
                 "fundingYear": 2022
+              },
+              {
+                "id": 4564,
+                "url": "projects/4564-construction-of-phase-1-of-maternity-annex-at-mbotwa-health-centre.html",
+                "name": "Construction of Phase 1 of Maternity Annex at Mbotwa Health Centre",
+                "ward": "Miengwe",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4568,
+                "url": "projects/4568-construction-of-phase-2-of-1x2-classroom-block-at-kapalu-community-school.html",
+                "name": "Construction of Phase 2 of 1x2 Classroom Block at Kapalu Community School",
+                "ward": "Mwatishi",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4570,
+                "url": "projects/4570-construction-of-roads-in-katonte-ward.html",
+                "name": "Construction of Roads in Katonte Ward",
+                "ward": "Katonte",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4555,
+                "url": "projects/4555-construction-of-water-supply-system-at-kalamba-community-school.html",
+                "name": "Construction of Water Supply System at Kalamba Community School",
+                "ward": "Ishitwe",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4557,
+                "url": "projects/4557-construction-of-water-supply-system-at-lupiya-primary-school.html",
+                "name": "Construction of Water Supply System at Lupiya Primary School",
+                "ward": "Majaliwa",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4558,
+                "url": "projects/4558-construction-of-a-local-court-in-chiwala-area.html",
+                "name": "Construction of a Local Court in Chiwala Area",
+                "ward": "Majaliwa",
+                "component": "community",
+                "category": "administration",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4549,
+                "url": "projects/4549-drilling-of-80m-borehole-at-washa-community-school.html",
+                "name": "Drilling of 80m Borehole at Washa Community School",
+                "ward": "Chondwe",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4560,
+                "url": "projects/4560-electrification-of-mapalo-health-post.html",
+                "name": "Electrification of Mapalo Health Post",
+                "ward": "Mapalo",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4559,
+                "url": "projects/4559-installation-of-ceiling-and-tiles-at-mapalo-health-post.html",
+                "name": "Installation of Ceiling and Tiles at Mapalo Health Post",
+                "ward": "Mapalo",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
               },
               {
                 "id": 1450,
@@ -41794,6 +42172,90 @@ window.CDF_DATA = {
                   "date": "2024-07-09"
                 },
                 "fundingYear": null
+              },
+              {
+                "id": 4562,
+                "url": "projects/4562-rehabilitation-of-roads-in-mapalo.html",
+                "name": "Rehabilitation of Roads in Mapalo",
+                "ward": "Mapalo",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4551,
+                "url": "projects/4551-supply-and-delivery-of-medical-equipment-at-bangwe-health-centre.html",
+                "name": "Supply and Delivery of Medical Equipment at Bangwe Health Centre",
+                "ward": "Chondwe",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4552,
+                "url": "projects/4552-supply-and-delivery-of-medical-equipment-at-chondwe-health-centre.html",
+                "name": "Supply and Delivery of Medical Equipment at Chondwe Health Centre",
+                "ward": "Chondwe",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4563,
+                "url": "projects/4563-supply-and-delivery-of-medical-equipment-at-matipa-health-centre.html",
+                "name": "Supply and Delivery of Medical Equipment at Matipa Health Centre",
+                "ward": "Miengwe",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Kafulafuta Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-KAFULAFUTA-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
               },
               {
                 "id": 1456,
@@ -47829,12 +48291,33 @@ window.CDF_DATA = {
           {
             "name": "Masaiti",
             "url": "constituencies/masaiti.html",
-            "count": 3,
+            "count": 25,
             "budgetM": 0,
             "statusCounts": {
-              "approved": 3
+              "approved": 25
             },
             "projects": [
+              {
+                "id": 4530,
+                "url": "projects/4530-completion-of-mipundu-health-post.html",
+                "name": "Completion of Mipundu Health Post",
+                "ward": "Chinondo",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
               {
                 "id": 1464,
                 "url": "projects/1464-construction-of-1x3-classroom-block-at-chola-community-school.html",
@@ -47855,6 +48338,384 @@ window.CDF_DATA = {
                   "date": "2026-06-26"
                 },
                 "fundingYear": null
+              },
+              {
+                "id": 4541,
+                "url": "projects/4541-construction-of-1x2-classroom-block-at-chumameno-primary-school.html",
+                "name": "Construction of 1x2 Classroom Block at Chumameno Primary School",
+                "ward": "Lumano",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4543,
+                "url": "projects/4543-construction-of-1x3-classroom-block-at-fiwale-secondary-school.html",
+                "name": "Construction of 1x3 Classroom Block at Fiwale Secondary School",
+                "ward": "Masangano",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4527,
+                "url": "projects/4527-construction-of-1x3-classroom-block-at-masaiti-day-secondary-school.html",
+                "name": "Construction of 1x3 Classroom Block at Masaiti Day Secondary School",
+                "ward": "Chilulu",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4539,
+                "url": "projects/4539-construction-of-ablution-block-at-jerusalem-community-school.html",
+                "name": "Construction of Ablution Block at Jerusalem Community School",
+                "ward": "Luansobe",
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4536,
+                "url": "projects/4536-construction-of-ablution-block-at-kangwena-community-school.html",
+                "name": "Construction of Ablution Block at Kangwena Community School",
+                "ward": "Katuba",
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4528,
+                "url": "projects/4528-construction-of-ablution-block-at-masaiti-primary-school.html",
+                "name": "Construction of Ablution Block at Masaiti Primary School",
+                "ward": "Chilulu",
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4545,
+                "url": "projects/4545-construction-of-ablution-block-at-matete-health-post.html",
+                "name": "Construction of Ablution Block at Matete Health Post",
+                "ward": "Shimibanga",
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4532,
+                "url": "projects/4532-construction-of-ablution-block-at-mipundu-health-post.html",
+                "name": "Construction of Ablution Block at Mipundu Health Post",
+                "ward": "Chinondo",
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4547,
+                "url": "projects/4547-construction-of-incinerator-and-ash-pits-at-matete-health-post.html",
+                "name": "Construction of Incinerator and Ash Pits at Matete Health Post",
+                "ward": "Shimibanga",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4534,
+                "url": "projects/4534-construction-of-nkulumashiba-culvert-bridge.html",
+                "name": "Construction of Nkulumashiba Culvert Bridge",
+                "ward": "Kamifungo",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4542,
+                "url": "projects/4542-construction-of-staff-house-at-chumameno-primary-school.html",
+                "name": "Construction of Staff House at Chumameno Primary School",
+                "ward": "Lumano",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4538,
+                "url": "projects/4538-construction-of-staff-house-at-jerusalem-community-school.html",
+                "name": "Construction of Staff House at Jerusalem Community School",
+                "ward": "Luansobe",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4535,
+                "url": "projects/4535-construction-of-staff-house-at-kangwena-community-school.html",
+                "name": "Construction of Staff House at Kangwena Community School",
+                "ward": "Katuba",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4531,
+                "url": "projects/4531-construction-of-staff-house-at-mipundu-health-post.html",
+                "name": "Construction of Staff House at Mipundu Health Post",
+                "ward": "Chinondo",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4540,
+                "url": "projects/4540-construction-of-water-supply-system-at-jerusalem-community-school.html",
+                "name": "Construction of Water Supply System at Jerusalem Community School",
+                "ward": "Luansobe",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4537,
+                "url": "projects/4537-construction-of-water-supply-system-at-kangwena-community-school.html",
+                "name": "Construction of Water Supply System at Kangwena Community School",
+                "ward": "Katuba",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4546,
+                "url": "projects/4546-construction-of-water-supply-system-at-matete-health-post.html",
+                "name": "Construction of Water Supply System at Matete Health Post",
+                "ward": "Shimibanga",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4533,
+                "url": "projects/4533-construction-of-water-supply-system-at-mipundu-health-post.html",
+                "name": "Construction of Water Supply System at Mipundu Health Post",
+                "ward": "Chinondo",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
               },
               {
                 "id": 1461,
@@ -47897,6 +48758,69 @@ window.CDF_DATA = {
                   "date": "2024-07-23"
                 },
                 "fundingYear": null
+              },
+              {
+                "id": 4544,
+                "url": "projects/4544-rehabilitation-of-10km-of-miputu-roads.html",
+                "name": "Rehabilitation of 10km of Miputu Roads",
+                "ward": "Miputu",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4548,
+                "url": "projects/4548-supply-and-delivery-of-medical-equipment-for-matete-health-post.html",
+                "name": "Supply and Delivery of Medical Equipment for Matete Health Post",
+                "ward": "Shimibanga",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4529,
+                "url": "projects/4529-supply-and-delivery-of-medical-and-non-medical-equipment-for-lwampesa-health-post.html",
+                "name": "Supply and Delivery of Medical and Non-Medical Equipment for Lwampesa Health Post",
+                "ward": "Chinondo",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "2025 Masaiti Constituency Development Fund — List of Approved Community Projects (PLGO approval letter, 12 June 2025)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2025/06/2025-APPROVED-MASAITI-CDF-COMMUNITY-PROJECTS-.pdf",
+                  "date": "2025-06-12"
+                },
+                "fundingYear": 2025
               }
             ]
           },
@@ -101279,17 +102203,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4443,
+    "totalProjects": 4487,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
       "2022": 539,
       "2023": 480,
       "2024": 694,
-      "2025": 1185,
+      "2025": 1229,
       "2026": 643
     },
-    "fundingYearKnown": 3554
+    "fundingYearKnown": 3598
   },
   "people": {
     "bursaries": [
@@ -101463,12 +102387,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Copperbelt",
-        "tracked": 611,
+        "tracked": 655,
         "completed": 65,
         "underway": 47,
-        "approved": 499,
+        "approved": 543,
         "other": 0,
-        "completedPct": 10.6,
+        "completedPct": 9.9,
         "ruralPct": 17.3,
         "urbanPct": 82.7
       }
@@ -101542,9 +102466,9 @@ window.CDF_DATA = {
       {
         "label": "Urban provinces",
         "provinces": 2,
-        "projects": 867,
+        "projects": 911,
         "completed": 146,
-        "pct": 16.8
+        "pct": 16.0
       },
       {
         "label": "In between",
@@ -101558,51 +102482,51 @@ window.CDF_DATA = {
       {
         "cat": "Education",
         "ruralN": 953,
-        "urbanN": 189,
+        "urbanN": 201,
         "ruralPct": 30.5,
-        "urbanPct": 21.8
+        "urbanPct": 22.1
       },
       {
         "cat": "Water & sanitation",
         "ruralN": 829,
-        "urbanN": 183,
+        "urbanN": 196,
         "ruralPct": 26.5,
-        "urbanPct": 21.1
+        "urbanPct": 21.5
       },
       {
         "cat": "Other community works",
         "ruralN": 540,
-        "urbanN": 181,
+        "urbanN": 183,
         "ruralPct": 17.3,
-        "urbanPct": 20.9
+        "urbanPct": 20.1
       },
       {
         "cat": "Health",
         "ruralN": 562,
-        "urbanN": 143,
+        "urbanN": 155,
         "ruralPct": 18.0,
-        "urbanPct": 16.5
+        "urbanPct": 17.0
       },
       {
         "cat": "Roads & bridges",
         "ruralN": 187,
-        "urbanN": 140,
+        "urbanN": 145,
         "ruralPct": 6.0,
-        "urbanPct": 16.1
+        "urbanPct": 15.9
       },
       {
         "cat": "Police & security",
         "ruralN": 53,
         "urbanN": 31,
         "ruralPct": 1.7,
-        "urbanPct": 3.6
+        "urbanPct": 3.4
       }
     ]
   },
   "record": {
-    "total": 4443,
+    "total": 4487,
     "statuses": {
-      "approved": 2979,
+      "approved": 3023,
       "completed": 1096,
       "funded": 10,
       "in_progress": 38,
@@ -101610,8 +102534,8 @@ window.CDF_DATA = {
       "stalled": 10,
       "unknown": 1
     },
-    "completedPct": 24.7,
-    "approvedPct": 67.3,
+    "completedPct": 24.4,
+    "approvedPct": 67.6,
     "withPhoto": 25,
     "constituencies": 156,
     "provinces": 10

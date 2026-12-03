@@ -489,13 +489,13 @@ window.CDF_CARDS = {
    "neverStarted": 1
   },
   "published": {
-   "named": 12,
+   "named": 34,
    "completed": 11,
    "inProgress": 0,
-   "approved": 1,
+   "approved": 23,
    "stalled": 0,
    "notStated": 0,
-   "held": 3
+   "held": 21
   },
   "publishers": [
    "Masaiti Town Council",
@@ -674,15 +674,16 @@ window.CDF_CARDS = {
    "neverStarted": 2
   },
   "published": {
-   "named": 3,
+   "named": 25,
    "completed": 0,
    "inProgress": 0,
-   "approved": 3,
+   "approved": 25,
    "stalled": 0,
    "notStated": 0,
    "held": 7
   },
   "publishers": [
+   "Masaiti Town Council",
    "ZPPA e-GP (Masaiti Town Council)"
   ]
  },

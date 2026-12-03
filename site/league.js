@@ -2,8 +2,8 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4443,
-  "attributed": 4234,
+  "totalProjects": 4487,
+  "attributed": 4278,
   "unattributed": 209,
   "councils": 113,
   "councilCompleted": 974
@@ -759,27 +759,6 @@ window.CDF_LEAGUE = {
    "rank": 41
   },
   {
-   "council": "Masaiti Town Council",
-   "named": 15,
-   "completed": 11,
-   "statusPct": 100,
-   "yearPct": 73,
-   "amountPct": 67,
-   "composite": 80.0,
-   "latest": "2026-06-26",
-   "constituencies": [
-    {
-     "name": "Kafulafuta",
-     "slug": "kafulafuta"
-    },
-    {
-     "name": "Masaiti",
-     "slug": "masaiti"
-    }
-   ],
-   "rank": 42
-  },
-  {
    "council": "Solwezi Municipal Council",
    "named": 27,
    "completed": 3,
@@ -794,7 +773,7 @@ window.CDF_LEAGUE = {
      "slug": "solwezi-central"
     }
    ],
-   "rank": 43
+   "rank": 42
   },
   {
    "council": "Kaoma Town Council",
@@ -811,7 +790,7 @@ window.CDF_LEAGUE = {
      "slug": "mangango"
     }
    ],
-   "rank": 44
+   "rank": 43
   },
   {
    "council": "Kafue Town Council",
@@ -828,7 +807,7 @@ window.CDF_LEAGUE = {
      "slug": "kafue"
     }
    ],
-   "rank": 45
+   "rank": 44
   },
   {
    "council": "Kazungula Town Council",
@@ -845,7 +824,7 @@ window.CDF_LEAGUE = {
      "slug": "katombola"
     }
    ],
-   "rank": 46
+   "rank": 45
   },
   {
    "council": "Mbala Municipal Council",
@@ -862,7 +841,7 @@ window.CDF_LEAGUE = {
      "slug": "mbala"
     }
    ],
-   "rank": 47
+   "rank": 46
   },
   {
    "council": "Chinsali Municipal Council",
@@ -879,7 +858,7 @@ window.CDF_LEAGUE = {
      "slug": "chinsali"
     }
    ],
-   "rank": 48
+   "rank": 47
   },
   {
    "council": "Chibombo Town Council",
@@ -900,7 +879,7 @@ window.CDF_LEAGUE = {
      "slug": "keembe"
     }
    ],
-   "rank": 49
+   "rank": 48
   },
   {
    "council": "Kabompo Town Council",
@@ -917,7 +896,7 @@ window.CDF_LEAGUE = {
      "slug": "kabompo"
     }
    ],
-   "rank": 50
+   "rank": 49
   },
   {
    "council": "Kalabo Town Council",
@@ -938,7 +917,7 @@ window.CDF_LEAGUE = {
      "slug": "liuwa"
     }
    ],
-   "rank": 51
+   "rank": 50
   },
   {
    "council": "Nsama Town Council",
@@ -955,7 +934,7 @@ window.CDF_LEAGUE = {
      "slug": "chimbamilonga"
     }
    ],
-   "rank": 52
+   "rank": 51
   },
   {
    "council": "Limulunga Town Council",
@@ -972,7 +951,7 @@ window.CDF_LEAGUE = {
      "slug": "luena"
     }
    ],
-   "rank": 53
+   "rank": 52
   },
   {
    "council": "Nkeyema Town Council",
@@ -989,7 +968,7 @@ window.CDF_LEAGUE = {
      "slug": "nkeyema"
     }
    ],
-   "rank": 54
+   "rank": 53
   },
   {
    "council": "Chongwe Municipal Council",
@@ -1006,7 +985,7 @@ window.CDF_LEAGUE = {
      "slug": "chongwe"
     }
    ],
-   "rank": 55
+   "rank": 54
   },
   {
    "council": "Mufulira Municipal Council",
@@ -1031,7 +1010,7 @@ window.CDF_LEAGUE = {
      "slug": "mufulira"
     }
    ],
-   "rank": 56
+   "rank": 55
   },
   {
    "council": "Lunte Town Council",
@@ -1048,7 +1027,7 @@ window.CDF_LEAGUE = {
      "slug": "lunte"
     }
    ],
-   "rank": 57
+   "rank": 56
   },
   {
    "council": "Chadiza Town Council",
@@ -1065,7 +1044,7 @@ window.CDF_LEAGUE = {
      "slug": "chadiza"
     }
    ],
-   "rank": 58
+   "rank": 57
   },
   {
    "council": "Sinda Town Council",
@@ -1086,7 +1065,7 @@ window.CDF_LEAGUE = {
      "slug": "sinda"
     }
    ],
-   "rank": 59
+   "rank": 58
   },
   {
    "council": "Mpika Town Council",
@@ -1101,6 +1080,27 @@ window.CDF_LEAGUE = {
     {
      "name": "Mpika Central",
      "slug": "mpika-central"
+    }
+   ],
+   "rank": 59
+  },
+  {
+   "council": "Masaiti Town Council",
+   "named": 59,
+   "completed": 11,
+   "statusPct": 100,
+   "yearPct": 93,
+   "amountPct": 17,
+   "composite": 70.0,
+   "latest": "2026-06-26",
+   "constituencies": [
+    {
+     "name": "Kafulafuta",
+     "slug": "kafulafuta"
+    },
+    {
+     "name": "Masaiti",
+     "slug": "masaiti"
     }
    ],
    "rank": 60
