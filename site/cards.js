@@ -949,9 +949,9 @@ window.CDF_CARDS = {
    "neverStarted": 3
   },
   "published": {
-   "named": 4,
+   "named": 5,
    "completed": 4,
-   "inProgress": 0,
+   "inProgress": 1,
    "approved": 0,
    "stalled": 0,
    "notStated": 0,
@@ -1747,13 +1747,13 @@ window.CDF_CARDS = {
    "neverStarted": 2
   },
   "published": {
-   "named": 45,
-   "completed": 21,
+   "named": 44,
+   "completed": 20,
    "inProgress": 8,
    "approved": 16,
    "stalled": 0,
    "notStated": 0,
-   "held": 1
+   "held": 2
   },
   "publishers": [
    "Kafue Town Council"
@@ -1940,7 +1940,8 @@ window.CDF_CARDS = {
   },
   "publishers": [
    "Isoka Town Council",
-   "Zambia News and Information Services (ZANIS)"
+   "Zambia News and Information Services (ZANIS)",
+   "Muchinga Province Provincial Administration (ZANIS)"
   ]
  },
  "kanchibiya": {

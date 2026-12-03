@@ -301,15 +301,15 @@ window.CDF_DATA = {
   "pilot": {
     "name": "Lusaka",
     "province": "Lusaka",
-    "totalProjects": 256,
+    "totalProjects": 255,
     "fundingYears": {
       "2022": 44,
-      "2023": 24,
+      "2023": 23,
       "2024": 12,
       "2025": 63,
       "2026": 57
     },
-    "fundingYearKnown": 200,
+    "fundingYearKnown": 199,
     "constituencies": [
       {
         "name": "Chawama",
@@ -3730,10 +3730,10 @@ window.CDF_DATA = {
       {
         "name": "Kafue",
         "url": "constituencies/kafue.html",
-        "count": 45,
+        "count": 44,
         "budgetM": 20.24,
         "statusCounts": {
-          "completed": 21,
+          "completed": 20,
           "approved": 16,
           "in_progress": 8
         },
@@ -4048,27 +4048,6 @@ window.CDF_DATA = {
             "contractor": null,
             "budgetM": null,
             "status": "approved",
-            "completionPct": null,
-            "photo": null,
-            "note": null,
-            "source": {
-              "publisher": "Kafue Town Council",
-              "title": "Kafue Town Council Constituency Development Fund Newsletter, May 2024 (2022 and 2023 CDF project update tables)",
-              "url": "https://www.kafuecouncil.gov.zm/wp-content/uploads/2024/09/Kafue-Town-Council-CDF-Newsletter-2024-4.pdf",
-              "date": "2024-05"
-            },
-            "fundingYear": 2023
-          },
-          {
-            "id": 88,
-            "url": "projects/88-construction-of-health-post-in-chipongwe-with-incinerator-and-water-supply.html",
-            "name": "Construction of health post in Chipongwe with incinerator and water supply",
-            "ward": "Shimabala",
-            "component": "community",
-            "category": "health",
-            "contractor": null,
-            "budgetM": null,
-            "status": "completed",
             "completionPct": null,
             "photo": null,
             "note": null,
@@ -5867,7 +5846,7 @@ window.CDF_DATA = {
       {
         "name": "Eastern",
         "province": "Eastern",
-        "totalProjects": 781,
+        "totalProjects": 782,
         "fundingYears": {
           "2022": 139,
           "2023": 56,
@@ -8428,12 +8407,34 @@ window.CDF_DATA = {
           {
             "name": "Chipangali",
             "url": "constituencies/chipangali.html",
-            "count": 4,
-            "budgetM": 3.67,
+            "count": 5,
+            "budgetM": 4.37,
             "statusCounts": {
+              "ongoing": 1,
               "completed": 4
             },
             "projects": [
+              {
+                "id": 4571,
+                "url": "projects/4571-ablution-block-at-mkanda-local-court.html",
+                "name": "Ablution Block at Mkanda Local Court",
+                "ward": null,
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": 0.7,
+                "status": "ongoing",
+                "completionPct": 75.0,
+                "photo": null,
+                "note": "Landed 2026-12-03 (Daily Blitz): Chipangali Town Council's article 'CDF UPDATE: MKANDA LOCAL COURT ABLUTION BLOCK AT 75% COMPLETION', read in full by the coordinator, states: 'Construction works on the Ablution Block at Mkanda Local Court have reached 75% completion under the Constituency Development Fund (CDF), with a construction contract sum of K700,000.31.' The article states no water reticulation element, no funding year, no ward and no contractor, so none is published. The combined held row 'Ablution and Water Reticulation System at Mkanda Local Court' (eastern/held.csv, from the council's 2024 CDFC recommendation list, with a K350,000 engineer's estimate — an estimate is never a budget) stays held for its unproved combined scope; this row carries only the ablution block the council's article plainly states.",
+                "source": {
+                  "publisher": "Chipangali Town Council",
+                  "title": "CDF UPDATE: MKANDA LOCAL COURT ABLUTION BLOCK AT 75% COMPLETION (council article)",
+                  "url": "https://www.chipangalicouncil.gov.zm/?p=4274",
+                  "date": "2026-05-26"
+                },
+                "fundingYear": null
+              },
               {
                 "id": 1735,
                 "url": "projects/1735-motor-grader.html",
@@ -90008,12 +90009,12 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": "Status as published in the Mansa Municipal Council list 'MANSA CENTRAL CDF PROJECTS FROM 2022-2024' (source 526, read 2026-11-03).",
+                "note": "Re-cited 2026-12-03 (Daily Blitz): the completion proof is the Mansa Municipal Council list 'MANSA CENTRAL CDF PROJECTS FROM 2022-2024' (source 526), 2022 section, S/N 13: 'Construction of 1*3 classroom at Mashimi primary school', budget K849,489.58 (the figure carried), status printed 'Completed' (verified on the coordinator's live-browser leg; the list prints no ward, and the ward carried is Mashimi). The previous citation (source 452, the 12 Apr 2023 CDFC progress report) records this project at tendering stage with an allocation of K591,986.29 at 'Musaba' for 'Mashimi Community School' and cannot support the completed status; source 526 contains no Musaba entry. Same correction class as DB 1690 (2026-12-02) and DB 517 (2026-12-01).",
                 "source": {
                   "publisher": "Mansa Municipal Council",
-                  "title": "Mansa Central CDFC Minutes, 12 April 2023 - Progress Report on the 2022 Projects (MMC/CDC/59/04/23), in Mansa Central CDF 2023 Report",
-                  "url": "https://www.mansacouncil.gov.zm/wp-content/uploads/2024/09/Mansa-Central-Constituency-Development-Fund-2023-Report.pdf",
-                  "date": "2023-04-12"
+                  "title": "MANSA CENTRAL CDF PROJECTS FROM 2022-2024 (council project list by funding year, prepared 14 Nov 2025)",
+                  "url": "https://www.mansacouncil.gov.zm/wp-content/uploads/2025/11/MANSA-CENTRAL-CDF-PROJECTS-FROM-2022-2024.pdf",
+                  "date": "2025-11-14"
                 },
                 "fundingYear": 2022
               },
@@ -92181,15 +92182,15 @@ window.CDF_DATA = {
       {
         "name": "Lusaka",
         "province": "Lusaka",
-        "totalProjects": 256,
+        "totalProjects": 255,
         "fundingYears": {
           "2022": 44,
-          "2023": 24,
+          "2023": 23,
           "2024": 12,
           "2025": 63,
           "2026": 57
         },
-        "fundingYearKnown": 200,
+        "fundingYearKnown": 199,
         "constituencies": [
           {
             "name": "Chawama",
@@ -95610,10 +95611,10 @@ window.CDF_DATA = {
           {
             "name": "Kafue",
             "url": "constituencies/kafue.html",
-            "count": 45,
+            "count": 44,
             "budgetM": 20.24,
             "statusCounts": {
-              "completed": 21,
+              "completed": 20,
               "approved": 16,
               "in_progress": 8
             },
@@ -95928,27 +95929,6 @@ window.CDF_DATA = {
                 "contractor": null,
                 "budgetM": null,
                 "status": "approved",
-                "completionPct": null,
-                "photo": null,
-                "note": null,
-                "source": {
-                  "publisher": "Kafue Town Council",
-                  "title": "Kafue Town Council Constituency Development Fund Newsletter, May 2024 (2022 and 2023 CDF project update tables)",
-                  "url": "https://www.kafuecouncil.gov.zm/wp-content/uploads/2024/09/Kafue-Town-Council-CDF-Newsletter-2024-4.pdf",
-                  "date": "2024-05"
-                },
-                "fundingYear": 2023
-              },
-              {
-                "id": 88,
-                "url": "projects/88-construction-of-health-post-in-chipongwe-with-incinerator-and-water-supply.html",
-                "name": "Construction of health post in Chipongwe with incinerator and water supply",
-                "ward": "Shimabala",
-                "component": "community",
-                "category": "health",
-                "contractor": null,
-                "budgetM": null,
-                "status": "completed",
                 "completionPct": null,
                 "photo": null,
                 "note": null,
@@ -98402,7 +98382,7 @@ window.CDF_DATA = {
             "name": "Isoka",
             "url": "constituencies/isoka.html",
             "count": 34,
-            "budgetM": 4.94,
+            "budgetM": 5.54,
             "statusCounts": {
               "completed": 15,
               "approved": 19
@@ -98836,16 +98816,16 @@ window.CDF_DATA = {
                 "component": "community",
                 "category": "sanitation",
                 "contractor": null,
-                "budgetM": null,
+                "budgetM": 0.6015,
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": " ZANIS (6 June 2026) lists this project among seven CDF projects commissioned in Isoka District (combined value over K7.5 million).",
+                "note": "Re-cited and budget pinned 2026-12-03 (Daily Blitz): the completion proof is the Muchinga Province Provincial Administration article 'GOVT COMMISSIONS OVER K7.5M IN CDF PROJECTS IN ISOKA' (8 June 2026, read in full on the coordinator's live-browser leg), which names 'The Sansamwenje Market Ablution Block (K601,503)' among seven CDF projects commissioned and handed over in Isoka District. Budget pinned to the article's K601,503 (the row previously carried no amount). The previous citation (source 451, Isoka Town Council Newsletter, June 2023) lists this project only in its 2023 approved-projects table and cannot support the completed status. The article is the published form of the ZANIS report (6 June 2026) the row's note previously rested on.",
                 "source": {
-                  "publisher": "Isoka Town Council",
-                  "title": "Isoka Town Council Newsletter - June 2023 (CDF edition): 2023 CDF Community Projects table and \"Government Approves K20 Million CDF Projects for 2023\"",
-                  "url": "http://www.isokacouncil.gov.zm/wp-content/uploads/2024/02/Isoka-Town-Council-Newsletter-JUNE-final.pdf",
-                  "date": "2023-06-30"
+                  "publisher": "Muchinga Province Provincial Administration (ZANIS)",
+                  "title": "GOVT COMMISSIONS OVER K7.5M IN CDF PROJECTS IN ISOKA (provincial administration article)",
+                  "url": "https://www.muc.gov.zm/?p=4954",
+                  "date": "2026-06-08"
                 },
                 "fundingYear": 2023
               },
@@ -102208,12 +102188,12 @@ window.CDF_DATA = {
       "2020": 2,
       "2021": 11,
       "2022": 539,
-      "2023": 480,
+      "2023": 479,
       "2024": 694,
       "2025": 1229,
       "2026": 643
     },
-    "fundingYearKnown": 3598
+    "fundingYearKnown": 3597
   },
   "people": {
     "bursaries": [
@@ -102310,9 +102290,9 @@ window.CDF_DATA = {
       },
       {
         "name": "Eastern",
-        "tracked": 781,
+        "tracked": 782,
         "completed": 111,
-        "underway": 54,
+        "underway": 55,
         "approved": 616,
         "other": 0,
         "completedPct": 14.2,
@@ -102376,12 +102356,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Lusaka",
-        "tracked": 256,
-        "completed": 81,
+        "tracked": 255,
+        "completed": 80,
         "underway": 36,
         "approved": 137,
         "other": 2,
-        "completedPct": 31.6,
+        "completedPct": 31.4,
         "ruralPct": 18.5,
         "urbanPct": 81.5
       },
@@ -102459,16 +102439,16 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3124,
+        "projects": 3125,
         "completed": 894,
         "pct": 28.6
       },
       {
         "label": "Urban provinces",
         "provinces": 2,
-        "projects": 911,
-        "completed": 146,
-        "pct": 16.0
+        "projects": 910,
+        "completed": 145,
+        "pct": 15.9
       },
       {
         "label": "In between",
@@ -102488,10 +102468,10 @@ window.CDF_DATA = {
       },
       {
         "cat": "Water & sanitation",
-        "ruralN": 829,
-        "urbanN": 196,
-        "ruralPct": 26.5,
-        "urbanPct": 21.5
+        "ruralN": 830,
+        "urbanN": 195,
+        "ruralPct": 26.6,
+        "urbanPct": 21.4
       },
       {
         "cat": "Other community works",
@@ -102527,10 +102507,10 @@ window.CDF_DATA = {
     "total": 4487,
     "statuses": {
       "approved": 3023,
-      "completed": 1096,
+      "completed": 1095,
       "funded": 10,
       "in_progress": 38,
-      "ongoing": 309,
+      "ongoing": 310,
       "stalled": 10,
       "unknown": 1
     },

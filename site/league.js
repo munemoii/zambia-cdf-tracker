@@ -3,10 +3,10 @@
 window.CDF_LEAGUE = {
  "meta": {
   "totalProjects": 4487,
-  "attributed": 4278,
-  "unattributed": 209,
+  "attributed": 4277,
+  "unattributed": 210,
   "councils": 113,
-  "councilCompleted": 974
+  "councilCompleted": 972
  },
  "councils": [
   {
@@ -572,23 +572,6 @@ window.CDF_LEAGUE = {
    "rank": 30
   },
   {
-   "council": "Chipangali Town Council",
-   "named": 4,
-   "completed": 4,
-   "statusPct": 100,
-   "yearPct": 100,
-   "amountPct": 50,
-   "composite": 83.3,
-   "latest": "2025-03-26",
-   "constituencies": [
-    {
-     "name": "Chipangali",
-     "slug": "chipangali"
-    }
-   ],
-   "rank": 31
-  },
-  {
    "council": "Chirundu Town Council",
    "named": 4,
    "completed": 2,
@@ -603,7 +586,7 @@ window.CDF_LEAGUE = {
      "slug": "chirundu"
     }
    ],
-   "rank": 32
+   "rank": 31
   },
   {
    "council": "Mungwi Town Council",
@@ -620,7 +603,7 @@ window.CDF_LEAGUE = {
      "slug": "malole"
     }
    ],
-   "rank": 33
+   "rank": 32
   },
   {
    "council": "Lufwanyama Town Council",
@@ -637,7 +620,7 @@ window.CDF_LEAGUE = {
      "slug": "lufwanyama"
     }
    ],
-   "rank": 34
+   "rank": 33
   },
   {
    "council": "Lumezi Town Council",
@@ -654,7 +637,7 @@ window.CDF_LEAGUE = {
      "slug": "lumezi"
     }
    ],
-   "rank": 35
+   "rank": 34
   },
   {
    "council": "Lukulu Town Council",
@@ -671,7 +654,7 @@ window.CDF_LEAGUE = {
      "slug": "lukulu-east"
     }
    ],
-   "rank": 36
+   "rank": 35
   },
   {
    "council": "Chienge Town Council",
@@ -688,7 +671,7 @@ window.CDF_LEAGUE = {
      "slug": "chiengi"
     }
    ],
-   "rank": 37
+   "rank": 36
   },
   {
    "council": "Mushindamo Town Council",
@@ -705,7 +688,7 @@ window.CDF_LEAGUE = {
      "slug": "solwezi-east"
     }
    ],
-   "rank": 38
+   "rank": 37
   },
   {
    "council": "Mufumbwe Town Council",
@@ -722,7 +705,7 @@ window.CDF_LEAGUE = {
      "slug": "mufumbwe"
     }
    ],
-   "rank": 39
+   "rank": 38
   },
   {
    "council": "Lunga Town Council",
@@ -739,7 +722,7 @@ window.CDF_LEAGUE = {
      "slug": "luapula"
     }
    ],
-   "rank": 40
+   "rank": 39
   },
   {
    "council": "Nalolo Town Council",
@@ -754,6 +737,23 @@ window.CDF_LEAGUE = {
     {
      "name": "Nalolo",
      "slug": "nalolo"
+    }
+   ],
+   "rank": 40
+  },
+  {
+   "council": "Chipangali Town Council",
+   "named": 5,
+   "completed": 4,
+   "statusPct": 100,
+   "yearPct": 80,
+   "amountPct": 60,
+   "composite": 80.0,
+   "latest": "2026-05-26",
+   "constituencies": [
+    {
+     "name": "Chipangali",
+     "slug": "chipangali"
     }
    ],
    "rank": 41
@@ -794,12 +794,12 @@ window.CDF_LEAGUE = {
   },
   {
    "council": "Kafue Town Council",
-   "named": 45,
-   "completed": 21,
+   "named": 44,
+   "completed": 20,
    "statusPct": 100,
    "yearPct": 100,
-   "amountPct": 31,
-   "composite": 77.0,
+   "amountPct": 32,
+   "composite": 77.3,
    "latest": "2026-03-05",
    "constituencies": [
     {
@@ -1145,11 +1145,11 @@ window.CDF_LEAGUE = {
   },
   {
    "council": "Isoka Town Council",
-   "named": 30,
-   "completed": 11,
+   "named": 29,
+   "completed": 10,
    "statusPct": 100,
-   "yearPct": 87,
-   "amountPct": 20,
+   "yearPct": 86,
+   "amountPct": 21,
    "composite": 69.0,
    "latest": "2025-12-08",
    "constituencies": [
@@ -2098,7 +2098,7 @@ window.CDF_LEAGUE = {
   },
   {
    "label": "Provincial administrations and the government news agency (ZANIS)",
-   "projects": 40
+   "projects": 41
   },
   {
    "label": "News outlets republishing council statements",
