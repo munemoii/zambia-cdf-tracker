@@ -2,11 +2,11 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4492,
-  "attributed": 4281,
+  "totalProjects": 4491,
+  "attributed": 4280,
   "unattributed": 211,
   "councils": 113,
-  "councilCompleted": 974
+  "councilCompleted": 973
  },
  "councils": [
   {
@@ -396,8 +396,8 @@ window.CDF_LEAGUE = {
   },
   {
    "council": "Mazabuka Municipal Council",
-   "named": 52,
-   "completed": 22,
+   "named": 51,
+   "completed": 21,
    "statusPct": 100,
    "yearPct": 100,
    "amountPct": 65,

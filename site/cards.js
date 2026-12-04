@@ -2919,13 +2919,13 @@ window.CDF_CARDS = {
    "neverStarted": 2
   },
   "published": {
-   "named": 37,
-   "completed": 12,
+   "named": 36,
+   "completed": 11,
    "inProgress": 10,
    "approved": 15,
    "stalled": 0,
    "notStated": 0,
-   "held": 1
+   "held": 2
   },
   "publishers": [
    "Mazabuka Municipal Council"

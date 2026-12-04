@@ -22637,16 +22637,16 @@ window.CDF_DATA = {
       {
         "name": "Southern",
         "province": "Southern",
-        "totalProjects": 747,
+        "totalProjects": 746,
         "fundingYears": {
           "2021": 2,
           "2022": 49,
-          "2023": 53,
+          "2023": 52,
           "2024": 135,
           "2025": 219,
           "2026": 137
         },
-        "fundingYearKnown": 595,
+        "fundingYearKnown": 594,
         "constituencies": [
           {
             "name": "Bweengwa",
@@ -31468,12 +31468,12 @@ window.CDF_DATA = {
           {
             "name": "Mazabuka Central",
             "url": "constituencies/mazabuka-central.html",
-            "count": 37,
-            "budgetM": 18.67,
+            "count": 36,
+            "budgetM": 17.43,
             "statusCounts": {
               "approved": 15,
               "ongoing": 10,
-              "completed": 12
+              "completed": 11
             },
             "projects": [
               {
@@ -31685,27 +31685,6 @@ window.CDF_DATA = {
                   "date": null
                 },
                 "fundingYear": 2026
-              },
-              {
-                "id": 3115,
-                "url": "projects/3115-construction-of-kabobola-clinic.html",
-                "name": "Construction of Kabobola Clinic",
-                "ward": null,
-                "component": "community",
-                "category": "health",
-                "contractor": "Brilmale Enterprise",
-                "budgetM": 1.2388,
-                "status": "completed",
-                "completionPct": null,
-                "photo": null,
-                "note": "Project completed and handed over per Mazabuka Municipal Council status table in the Council Minutes April-June 2024; contract sum K1,238,844.04 (allocated K1,200,000.00).",
-                "source": {
-                  "publisher": "Mazabuka Municipal Council",
-                  "title": "Council Minutes April-June 2024 (12th Ordinary Council Meeting, 28 June 2024) - CDF project status tables and Mayor's Communication",
-                  "url": "http://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/07/Council-Minutes-April-to-June-2024.pdf",
-                  "date": "2024-06-28"
-                },
-                "fundingYear": 2023
               },
               {
                 "id": 3114,
@@ -41924,8 +41903,8 @@ window.CDF_DATA = {
               },
               {
                 "id": 4561,
-                "url": "projects/4561-construction-of-1x2-classroom-block-at-kutesanya.html",
-                "name": "Construction of 1x2 Classroom Block at Kutesanya",
+                "url": "projects/4561-construction-of-1x2-classroom-block-at-kuteshanya.html",
+                "name": "Construction of 1x2 Classroom Block at Kuteshanya",
                 "ward": "Mapalo",
                 "component": "community",
                 "category": "education",
@@ -102309,17 +102288,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4492,
+    "totalProjects": 4491,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
       "2022": 540,
-      "2023": 481,
+      "2023": 480,
       "2024": 694,
       "2025": 1229,
       "2026": 643
     },
-    "fundingYearKnown": 3600
+    "fundingYearKnown": 3599
   },
   "people": {
     "bursaries": [
@@ -102460,12 +102439,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Southern",
-        "tracked": 747,
-        "completed": 220,
+        "tracked": 746,
+        "completed": 219,
         "underway": 38,
         "approved": 487,
         "other": 2,
-        "completedPct": 29.5,
+        "completedPct": 29.4,
         "ruralPct": 74.3,
         "urbanPct": 25.7
       },
@@ -102565,8 +102544,8 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3129,
-        "completed": 896,
+        "projects": 3128,
+        "completed": 895,
         "pct": 28.6
       },
       {
@@ -102608,7 +102587,7 @@ window.CDF_DATA = {
       },
       {
         "cat": "Health",
-        "ruralN": 564,
+        "ruralN": 563,
         "urbanN": 155,
         "ruralPct": 18.0,
         "urbanPct": 17.0
@@ -102630,10 +102609,10 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4492,
+    "total": 4491,
     "statuses": {
       "approved": 3023,
-      "completed": 1098,
+      "completed": 1097,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 312,
