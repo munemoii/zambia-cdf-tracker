@@ -5867,15 +5867,15 @@ window.CDF_DATA = {
       {
         "name": "Eastern",
         "province": "Eastern",
-        "totalProjects": 782,
+        "totalProjects": 786,
         "fundingYears": {
           "2022": 139,
-          "2023": 56,
+          "2023": 57,
           "2024": 129,
           "2025": 221,
           "2026": 153
         },
-        "fundingYearKnown": 698,
+        "fundingYearKnown": 699,
         "constituencies": [
           {
             "name": "Chadiza",
@@ -8428,11 +8428,11 @@ window.CDF_DATA = {
           {
             "name": "Chipangali",
             "url": "constituencies/chipangali.html",
-            "count": 5,
-            "budgetM": 4.75,
+            "count": 9,
+            "budgetM": 6.85,
             "statusCounts": {
-              "ongoing": 1,
-              "completed": 4
+              "ongoing": 3,
+              "completed": 6
             },
             "projects": [
               {
@@ -8455,6 +8455,90 @@ window.CDF_DATA = {
                   "date": "2026-05-26"
                 },
                 "fundingYear": null
+              },
+              {
+                "id": 4574,
+                "url": "projects/4574-ablution-block-at-mnukwa-day-school.html",
+                "name": "Ablution Block at Mnukwa Day School",
+                "ward": null,
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": 0.798,
+                "status": "completed",
+                "completionPct": 100.0,
+                "photo": null,
+                "note": "Landed 2026-12-04 (Daily Blitz): Chipangali Town Council's article (?p=4312), read in full on the coordinator's live-browser leg, states: 'Chipangali Town Council has announced the successful completion of the construction of an ablution block at Mnukwa Day School, which has reached 100% completion' and 'The ablution block, constructed at a contract sum of K798,000.00, has reached 100% completion, marking the successful completion of all works'; the works comprised 1x2 and 1x3 ablution blocks, a septic tank and soakaway, a water system and electrical fittings, funded under the CDF. The article's title names the school 'Mnukwa Day Secondary School'; its body says 'Mnukwa Day School' — the body form is carried. The article states no funding year, no ward and no contractor, so none is published.",
+                "source": {
+                  "publisher": "Chipangali Town Council",
+                  "title": "Mnukwa Day Secondary School Ablution Block Reaches 100% Completion (council article)",
+                  "url": "https://www.chipangalicouncil.gov.zm/?p=4312",
+                  "date": "2026-06-26"
+                },
+                "fundingYear": null
+              },
+              {
+                "id": 4573,
+                "url": "projects/4573-ablution-block-at-sisinje-health-post.html",
+                "name": "Ablution Block at Sisinje Health Post",
+                "ward": "Sisinje",
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": 0.5979,
+                "status": "ongoing",
+                "completionPct": 95.0,
+                "photo": null,
+                "note": "Landed 2026-12-04 (Daily Blitz): Chipangali Town Council's article 'UPDATE ON THE CONSTRUCTION OF THE ABLUTION BLOCK AT SISINJE HEALTH POST' (?p=4245), read in full on the coordinator's live-browser leg, states: 'The ablution block at Sisinje Health Post in Sisinje Ward is being constructed at a cost of K597,890.00 and is currently at 95 percent completion', and 'The project, funded under the Constituency Development Fund (CDF), includes the construction of 1X3 and 1X2 ablution blocks, installation of a 5,000-litre water tank, and the construction of a septic tank and soak away.' The article states no funding year and no contractor, so none is published. The held six-facility bundle row 'Construction of Ablution Block and Water Reticulation Systems at Mikunkhu and Kapatamoyo and Nguluwe and Nyauzi and Sisinje and Changoma Health Facilities' (eastern/held.csv) stays held for the other five facilities and its unproved combined scope.",
+                "source": {
+                  "publisher": "Chipangali Town Council",
+                  "title": "UPDATE ON THE CONSTRUCTION OF THE ABLUTION BLOCK AT SISINJE HEALTH POST (council article)",
+                  "url": "https://www.chipangalicouncil.gov.zm/?p=4245",
+                  "date": "2026-05-20"
+                },
+                "fundingYear": null
+              },
+              {
+                "id": 4572,
+                "url": "projects/4572-incinerator-and-placenta-pit-at-kapatamoyo-rural-health-centre.html",
+                "name": "Incinerator and Placenta Pit at Kapatamoyo Rural Health Centre",
+                "ward": null,
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "ongoing",
+                "completionPct": 75.0,
+                "photo": null,
+                "note": "Landed 2026-12-04 (Daily Blitz): Chipangali Town Council's article 'KAPATAMOYO RURAL HEALTH CENTRE', read in full by the coordinator, states: 'Steady progress is being made on the rehabilitation of Kapatamoyo Rural Health Centre, including the construction of a placenta pit and incinerator, which is now 75% complete. The project, valued at K346,724.04 under the Constituency Development Fund (CDF), is aimed at improving healthcare service delivery and ensuring the safe disposal of medical waste.' The K346,724.04 is the value of the whole rehabilitation project, not of the incinerator and placenta pit element alone, so no budget is published for this row. The article states no funding year, no ward and no contractor, so none is published. The held six-facility bundle row 'Construction of Incinerators at Mikunkhu and Kapatamoyo and Nguluwe and Nyauzi and Sisinje and Changoma Health Facilities' (eastern/held.csv, from the council's 2024 CDFC recommendation list) stays held for the other five facilities and its unproved combined scope.",
+                "source": {
+                  "publisher": "Chipangali Town Council",
+                  "title": "KAPATAMOYO RURAL HEALTH CENTRE (council article: rehabilitation incl. placenta pit and incinerator at 75%)",
+                  "url": "https://www.chipangalicouncil.gov.zm/?p=4342",
+                  "date": null
+                },
+                "fundingYear": null
+              },
+              {
+                "id": 4575,
+                "url": "projects/4575-mortuary-at-kasenga-mini-hospital.html",
+                "name": "Mortuary at Kasenga Mini Hospital",
+                "ward": null,
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.7,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-12-04 (Daily Blitz): Chipangali Town Council's article (?p=4189), read in full on the coordinator's live-browser leg, states: 'Chipangali Town Council has officially opened the first-ever mortuary at Kasenga Mini Hospital'; 'Funded through the Constituency Development Fund (CDF) 2023'; 'The total allocated amount for the construction of the mortuary is K700,000.00'; the mortuary has a capacity of 12 bodies. The amount carried is the article's allocated amount. The article states no ward and no contractor, so none is published.",
+                "source": {
+                  "publisher": "Chipangali Town Council",
+                  "title": "KASENGA MINI HOSPITAL MORTUARY OPENS - A HISTORIC FIRST FOR CHIPANGALI (council article)",
+                  "url": "https://www.chipangalicouncil.gov.zm/?p=4189",
+                  "date": "2026-03-18"
+                },
+                "fundingYear": 2023
               },
               {
                 "id": 1735,
@@ -22556,13 +22640,13 @@ window.CDF_DATA = {
         "totalProjects": 747,
         "fundingYears": {
           "2021": 2,
-          "2022": 48,
+          "2022": 49,
           "2023": 53,
           "2024": 135,
           "2025": 219,
           "2026": 137
         },
-        "fundingYearKnown": 594,
+        "fundingYearKnown": 595,
         "constituencies": [
           {
             "name": "Bweengwa",
@@ -36202,14 +36286,14 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": "Funding year pinned 2026-12-04 (Daily Blitz audit): the cited Namwala Town Council branding article (source 272) table, row 9, plainly states 'Kantengwa Primary School | Ablution Block | 2022 | Kantengwa' under its 'CDF YEAR' column — re-read firsthand by the coordinator. All other fields already matched the article.",
                 "source": {
                   "publisher": "Namwala Town Council",
                   "title": "Namwala brands 21 CDF community projects (completed projects 2022-2024, with CDF year and ward)",
                   "url": "https://www.namwalacouncil.gov.zm/?p=3085",
                   "date": null
                 },
-                "fundingYear": null
+                "fundingYear": 2022
               },
               {
                 "id": 1141,
@@ -48872,7 +48956,7 @@ window.CDF_DATA = {
                 "note": null,
                 "source": {
                   "publisher": "Mpongwe Town Council",
-                  "title": "CDF — Mpongwe Town Council (CDF Projects database; returns 'No Projects Found')",
+                  "title": "CDF — Mpongwe Town Council (CDF Projects database page)",
                   "url": "https://www.mpongwecouncil.gov.zm/?page_id=1688",
                   "date": null
                 },
@@ -49019,7 +49103,7 @@ window.CDF_DATA = {
                 "note": null,
                 "source": {
                   "publisher": "Mpongwe Town Council",
-                  "title": "CDF — Mpongwe Town Council (CDF Projects database; returns 'No Projects Found')",
+                  "title": "CDF — Mpongwe Town Council (CDF Projects database page)",
                   "url": "https://www.mpongwecouncil.gov.zm/?page_id=1688",
                   "date": null
                 },
@@ -49040,7 +49124,7 @@ window.CDF_DATA = {
                 "note": null,
                 "source": {
                   "publisher": "Mpongwe Town Council",
-                  "title": "CDF — Mpongwe Town Council (CDF Projects database; returns 'No Projects Found')",
+                  "title": "CDF — Mpongwe Town Council (CDF Projects database page)",
                   "url": "https://www.mpongwecouncil.gov.zm/?page_id=1688",
                   "date": null
                 },
@@ -49082,7 +49166,7 @@ window.CDF_DATA = {
                 "note": null,
                 "source": {
                   "publisher": "Mpongwe Town Council",
-                  "title": "CDF — Mpongwe Town Council (CDF Projects database; returns 'No Projects Found')",
+                  "title": "CDF — Mpongwe Town Council (CDF Projects database page)",
                   "url": "https://www.mpongwecouncil.gov.zm/?page_id=1688",
                   "date": null
                 },
@@ -49142,10 +49226,10 @@ window.CDF_DATA = {
                 "status": "ongoing",
                 "completionPct": 75.0,
                 "photo": null,
-                "note": null,
+                "note": "Re-verified 2026-12-04 (Daily Blitz): the cited Mpongwe Town Council CDF projects page (source 400), which previously returned 'No Projects Found', now lists this project verbatim — 'Munkumpu Police Post — Ward: MUNKUMPU — Category: Public Safety — Project Progress 75%, Ongoing' — confirming the live status and percentage. The stale parenthetical was removed from source 400's title.",
                 "source": {
                   "publisher": "Mpongwe Town Council",
-                  "title": "CDF — Mpongwe Town Council (CDF Projects database; returns 'No Projects Found')",
+                  "title": "CDF — Mpongwe Town Council (CDF Projects database page)",
                   "url": "https://www.mpongwecouncil.gov.zm/?page_id=1688",
                   "date": null
                 },
@@ -49166,7 +49250,7 @@ window.CDF_DATA = {
                 "note": null,
                 "source": {
                   "publisher": "Mpongwe Town Council",
-                  "title": "CDF — Mpongwe Town Council (CDF Projects database; returns 'No Projects Found')",
+                  "title": "CDF — Mpongwe Town Council (CDF Projects database page)",
                   "url": "https://www.mpongwecouncil.gov.zm/?page_id=1688",
                   "date": null
                 },
@@ -49334,7 +49418,7 @@ window.CDF_DATA = {
                 "note": null,
                 "source": {
                   "publisher": "Mpongwe Town Council",
-                  "title": "CDF — Mpongwe Town Council (CDF Projects database; returns 'No Projects Found')",
+                  "title": "CDF — Mpongwe Town Council (CDF Projects database page)",
                   "url": "https://www.mpongwecouncil.gov.zm/?page_id=1688",
                   "date": null
                 },
@@ -80179,7 +80263,7 @@ window.CDF_DATA = {
             "name": "Chilubi",
             "url": "constituencies/chilubi.html",
             "count": 10,
-            "budgetM": 2.23,
+            "budgetM": 2.73,
             "statusCounts": {
               "completed": 10
             },
@@ -80192,11 +80276,11 @@ window.CDF_DATA = {
                 "component": "community",
                 "category": "education",
                 "contractor": null,
-                "budgetM": null,
+                "budgetM": 0.4947,
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": "Budget pinned 2026-12-04 (Daily Blitz audit): the cited Chilubi Town Council Newsletter (Issue 1 of 2024, source 130), re-read firsthand by the coordinator, records the commissioning on 5 January 2024 of the 1x3 Classroom Block at Mofu School, Mofu Ward, and states the project 'saw funding of over four hundred ninety-four thousand six hundred seventy-three-kwacha seventy-five ngwee (K 494,673.75) in this project'. Funding year stays unpublished: the newsletter says the project started in 2021 and was boosted by the increased 2022 CDF allocation, so no single funding year is plainly stated.",
                 "source": {
                   "publisher": "Chilubi Town Council",
                   "title": "Chilubi Town Council Newsletter, Issue 1 of 2024",
@@ -102225,17 +102309,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4488,
+    "totalProjects": 4492,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
-      "2022": 539,
-      "2023": 480,
+      "2022": 540,
+      "2023": 481,
       "2024": 694,
       "2025": 1229,
       "2026": 643
     },
-    "fundingYearKnown": 3598
+    "fundingYearKnown": 3600
   },
   "people": {
     "bursaries": [
@@ -102332,12 +102416,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Eastern",
-        "tracked": 782,
-        "completed": 111,
-        "underway": 55,
+        "tracked": 786,
+        "completed": 113,
+        "underway": 57,
         "approved": 616,
         "other": 0,
-        "completedPct": 14.2,
+        "completedPct": 14.4,
         "ruralPct": 83.2,
         "urbanPct": 16.8
       },
@@ -102481,8 +102565,8 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3125,
-        "completed": 894,
+        "projects": 3129,
+        "completed": 896,
         "pct": 28.6
       },
       {
@@ -102510,7 +102594,7 @@ window.CDF_DATA = {
       },
       {
         "cat": "Water & sanitation",
-        "ruralN": 830,
+        "ruralN": 832,
         "urbanN": 196,
         "ruralPct": 26.6,
         "urbanPct": 21.5
@@ -102524,7 +102608,7 @@ window.CDF_DATA = {
       },
       {
         "cat": "Health",
-        "ruralN": 562,
+        "ruralN": 564,
         "urbanN": 155,
         "ruralPct": 18.0,
         "urbanPct": 17.0
@@ -102546,18 +102630,18 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4488,
+    "total": 4492,
     "statuses": {
       "approved": 3023,
-      "completed": 1096,
+      "completed": 1098,
       "funded": 10,
       "in_progress": 38,
-      "ongoing": 310,
+      "ongoing": 312,
       "stalled": 10,
       "unknown": 1
     },
     "completedPct": 24.4,
-    "approvedPct": 67.6,
+    "approvedPct": 67.5,
     "withPhoto": 25,
     "constituencies": 156,
     "provinces": 10
