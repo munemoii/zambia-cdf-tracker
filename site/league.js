@@ -2,11 +2,11 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4491,
-  "attributed": 4280,
+  "totalProjects": 4492,
+  "attributed": 4281,
   "unattributed": 211,
   "councils": 113,
-  "councilCompleted": 973
+  "councilCompleted": 974
  },
  "councils": [
   {
@@ -260,27 +260,6 @@ window.CDF_LEAGUE = {
    "rank": 14
   },
   {
-   "council": "Kalomo Town Council",
-   "named": 30,
-   "completed": 6,
-   "statusPct": 100,
-   "yearPct": 90,
-   "amountPct": 100,
-   "composite": 96.7,
-   "latest": "2026-11-20",
-   "constituencies": [
-    {
-     "name": "Dundumwenzi",
-     "slug": "dundumwenzi"
-    },
-    {
-     "name": "Kalomo Central",
-     "slug": "kalomo-central"
-    }
-   ],
-   "rank": 15
-  },
-  {
    "council": "Kalumbila Town Council",
    "named": 21,
    "completed": 0,
@@ -295,7 +274,7 @@ window.CDF_LEAGUE = {
      "slug": "solwezi-west"
     }
    ],
-   "rank": 16
+   "rank": 15
   },
   {
    "council": "Luampa Town Council",
@@ -310,6 +289,27 @@ window.CDF_LEAGUE = {
     {
      "name": "Luampa",
      "slug": "luampa"
+    }
+   ],
+   "rank": 16
+  },
+  {
+   "council": "Kalomo Town Council",
+   "named": 31,
+   "completed": 7,
+   "statusPct": 100,
+   "yearPct": 90,
+   "amountPct": 97,
+   "composite": 95.7,
+   "latest": "2026-12-05",
+   "constituencies": [
+    {
+     "name": "Dundumwenzi",
+     "slug": "dundumwenzi"
+    },
+    {
+     "name": "Kalomo Central",
+     "slug": "kalomo-central"
     }
    ],
    "rank": 17

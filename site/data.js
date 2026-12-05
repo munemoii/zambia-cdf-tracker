@@ -22637,16 +22637,16 @@ window.CDF_DATA = {
       {
         "name": "Southern",
         "province": "Southern",
-        "totalProjects": 746,
+        "totalProjects": 747,
         "fundingYears": {
           "2021": 2,
           "2022": 49,
           "2023": 52,
-          "2024": 135,
+          "2024": 136,
           "2025": 219,
           "2026": 137
         },
-        "fundingYearKnown": 594,
+        "fundingYearKnown": 595,
         "constituencies": [
           {
             "name": "Bweengwa",
@@ -26741,12 +26741,33 @@ window.CDF_DATA = {
           {
             "name": "Dundumwenzi",
             "url": "constituencies/dundumwenzi.html",
-            "count": 2,
+            "count": 3,
             "budgetM": 10.27,
             "statusCounts": {
-              "completed": 2
+              "completed": 3
             },
             "projects": [
+              {
+                "id": 4576,
+                "url": "projects/4576-construction-of-a-mortuary-at-habulile-mini-hospital.html",
+                "name": "Construction of a Mortuary at Habulile Mini Hospital",
+                "ward": "Chikanta",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Commissioned 5 Dec 2026 per Kalomo Town Council (source 739): Dundumwezi's first mortuary, at Habulile Mini Hospital, Chikanta Ward, funded under the 2024 CDF allocation; contract commenced 4 April 2025. No cost is recorded: the council states none and ZNBC states only a rounded K1.2 million; News Diggers reported completion on 9 Feb 2026 at K1,206,498.43, which conflicts with the December commissioning date, so the exact cost and completion date stay unpublished on this record until an official source states them plainly. No photo attached: the council post's photos were not extractable as a verified single-project file in this run.",
+                "source": {
+                  "publisher": "Kalomo Town Council",
+                  "title": "DUNDUMWEZI'S FIRST MORTUARY COMMISSIONED AT HABULILE MINI HOSPITAL",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0RDfowD577NanQyced2kgEmrSJYwsbMy7PSGMX3LMcvzMwJ6nH54BYQkGg3GbgJ7Gl&id=100069185200456",
+                  "date": "2026-12-05"
+                },
+                "fundingYear": 2024
+              },
               {
                 "id": 1388,
                 "url": "projects/1388-procurement-of-2-500-desks.html",
@@ -102288,17 +102309,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4491,
+    "totalProjects": 4492,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
       "2022": 540,
       "2023": 480,
-      "2024": 694,
+      "2024": 695,
       "2025": 1229,
       "2026": 643
     },
-    "fundingYearKnown": 3599
+    "fundingYearKnown": 3600
   },
   "people": {
     "bursaries": [
@@ -102439,12 +102460,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Southern",
-        "tracked": 746,
-        "completed": 219,
+        "tracked": 747,
+        "completed": 220,
         "underway": 38,
         "approved": 487,
         "other": 2,
-        "completedPct": 29.4,
+        "completedPct": 29.5,
         "ruralPct": 74.3,
         "urbanPct": 25.7
       },
@@ -102544,8 +102565,8 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3128,
-        "completed": 895,
+        "projects": 3129,
+        "completed": 896,
         "pct": 28.6
       },
       {
@@ -102587,7 +102608,7 @@ window.CDF_DATA = {
       },
       {
         "cat": "Health",
-        "ruralN": 563,
+        "ruralN": 564,
         "urbanN": 155,
         "ruralPct": 18.0,
         "urbanPct": 17.0
@@ -102609,10 +102630,10 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4491,
+    "total": 4492,
     "statuses": {
       "approved": 3023,
-      "completed": 1097,
+      "completed": 1098,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 312,
