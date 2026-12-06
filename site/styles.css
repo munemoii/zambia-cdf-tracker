@@ -941,3 +941,16 @@ a,td,th{overflow-wrap:anywhere}
 .reclegs{display:flex;flex-wrap:wrap;gap:10px 28px}
 .recleg .rl{flex:none}
 .recleg .rp{min-width:0;text-align:left}
+
+/* Device tiers (2026-12-05): the base column (1180px) suits laptops and below.
+   On large desktop monitors the layout widens in steps so the page fills the
+   screen instead of floating in white space. Mobile and tablet rules are
+   untouched. */
+@media (min-width:1500px){
+  .wrap{max-width:1380px}
+  .pagewrap,.crumbs{max-width:1240px}
+}
+@media (min-width:1920px){
+  .wrap{max-width:1560px}
+  .pagewrap,.crumbs{max-width:1400px}
+}
