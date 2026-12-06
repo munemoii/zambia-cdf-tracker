@@ -154,6 +154,14 @@ window.CDF_DATA = {
   ],
   "news": [
     {
+      "date": "6 December 2026",
+      "source": "Ministry of Finance and National Planning — official Facebook post",
+      "title": "K1 billion released to the CDF in November, within K25 billion of monthly releases",
+      "text": "The Ministry of Finance and National Planning released K1 billion to the Constituency Development Fund in November 2026, as part of K25 billion released that month to finance public services and development programmes across Zambia.\n\nThe November total was K4.7 billion more than the K20.3 billion released in October, an increase of 23.2 percent. The Ministry's breakdown puts K11.5 billion into transfers, subsidies and social benefits, K4.9 billion into debt service, K4.4 billion into public service salaries, K2.4 billion into government programmes and K1.8 billion into infrastructure.\n\nThe CDF money sits inside the K11.5 billion transfers category, alongside K9 billion paid to the Food Reserve Agency and K1 billion for grant-aided institutions. The announcement, published on the Ministry's official Facebook page on 6 December, gives no per-constituency breakdown, so no individual council's record changes on the strength of it.\n\nWhy it matters here: this is the second consecutive monthly release announcement recording K1 billion for the CDF — October's K1 billion was recorded on 20 November — and K1 billion in a single month is roughly a sixth of the 2026 CDF allocation of K6.24 billion (K40 million across 156 constituencies). Releases are the second step of the cascade this tracker follows — allocated, released, used, built. What the tracker can check next is what councils publish about receiving and using the money.",
+      "url": "https://www.facebook.com/zambiafinanceministry/posts/pfbid034McvxST1kTsigdVAxQ92LQmKuo2EQdZ7zqZ7FvL29x8AmTEeXctDitoZHz57DhT5l",
+      "page": "developments/k1-billion-released-to-the-cdf-in-november-within-k25-billion-of-monthly-releases.html"
+    },
+    {
       "date": "2 December 2026",
       "source": "Vubwi Town Council — clarification letter, 2 December 2026 (via Breeze FM); Lusaka Times, 2 December 2026",
       "title": "Roof blown off the CDF-funded Mzigawa Police Post in Vubwi — council confirms a 2022 project and plans rehabilitation",
