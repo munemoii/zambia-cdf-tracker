@@ -22640,13 +22640,13 @@ window.CDF_DATA = {
         "totalProjects": 747,
         "fundingYears": {
           "2021": 2,
-          "2022": 49,
-          "2023": 52,
+          "2022": 50,
+          "2023": 53,
           "2024": 136,
           "2025": 219,
           "2026": 137
         },
-        "fundingYearKnown": 595,
+        "fundingYearKnown": 597,
         "constituencies": [
           {
             "name": "Bweengwa",
@@ -28323,14 +28323,14 @@ window.CDF_DATA = {
                 "status": "ongoing",
                 "completionPct": 0.0,
                 "photo": null,
-                "note": null,
+                "note": "Funding year pinned 2026-12-06 (Daily Blitz audit): the cited Kazungula Town Council update report (source 281), p.4, plainly lists the Lot 3 Moomba Central secondary school entry (1x2 CRB and ablution blocks) under '2022 CDF', amount K1,285,310.03 matching the live figure, ward Moomba, at 0% with the project site handover done on 7 December 2023 — re-read firsthand by the coordinator. The live 'ongoing' status rests on progress after that report date, which the cited source does not cover.",
                 "source": {
                   "publisher": "Kazungula Town Council",
                   "title": "Update on 2022 and 2023 Constituency Development Fund Projects (report on projects funded from 2021, 2022 and 2023 CDF)",
                   "url": "https://www.kazungulacouncil.gov.zm/wp-content/uploads/2024/02/UPDATE-ON-2021_2022-AND-2023-CONSTITUENCY-DEVELOPMENT-FUND-PROJECTS.pdf",
                   "date": null
                 },
-                "fundingYear": null
+                "fundingYear": 2022
               },
               {
                 "id": 1304,
@@ -36265,14 +36265,14 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": "Funding year pinned 2026-12-06 (Daily Blitz audit): the cited Namwala Town Council branding article (source 272), table row 15, plainly states the Simanje Primary School ablution-blocks row under its 'CDF YEAR' column as 2023, ward Nakamboma — re-read firsthand by the coordinator. The article states no amount, so the live amount does not rest on this source.",
                 "source": {
                   "publisher": "Namwala Town Council",
                   "title": "Namwala brands 21 CDF community projects (completed projects 2022-2024, with CDF year and ward)",
                   "url": "https://www.namwalacouncil.gov.zm/?p=3085",
                   "date": null
                 },
-                "fundingYear": null
+                "fundingYear": 2023
               },
               {
                 "id": 1142,
@@ -102313,13 +102313,13 @@ window.CDF_DATA = {
     "fundingYears": {
       "2020": 2,
       "2021": 11,
-      "2022": 540,
-      "2023": 480,
+      "2022": 541,
+      "2023": 481,
       "2024": 695,
       "2025": 1229,
       "2026": 643
     },
-    "fundingYearKnown": 3600
+    "fundingYearKnown": 3602
   },
   "people": {
     "bursaries": [

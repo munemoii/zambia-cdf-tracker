@@ -797,9 +797,9 @@ window.CDF_LEAGUE = {
    "named": 40,
    "completed": 20,
    "statusPct": 100,
-   "yearPct": 50,
+   "yearPct": 52,
    "amountPct": 80,
-   "composite": 76.7,
+   "composite": 77.3,
    "latest": null,
    "constituencies": [
     {
@@ -1508,6 +1508,23 @@ window.CDF_LEAGUE = {
    "rank": 82
   },
   {
+   "council": "Namwala Town Council",
+   "named": 35,
+   "completed": 22,
+   "statusPct": 100,
+   "yearPct": 86,
+   "amountPct": 9,
+   "composite": 65.0,
+   "latest": "2026-02-23",
+   "constituencies": [
+    {
+     "name": "Namwala",
+     "slug": "namwala"
+    }
+   ],
+   "rank": 83
+  },
+  {
    "council": "Kalulushi Municipal Council",
    "named": 21,
    "completed": 1,
@@ -1520,23 +1537,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Kalulushi",
      "slug": "kalulushi"
-    }
-   ],
-   "rank": 83
-  },
-  {
-   "council": "Namwala Town Council",
-   "named": 35,
-   "completed": 22,
-   "statusPct": 100,
-   "yearPct": 83,
-   "amountPct": 9,
-   "composite": 64.0,
-   "latest": "2026-02-23",
-   "constituencies": [
-    {
-     "name": "Namwala",
-     "slug": "namwala"
     }
    ],
    "rank": 84
