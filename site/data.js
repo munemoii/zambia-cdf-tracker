@@ -64599,7 +64599,7 @@ window.CDF_DATA = {
                 "status": "approved",
                 "completionPct": null,
                 "photo": null,
-                "note": "Boreholes at Sungula Community, Kakulu B Primary, Kamiswa Primary, Hadungu Village, Mpukuta Village, Mwila Village Section A, Ndili School, Mwandila (Kasabushi) and Fubwe (Nfumbaika).",
+                "note": "Boreholes at Lusemfwa Community, Katozi Village, Friday Mutukula Area, Muchimba Community (Nyeleti Village), Chipaila 1, Chipaila 2 (Maase Village), Mwanakembe, Kambwa Hat Mpandwila Village, Kafinda Village and Chamakamba Community. Location list corrected 2026-12-07 (Blitz Confirm): the previous note carried the Chibwelelo (S/N 16) locations; the Lusemfwa row is S/N 17 of the cited Kapiri Mposhi 2024 approved appendix (source 465), re-read first-hand in full.",
                 "source": {
                   "publisher": "Kapiri Mposhi Town Council",
                   "title": "Approval of 2024 CDF Community Projects (appendix of 38 projects)",
@@ -64620,7 +64620,7 @@ window.CDF_DATA = {
                 "status": "approved",
                 "completionPct": null,
                 "photo": null,
-                "note": "Boreholes at Sungula Community, Kakulu B Primary, Kamiswa Primary, Hadungu Village, Mpukuta Village, Mwila Village Section A, Ndili School, Mwandila (Kasabushi) and Fubwe (Nfumbaika).",
+                "note": "Boreholes at Mukankula Village, Nkausu Village, Mukombola Village, Chitamba Village, Mulapande Village, Kankolo Village, St. Joseph Primary, Imansa Market, Mufukushi Market and Lukali Market. Location list corrected 2026-12-07 (Blitz Confirm) from S/N 35 of the cited Kapiri Mposhi 2024 approved appendix (source 465), re-read first-hand in full; the previous note carried the Chibwelelo (S/N 16) locations.",
                 "source": {
                   "publisher": "Kapiri Mposhi Town Council",
                   "title": "Approval of 2024 CDF Community Projects (appendix of 38 projects)",
@@ -64746,7 +64746,7 @@ window.CDF_DATA = {
                 "status": "approved",
                 "completionPct": null,
                 "photo": null,
-                "note": "Boreholes at Kamulobwe Community School and Mukonchi Primary School.",
+                "note": "Boreholes at Emma Village and Kabala Community School. Location list corrected 2026-12-07 (Blitz Confirm) from S/N 24 of the cited Kapiri Mposhi 2024 approved appendix (source 465), re-read first-hand in full; the previous note carried another row's locations.",
                 "source": {
                   "publisher": "Kapiri Mposhi Town Council",
                   "title": "Approval of 2024 CDF Community Projects (appendix of 38 projects)",
@@ -64767,7 +64767,7 @@ window.CDF_DATA = {
                 "status": "approved",
                 "completionPct": null,
                 "photo": null,
-                "note": "Boreholes at Kamulobwe Community School and Mukonchi Primary School.",
+                "note": "Boreholes at Chese Village and Mukabe Community. Location list corrected 2026-12-07 (Blitz Confirm) from S/N 27 of the cited Kapiri Mposhi 2024 approved appendix (source 465), re-read first-hand in full; the previous note carried another row's locations.",
                 "source": {
                   "publisher": "Kapiri Mposhi Town Council",
                   "title": "Approval of 2024 CDF Community Projects (appendix of 38 projects)",
@@ -64851,7 +64851,7 @@ window.CDF_DATA = {
                 "status": "approved",
                 "completionPct": null,
                 "photo": null,
-                "note": "Boreholes at Chibwe Primary School, Ntasa Primary School, Kashilabunga Community and Kamafwasa Community.",
+                "note": "Boreholes at Mubalashi Primary, 16 Miles Agriculture Camp, Munga Village and Itemu Community School. Location list corrected 2026-12-07 (Blitz Confirm) from S/N 26 of the cited Kapiri Mposhi 2024 approved appendix (source 465), re-read first-hand in full; the previous note carried another row's locations.",
                 "source": {
                   "publisher": "Kapiri Mposhi Town Council",
                   "title": "Approval of 2024 CDF Community Projects (appendix of 38 projects)",
@@ -64893,7 +64893,7 @@ window.CDF_DATA = {
                 "status": "approved",
                 "completionPct": null,
                 "photo": null,
-                "note": "Boreholes at Mukuni, Chilunkuti, Konkanga and Chikunkula villages, Solomon Village and Chilenga Village.",
+                "note": "Boreholes at Mufongoshi Primary, Manyinya Primary, Likumbi Market, Chishinka Market, Muchinga Area and Kabanga Area. Location list corrected 2026-12-07 (Blitz Confirm) from S/N 11 of the cited Kapiri Mposhi 2024 approved appendix (source 465), re-read first-hand in full; the previous note carried another row's locations.",
                 "source": {
                   "publisher": "Kapiri Mposhi Town Council",
                   "title": "Approval of 2024 CDF Community Projects (appendix of 38 projects)",
@@ -64914,7 +64914,7 @@ window.CDF_DATA = {
                 "status": "approved",
                 "completionPct": null,
                 "photo": null,
-                "note": "Boreholes at Mukuni, Chilunkuti, Konkanga and Chikunkula villages, Solomon Village and Chilenga Village.",
+                "note": "Boreholes at Chantete Village, Chambulumina School, Kalamatila Village, Ntalasha Village, Mafwasa School and Nshimbwa Village. Location list corrected 2026-12-07 (Blitz Confirm) from S/N 30 of the cited Kapiri Mposhi 2024 approved appendix (source 465), re-read first-hand in full; the previous note carried another row's locations.",
                 "source": {
                   "publisher": "Kapiri Mposhi Town Council",
                   "title": "Approval of 2024 CDF Community Projects (appendix of 38 projects)",
