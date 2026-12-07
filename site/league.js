@@ -865,6 +865,23 @@ window.CDF_LEAGUE = {
    "rank": 47
   },
   {
+   "council": "Nsama Town Council",
+   "named": 57,
+   "completed": 22,
+   "statusPct": 100,
+   "yearPct": 74,
+   "amountPct": 51,
+   "composite": 75.0,
+   "latest": "2026-02-23",
+   "constituencies": [
+    {
+     "name": "Chimbamilonga",
+     "slug": "chimbamilonga"
+    }
+   ],
+   "rank": 48
+  },
+  {
    "council": "Kabompo Town Council",
    "named": 8,
    "completed": 1,
@@ -879,7 +896,7 @@ window.CDF_LEAGUE = {
      "slug": "kabompo"
     }
    ],
-   "rank": 48
+   "rank": 49
   },
   {
    "council": "Kalabo Town Council",
@@ -898,23 +915,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Liuwa",
      "slug": "liuwa"
-    }
-   ],
-   "rank": 49
-  },
-  {
-   "council": "Nsama Town Council",
-   "named": 57,
-   "completed": 22,
-   "statusPct": 100,
-   "yearPct": 72,
-   "amountPct": 51,
-   "composite": 74.3,
-   "latest": "2026-02-23",
-   "constituencies": [
-    {
-     "name": "Chimbamilonga",
-     "slug": "chimbamilonga"
     }
    ],
    "rank": 50

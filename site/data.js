@@ -38628,12 +38628,12 @@ window.CDF_DATA = {
         "totalProjects": 655,
         "fundingYears": {
           "2022": 27,
-          "2023": 144,
+          "2023": 143,
           "2024": 129,
           "2025": 199,
           "2026": 69
         },
-        "fundingYearKnown": 568,
+        "fundingYearKnown": 567,
         "constituencies": [
           {
             "name": "Bwana Mkubwa",
@@ -47484,14 +47484,14 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": "Funding year unpublished 2026-12-07 (Daily Blitz audit): the cited NAZ News FLASH (source 539), pp.20-21, states the six Kwacha projects were 'implemented under the 2022, 2023, and 2024 Constituency Development Fund (CDF) allocations' collectively and nowhere attributes this project (construction of a staff house and installation of a borehole at Kafue Park Clinic, K883,743.89, matching the live amount) to a single funding year — re-read firsthand by the coordinator. A collective range cannot carry a single year, so the funding year is unpublished. The cited source plainly states only the staff house and borehole installation for this row; the wider elements in the live name do not rest on this source.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
                   "title": "NAZ News FLASH Issue No. 023 (July 2025) — Kwacha Constituency handover of six CDF projects",
                   "url": "https://www.parliament.gov.zm/sites/default/files/news-letter/NAZ%20News%20FLASH_JULY%202025..pdf",
                   "date": "2025-07"
                 },
-                "fundingYear": 2023
+                "fundingYear": null
               },
               {
                 "id": 1409,
@@ -80259,13 +80259,13 @@ window.CDF_DATA = {
         "totalProjects": 292,
         "fundingYears": {
           "2021": 8,
-          "2022": 65,
+          "2022": 66,
           "2023": 43,
           "2024": 28,
           "2025": 56,
           "2026": 50
         },
-        "fundingYearKnown": 250,
+        "fundingYearKnown": 251,
         "constituencies": [
           {
             "name": "Chilubi",
@@ -81078,14 +81078,14 @@ window.CDF_DATA = {
                 "status": "ongoing",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": "Funding year pinned 2026-12-07 (Daily Blitz audit): the cited Nsama stakeholders' engagement minutes (source 127), p.6, head the section 'Overview of Status Quo of 2022 Constituency Development Fund (CDF) Projects' with 'Table 2. CDF Projects under 2022 allocation'; row 13 (p.8) lists the Kanjili health post, Chishi ward, JAMD Enterprise Limited, K403,973.40, status 'Work in progress' — re-read firsthand by the coordinator. Amount, ward and the live 'ongoing' status all match.",
                 "source": {
                   "publisher": "Nsama Town Council",
                   "title": "Minutes of the Nsama Stakeholders' Engagement Meeting held on 16th December 2024",
                   "url": "https://www.nsamacouncil.gov.zm/wp-content/uploads/2025/08/Stakholders-meeting-minutes_17.12.2024-1-1.pdf",
                   "date": "2024-12-16"
                 },
-                "fundingYear": null
+                "fundingYear": 2022
               },
               {
                 "id": 630,
@@ -102321,8 +102321,8 @@ window.CDF_DATA = {
     "fundingYears": {
       "2020": 2,
       "2021": 11,
-      "2022": 541,
-      "2023": 481,
+      "2022": 542,
+      "2023": 480,
       "2024": 695,
       "2025": 1229,
       "2026": 643
