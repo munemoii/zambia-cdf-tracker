@@ -2,11 +2,11 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4492,
-  "attributed": 4281,
+  "totalProjects": 4493,
+  "attributed": 4282,
   "unattributed": 211,
   "councils": 113,
-  "councilCompleted": 974
+  "councilCompleted": 975
  },
  "councils": [
   {
@@ -742,6 +742,27 @@ window.CDF_LEAGUE = {
    "rank": 40
   },
   {
+   "council": "Chibombo Town Council",
+   "named": 18,
+   "completed": 18,
+   "statusPct": 100,
+   "yearPct": 78,
+   "amountPct": 56,
+   "composite": 78.0,
+   "latest": "2026-12-07",
+   "constituencies": [
+    {
+     "name": "Katuba",
+     "slug": "katuba"
+    },
+    {
+     "name": "Keembe",
+     "slug": "keembe"
+    }
+   ],
+   "rank": 41
+  },
+  {
    "council": "Solwezi Municipal Council",
    "named": 27,
    "completed": 3,
@@ -756,7 +777,7 @@ window.CDF_LEAGUE = {
      "slug": "solwezi-central"
     }
    ],
-   "rank": 41
+   "rank": 42
   },
   {
    "council": "Kaoma Town Council",
@@ -773,7 +794,7 @@ window.CDF_LEAGUE = {
      "slug": "mangango"
     }
    ],
-   "rank": 42
+   "rank": 43
   },
   {
    "council": "Kafue Town Council",
@@ -790,7 +811,7 @@ window.CDF_LEAGUE = {
      "slug": "kafue"
     }
    ],
-   "rank": 43
+   "rank": 44
   },
   {
    "council": "Kazungula Town Council",
@@ -807,7 +828,7 @@ window.CDF_LEAGUE = {
      "slug": "katombola"
     }
    ],
-   "rank": 44
+   "rank": 45
   },
   {
    "council": "Mbala Municipal Council",
@@ -824,7 +845,7 @@ window.CDF_LEAGUE = {
      "slug": "mbala"
     }
    ],
-   "rank": 45
+   "rank": 46
   },
   {
    "council": "Chinsali Municipal Council",
@@ -839,27 +860,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Chinsali",
      "slug": "chinsali"
-    }
-   ],
-   "rank": 46
-  },
-  {
-   "council": "Chibombo Town Council",
-   "named": 17,
-   "completed": 17,
-   "statusPct": 100,
-   "yearPct": 76,
-   "amountPct": 53,
-   "composite": 76.3,
-   "latest": "2023-12",
-   "constituencies": [
-    {
-     "name": "Katuba",
-     "slug": "katuba"
-    },
-    {
-     "name": "Keembe",
-     "slug": "keembe"
     }
    ],
    "rank": 47

@@ -145,8 +145,8 @@ window.CDF_CARDS = {
    "neverStarted": 4
   },
   "published": {
-   "named": 11,
-   "completed": 11,
+   "named": 12,
+   "completed": 12,
    "inProgress": 0,
    "approved": 0,
    "stalled": 0,

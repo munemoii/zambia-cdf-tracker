@@ -62336,15 +62336,15 @@ window.CDF_DATA = {
       {
         "name": "Central",
         "province": "Central",
-        "totalProjects": 428,
+        "totalProjects": 429,
         "fundingYears": {
           "2022": 27,
           "2023": 32,
           "2024": 56,
-          "2025": 181,
+          "2025": 182,
           "2026": 29
         },
-        "fundingYearKnown": 325,
+        "fundingYearKnown": 326,
         "constituencies": [
           {
             "name": "Bwacha",
@@ -67362,10 +67362,10 @@ window.CDF_DATA = {
           {
             "name": "Keembe",
             "url": "constituencies/keembe.html",
-            "count": 11,
-            "budgetM": 4.0,
+            "count": 12,
+            "budgetM": 5.15,
             "statusCounts": {
-              "completed": 11
+              "completed": 12
             },
             "projects": [
               {
@@ -67388,6 +67388,27 @@ window.CDF_DATA = {
                   "date": null
                 },
                 "fundingYear": null
+              },
+              {
+                "id": 4577,
+                "url": "projects/4577-construction-of-1x3-classroom-block-at-atulange-kunembo-primary-school.html",
+                "name": "Construction of 1x3 Classroom Block at Atulange Kunembo Primary School",
+                "ward": null,
+                "component": "community",
+                "category": "education",
+                "contractor": "Grevatech Construction and Suppliers Limited",
+                "budgetM": 1.152,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Handed over 7 December 2026 per Chibombo Town Council's official post; cost K1,152,028.90 includes 75 desks. The post names Keembe East Constituency (the post-delimitation name); filed under Keembe on the 156-constituency record.",
+                "source": {
+                  "publisher": "Chibombo Town Council",
+                  "title": "Atulange Kunembo learners set for improved learning environment following CDF handover",
+                  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02sjM9E27toJqef3Wdnq5GqEXsBHGxhv9mW7uzSaFRHPMBhzi724ai7Lo6ZPfkFP9Wl&id=61577739281115",
+                  "date": "2026-12-07"
+                },
+                "fundingYear": 2025
               },
               {
                 "id": 2469,
@@ -102325,17 +102346,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4492,
+    "totalProjects": 4493,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
       "2022": 542,
       "2023": 480,
       "2024": 695,
-      "2025": 1229,
+      "2025": 1230,
       "2026": 643
     },
-    "fundingYearKnown": 3602
+    "fundingYearKnown": 3603
   },
   "people": {
     "bursaries": [
@@ -102465,12 +102486,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Central",
-        "tracked": 428,
-        "completed": 125,
+        "tracked": 429,
+        "completed": 126,
         "underway": 15,
         "approved": 288,
         "other": 0,
-        "completedPct": 29.2,
+        "completedPct": 29.4,
         "ruralPct": 76.6,
         "urbanPct": 23.4
       },
@@ -102581,9 +102602,9 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3129,
-        "completed": 896,
-        "pct": 28.6
+        "projects": 3130,
+        "completed": 897,
+        "pct": 28.7
       },
       {
         "label": "Urban provinces",
@@ -102603,7 +102624,7 @@ window.CDF_DATA = {
     "typeMix": [
       {
         "cat": "Education",
-        "ruralN": 953,
+        "ruralN": 954,
         "urbanN": 201,
         "ruralPct": 30.5,
         "urbanPct": 22.1
@@ -102646,17 +102667,17 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4492,
+    "total": 4493,
     "statuses": {
       "approved": 3023,
-      "completed": 1098,
+      "completed": 1099,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 312,
       "stalled": 10,
       "unknown": 1
     },
-    "completedPct": 24.4,
+    "completedPct": 24.5,
     "approvedPct": 67.5,
     "withPhoto": 25,
     "constituencies": 156,
