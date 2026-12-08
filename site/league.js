@@ -1068,6 +1068,23 @@ window.CDF_LEAGUE = {
    "rank": 58
   },
   {
+   "council": "Kanchibiya Town Council",
+   "named": 32,
+   "completed": 2,
+   "statusPct": 100,
+   "yearPct": 12,
+   "amountPct": 100,
+   "composite": 70.7,
+   "latest": "2025-02-18",
+   "constituencies": [
+    {
+     "name": "Kanchibiya",
+     "slug": "kanchibiya"
+    }
+   ],
+   "rank": 59
+  },
+  {
    "council": "Mpika Town Council",
    "named": 27,
    "completed": 0,
@@ -1082,7 +1099,7 @@ window.CDF_LEAGUE = {
      "slug": "mpika-central"
     }
    ],
-   "rank": 59
+   "rank": 60
   },
   {
    "council": "Masaiti Town Council",
@@ -1103,7 +1120,7 @@ window.CDF_LEAGUE = {
      "slug": "masaiti"
     }
    ],
-   "rank": 60
+   "rank": 61
   },
   {
    "council": "Zambezi Town Council",
@@ -1122,23 +1139,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Zambezi West",
      "slug": "zambezi-west"
-    }
-   ],
-   "rank": 61
-  },
-  {
-   "council": "Kanchibiya Town Council",
-   "named": 32,
-   "completed": 2,
-   "statusPct": 100,
-   "yearPct": 9,
-   "amountPct": 100,
-   "composite": 69.7,
-   "latest": "2025-02-18",
-   "constituencies": [
-    {
-     "name": "Kanchibiya",
-     "slug": "kanchibiya"
     }
    ],
    "rank": 62

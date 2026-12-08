@@ -90227,7 +90227,7 @@ window.CDF_DATA = {
                 "id": 1694,
                 "url": "projects/1694-construction-of-two-staff-houses-at-mwela-primary-school.html",
                 "name": "Construction of Two Staff Houses at Mwela Primary School",
-                "ward": "Chansunsu",
+                "ward": "Katangwe",
                 "component": "community",
                 "category": "education",
                 "contractor": null,
@@ -90235,7 +90235,7 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": "Status as published in the Mansa Municipal Council list 'MANSA CENTRAL CDF PROJECTS FROM 2022-2024' (source 526, read 2026-11-03).",
+                "note": "Status as published in the Mansa Municipal Council list 'MANSA CENTRAL CDF PROJECTS FROM 2022-2024' (source 526, re-read 2026-12-08 Daily Blitz): row 15, under the 2022 section, lists 'Construction of Two staff houses at Mwela primary school', Budget K669,231.82, Status 'Completed'. Ward corrected 2026-12-08: the previously published ward (Chansunsu) is stated by no source; the cited Mansa Central CDF 2023 Report (source 452, CDFC minutes 12 April 2023, progress report on the 2022 projects, row 12) gives the location as Katangwe for this same row and amount, at that date still 'tendering process pending' — an April 2023 progress note that predates, and does not contradict, the completion recorded in source 526.",
                 "source": {
                   "publisher": "Mansa Municipal Council",
                   "title": "Mansa Central CDFC Minutes, 12 April 2023 - Progress Report on the 2022 Projects (MMC/CDC/59/04/23), in Mansa Central CDF 2023 Report",
@@ -97893,10 +97893,10 @@ window.CDF_DATA = {
           "2022": 7,
           "2023": 33,
           "2024": 40,
-          "2025": 44,
+          "2025": 45,
           "2026": 37
         },
-        "fundingYearKnown": 161,
+        "fundingYearKnown": 162,
         "constituencies": [
           {
             "name": "Chinsali",
@@ -99521,14 +99521,14 @@ window.CDF_DATA = {
                 "status": "approved",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": "Funding year pinned 2026-12-08 (Daily Blitz audit): the cited Kanchibiya CDFC minutes of 18 February 2025 (source 175), p.4, head the table 'BUDGETS FOR COMMUNITY PROJECTS CDF 2025 SUBMISSIONS TO CDFC'; row 8 lists this maternity annex at Kabulamwiko, Mansha ward, at K1,068,601.21 — matching the live ward and budget exactly. The committee resolved (p.5) that 'the recommended list of 2025 community projects be approved in principle subject to the amendments to be made' — the approval was in principle, as recorded here; re-read firsthand by the coordinator.",
                 "source": {
                   "publisher": "Kanchibiya Town Council",
                   "title": "Minutes of the Constituency Development Fund Committee Meeting held 18 February 2025, incl. Updated Status Progress Report as at 17 February 2025 and Budgets for Community Projects CDF 2025 Submissions to CDFC",
                   "url": "https://www.kanchibiyacouncil.gov.zm/wp-content/uploads/2025/11/KTC-Minutes-of-CDFC-of-18-02-2025.pdf",
                   "date": "2025-02-18"
                 },
-                "fundingYear": null
+                "fundingYear": 2025
               },
               {
                 "id": 807,
@@ -102353,10 +102353,10 @@ window.CDF_DATA = {
       "2022": 542,
       "2023": 480,
       "2024": 695,
-      "2025": 1230,
+      "2025": 1231,
       "2026": 643
     },
-    "fundingYearKnown": 3603
+    "fundingYearKnown": 3604
   },
   "people": {
     "bursaries": [
