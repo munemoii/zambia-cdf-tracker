@@ -765,13 +765,13 @@ window.CDF_CARDS = {
    "neverStarted": 8
   },
   "published": {
-   "named": 37,
+   "named": 39,
    "completed": 8,
    "inProgress": 1,
-   "approved": 28,
+   "approved": 30,
    "stalled": 0,
    "notStated": 0,
-   "held": 25
+   "held": 23
   },
   "publishers": [
    "Ndola City Council",

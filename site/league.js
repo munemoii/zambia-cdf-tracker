@@ -2,8 +2,8 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4493,
-  "attributed": 4282,
+  "totalProjects": 4495,
+  "attributed": 4284,
   "unattributed": 211,
   "councils": 113,
   "councilCompleted": 975
@@ -523,11 +523,11 @@ window.CDF_LEAGUE = {
   },
   {
    "council": "Ndola City Council",
-   "named": 143,
+   "named": 145,
    "completed": 13,
    "statusPct": 100,
-   "yearPct": 87,
-   "amountPct": 63,
+   "yearPct": 88,
+   "amountPct": 62,
    "composite": 83.3,
    "latest": "2026-09-24",
    "constituencies": [

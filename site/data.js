@@ -38633,15 +38633,15 @@ window.CDF_DATA = {
       {
         "name": "Copperbelt",
         "province": "Copperbelt",
-        "totalProjects": 655,
+        "totalProjects": 657,
         "fundingYears": {
           "2022": 27,
           "2023": 143,
-          "2024": 129,
+          "2024": 131,
           "2025": 199,
           "2026": 69
         },
-        "fundingYearKnown": 567,
+        "fundingYearKnown": 569,
         "constituencies": [
           {
             "name": "Bwana Mkubwa",
@@ -51463,11 +51463,11 @@ window.CDF_DATA = {
           {
             "name": "Ndola Central",
             "url": "constituencies/ndola-central.html",
-            "count": 37,
+            "count": 39,
             "budgetM": 27.73,
             "statusCounts": {
               "ongoing": 1,
-              "approved": 28,
+              "approved": 30,
               "completed": 8
             },
             "projects": [
@@ -51745,6 +51745,27 @@ window.CDF_DATA = {
                 "fundingYear": 2025
               },
               {
+                "id": 4578,
+                "url": "projects/4578-construction-of-a-market-shelter-at-peter-singogo-market.html",
+                "name": "Construction of a Market Shelter at Peter Singogo Market",
+                "ward": "Kanini",
+                "component": "community",
+                "category": "markets",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-12-09 (Daily Blitz): Ndola City Council's approved list 'Community Projects under 2024 Constituency Development Fund (CDF) — Ndola Central' (source 743), row 2, plainly states 'CONSTRUCTION OF A MARKET SHELTER — KANINI WARD — Peter Singogo Market' — re-read firsthand by the coordinator. The list proves approval under the 2024 CDF only; it states no amount and no implementation status, so no budget is published and the row lands as approved. Previously held (copperbelt/held.csv) as 'Construction of a market at Peter Singogo' on a single media report (Lusaka Times MP mid-term review, 24 Aug 2024), which claimed an ongoing status no official source has stated.",
+                "source": {
+                  "publisher": "Ndola City Council",
+                  "title": "Community Projects under 2024 Constituency Development Fund (CDF) — Ndola Central (approved community projects list, 13 rows)",
+                  "url": "https://www.ndolacouncil.gov.zm/wp-content/uploads/2024/09/NDOLA-CENTRAL-2024-CDF-APPROVED-COMMUNITY-PROJECTS.pdf",
+                  "date": "2024-09"
+                },
+                "fundingYear": 2024
+              },
+              {
                 "id": 3644,
                 "url": "projects/3644-construction-of-a-market-in-kanini.html",
                 "name": "Construction of a Market in Kanini",
@@ -51827,6 +51848,27 @@ window.CDF_DATA = {
                   "date": "2026-04"
                 },
                 "fundingYear": null
+              },
+              {
+                "id": 4579,
+                "url": "projects/4579-construction-of-an-ablution-block-at-st-andrews-school.html",
+                "name": "Construction of an Ablution Block at St. Andrews School",
+                "ward": "Yengwe",
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-12-09 (Daily Blitz): Ndola City Council's approved list 'Community Projects under 2024 Constituency Development Fund (CDF) — Ndola Central' (source 743), row 9, plainly states 'CONSTRUCTION OF AN ABLUTION BLOCK — YENGWE WARD — St. Andrews School' — re-read firsthand by the coordinator. The list proves approval under the 2024 CDF only; it states no amount and no implementation status, so no budget is published and the row lands as approved. Previously held (copperbelt/held.csv) on a single media report (Lusaka Times MP mid-term review, 24 Aug 2024), which claimed an ongoing status no official source has stated.",
+                "source": {
+                  "publisher": "Ndola City Council",
+                  "title": "Community Projects under 2024 Constituency Development Fund (CDF) — Ndola Central (approved community projects list, 13 rows)",
+                  "url": "https://www.ndolacouncil.gov.zm/wp-content/uploads/2024/09/NDOLA-CENTRAL-2024-CDF-APPROVED-COMMUNITY-PROJECTS.pdf",
+                  "date": "2024-09"
+                },
+                "fundingYear": 2024
               },
               {
                 "id": 3651,
@@ -102346,17 +102388,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4493,
+    "totalProjects": 4495,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
       "2022": 542,
       "2023": 480,
-      "2024": 695,
+      "2024": 697,
       "2025": 1231,
       "2026": 643
     },
-    "fundingYearKnown": 3604
+    "fundingYearKnown": 3606
   },
   "people": {
     "bursaries": [
@@ -102530,10 +102572,10 @@ window.CDF_DATA = {
       },
       {
         "name": "Copperbelt",
-        "tracked": 655,
+        "tracked": 657,
         "completed": 65,
         "underway": 47,
-        "approved": 543,
+        "approved": 545,
         "other": 0,
         "completedPct": 9.9,
         "ruralPct": 17.3,
@@ -102609,7 +102651,7 @@ window.CDF_DATA = {
       {
         "label": "Urban provinces",
         "provinces": 2,
-        "projects": 911,
+        "projects": 913,
         "completed": 146,
         "pct": 16.0
       },
@@ -102627,21 +102669,21 @@ window.CDF_DATA = {
         "ruralN": 954,
         "urbanN": 201,
         "ruralPct": 30.5,
-        "urbanPct": 22.1
+        "urbanPct": 22.0
       },
       {
         "cat": "Water & sanitation",
         "ruralN": 832,
-        "urbanN": 196,
+        "urbanN": 197,
         "ruralPct": 26.6,
-        "urbanPct": 21.5
+        "urbanPct": 21.6
       },
       {
         "cat": "Other community works",
         "ruralN": 540,
-        "urbanN": 183,
+        "urbanN": 184,
         "ruralPct": 17.3,
-        "urbanPct": 20.1
+        "urbanPct": 20.2
       },
       {
         "cat": "Health",
@@ -102667,9 +102709,9 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4493,
+    "total": 4495,
     "statuses": {
-      "approved": 3023,
+      "approved": 3025,
       "completed": 1099,
       "funded": 10,
       "in_progress": 38,
@@ -102677,7 +102719,7 @@ window.CDF_DATA = {
       "stalled": 10,
       "unknown": 1
     },
-    "completedPct": 24.5,
+    "completedPct": 24.4,
     "approvedPct": 67.5,
     "withPhoto": 25,
     "constituencies": 156,
