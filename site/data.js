@@ -154,6 +154,14 @@ window.CDF_DATA = {
   ],
   "news": [
     {
+      "date": "10 December 2026",
+      "source": "News Diggers, 10 December 2026",
+      "title": "Government admits negligence and waste of funds on a Kasama CDF project",
+      "text": "Government, through the Ministry of Local Government and Rural Development, has admitted that public funds were not wisely used in the construction of the Zambia Agency for Persons with Disabilities (ZAPD) offices in Kasama, describing the project as a classic example of negligence and waste of public resources.\n\nThe Ministry's Permanent Secretary for Technical Services, Nicholas Phiri, says officers responsible for such projects must be held accountable. In the same remarks, Phiri attributed the poor condition of the newly commissioned Felelimo Football Ground in Mandevu's Roma Ward to negligence and lack of maintenance.\n\nThe Felelimo ground is already on this record: it was handed over on 1 December 2026, and Lusaka City Council stated its cost as K881,404.65 from the 2025 Mandevu CDF. The Kasama ZAPD offices are not a named project on the tracker's published record, and the report publishes no cost for them, so no project row and no figure changes on the strength of it.\n\nWhy it matters here: the criticism of CDF project quality has so far come mostly from outside government — councils, oversight bodies and civil society. This is the ministry that oversees the CDF describing one of its own projects as negligence and waste, and naming accountability for the officers responsible as the consequence.",
+      "url": "https://diggers.news/local/2026/12/10/govt-admits-negligence-waste-of-funds-on-kasama-cdf-project/",
+      "page": "developments/government-admits-negligence-and-waste-of-funds-on-a-kasama-cdf-project.html"
+    },
+    {
       "date": "7 December 2026",
       "source": "KBC Radio Kapiri, 7 December 2026; News Diggers, 7 December 2026",
       "title": "ActionAid calls for accountability over the quality of CDF projects, citing the Felelimo ground",
