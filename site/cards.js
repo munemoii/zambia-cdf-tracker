@@ -1107,13 +1107,13 @@ window.CDF_CARDS = {
    "neverStarted": 3
   },
   "published": {
-   "named": 19,
-   "completed": 4,
+   "named": 21,
+   "completed": 6,
    "inProgress": 0,
    "approved": 15,
    "stalled": 0,
    "notStated": 0,
-   "held": 17
+   "held": 15
   },
   "publishers": [
    "Lundazi Town Council"
@@ -2718,13 +2718,13 @@ window.CDF_CARDS = {
    "neverStarted": 7
   },
   "published": {
-   "named": 65,
-   "completed": 9,
+   "named": 64,
+   "completed": 8,
    "inProgress": 3,
    "approved": 53,
    "stalled": 0,
    "notStated": 0,
-   "held": 0
+   "held": 1
   },
   "publishers": [
    "Choma Municipal Council"

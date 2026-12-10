@@ -5891,7 +5891,7 @@ window.CDF_DATA = {
       {
         "name": "Eastern",
         "province": "Eastern",
-        "totalProjects": 786,
+        "totalProjects": 788,
         "fundingYears": {
           "2022": 139,
           "2023": 57,
@@ -16836,11 +16836,11 @@ window.CDF_DATA = {
           {
             "name": "Lundazi",
             "url": "constituencies/lundazi.html",
-            "count": 19,
-            "budgetM": 0,
+            "count": 21,
+            "budgetM": 0.43,
             "statusCounts": {
               "approved": 15,
-              "completed": 4
+              "completed": 6
             },
             "projects": [
               {
@@ -16905,6 +16905,27 @@ window.CDF_DATA = {
                   "date": null
                 },
                 "fundingYear": 2025
+              },
+              {
+                "id": 4580,
+                "url": "projects/4580-completion-of-matembe-health-post.html",
+                "name": "Completion of Matembe Health Post",
+                "ward": null,
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.1276,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-12-10 (Daily Blitz): Lundazi Town Council's Financial Statements for the Year Ended 31st December 2023 (source 745), Appendix B — the list of assets acquired in the year through the CDF — item 16 plainly states 'COMPLETION OF MATEMBE HEALTH POST 127,588.00', re-read firsthand by the coordinator. The K127,588 published here is the amount the statements record against that asset; the statements state no ward and no CDF funding year, so neither is published. Previously held (eastern/held.csv) on a single media report (Zambian Observer, 6 Aug 2023) listing projects handed over in Lundazi, which was not an official council publication; the council's own audited financial statements now state the completion plainly.",
+                "source": {
+                  "publisher": "Lundazi Town Council",
+                  "title": "Financial Statements for the Year Ended 31st December 2023 — Appendix B: List of Assets Acquired in the Year through the 20% Capital component and the Community Infrastructure under the CDF",
+                  "url": "http://www.lundazicouncil.gov.zm/wp-content/uploads/2025/03/DOC-20250204-WA0001..pdf",
+                  "date": "2025-03"
+                },
+                "fundingYear": null
               },
               {
                 "id": 911,
@@ -17115,6 +17136,27 @@ window.CDF_DATA = {
                   "date": null
                 },
                 "fundingYear": 2025
+              },
+              {
+                "id": 4581,
+                "url": "projects/4581-construction-of-gumbilwe-police-post.html",
+                "name": "Construction of Gumbilwe Police Post",
+                "ward": null,
+                "component": "community",
+                "category": "security",
+                "contractor": null,
+                "budgetM": 0.3054,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Landed 2026-12-10 (Daily Blitz): Lundazi Town Council's Financial Statements for the Year Ended 31st December 2023 (source 745), Appendix B — the list of assets acquired in the year through the CDF — item 34 plainly states 'COMPLETION OF GUMBILWE POLICE POST 305,389.80', re-read firsthand by the coordinator; the row is therefore published as completed (a published completion also implies the project was approved). The K305,389.80 published here is the amount the statements record against that asset; the statements state no ward and no CDF funding year, so neither is published. Previously held (eastern/held.csv) on a single media report (Zambian Observer, 6 Aug 2023) listing projects handed over in Lundazi, which was not an official council publication; the council's own audited financial statements now state the completion plainly.",
+                "source": {
+                  "publisher": "Lundazi Town Council",
+                  "title": "Financial Statements for the Year Ended 31st December 2023 — Appendix B: List of Assets Acquired in the Year through the 20% Capital component and the Community Infrastructure under the CDF",
+                  "url": "http://www.lundazicouncil.gov.zm/wp-content/uploads/2025/03/DOC-20250204-WA0001..pdf",
+                  "date": "2025-03"
+                },
+                "fundingYear": null
               },
               {
                 "id": 910,
@@ -22661,16 +22703,16 @@ window.CDF_DATA = {
       {
         "name": "Southern",
         "province": "Southern",
-        "totalProjects": 747,
+        "totalProjects": 746,
         "fundingYears": {
           "2021": 2,
           "2022": 50,
           "2023": 53,
-          "2024": 136,
+          "2024": 135,
           "2025": 219,
           "2026": 137
         },
-        "fundingYearKnown": 597,
+        "fundingYearKnown": 596,
         "constituencies": [
           {
             "name": "Bweengwa",
@@ -25387,11 +25429,11 @@ window.CDF_DATA = {
           {
             "name": "Choma",
             "url": "constituencies/choma.html",
-            "count": 65,
-            "budgetM": 35.93,
+            "count": 64,
+            "budgetM": 33.23,
             "statusCounts": {
               "approved": 53,
-              "completed": 9,
+              "completed": 8,
               "ongoing": 3
             },
             "projects": [
@@ -26245,27 +26287,6 @@ window.CDF_DATA = {
                 "contractor": "MLGRD",
                 "budgetM": 0.025,
                 "status": "approved",
-                "completionPct": null,
-                "photo": null,
-                "note": null,
-                "source": {
-                  "publisher": "Choma Municipal Council",
-                  "title": "Choma Central Community Projects for 2024 CDF (ward, cost, contractor and status table)",
-                  "url": "http://www.chomacouncil.gov.zm/wp-content/uploads/2024/09/CHOMA-CENTRAL-CONSTITUENCY-2024-CDF-PROJECTS.pdf",
-                  "date": null
-                },
-                "fundingYear": 2024
-              },
-              {
-                "id": 1268,
-                "url": "projects/1268-procurement-of-an-ambulance.html",
-                "name": "Procurement of an Ambulance",
-                "ward": "All",
-                "component": "community",
-                "category": "equipment",
-                "contractor": "MLGRD",
-                "budgetM": 2.7,
-                "status": "completed",
                 "completionPct": null,
                 "photo": null,
                 "note": null,
@@ -102396,17 +102417,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4495,
+    "totalProjects": 4496,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
       "2022": 542,
       "2023": 480,
-      "2024": 697,
+      "2024": 696,
       "2025": 1231,
       "2026": 643
     },
-    "fundingYearKnown": 3606
+    "fundingYearKnown": 3605
   },
   "people": {
     "bursaries": [
@@ -102503,12 +102524,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Eastern",
-        "tracked": 786,
-        "completed": 113,
+        "tracked": 788,
+        "completed": 115,
         "underway": 57,
         "approved": 616,
         "other": 0,
-        "completedPct": 14.4,
+        "completedPct": 14.6,
         "ruralPct": 83.2,
         "urbanPct": 16.8
       },
@@ -102547,12 +102568,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Southern",
-        "tracked": 747,
-        "completed": 220,
+        "tracked": 746,
+        "completed": 219,
         "underway": 38,
         "approved": 487,
         "other": 2,
-        "completedPct": 29.5,
+        "completedPct": 29.4,
         "ruralPct": 74.3,
         "urbanPct": 25.7
       },
@@ -102652,8 +102673,8 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3130,
-        "completed": 897,
+        "projects": 3131,
+        "completed": 898,
         "pct": 28.7
       },
       {
@@ -102688,14 +102709,14 @@ window.CDF_DATA = {
       },
       {
         "cat": "Other community works",
-        "ruralN": 540,
+        "ruralN": 539,
         "urbanN": 184,
-        "ruralPct": 17.3,
+        "ruralPct": 17.2,
         "urbanPct": 20.2
       },
       {
         "cat": "Health",
-        "ruralN": 564,
+        "ruralN": 565,
         "urbanN": 155,
         "ruralPct": 18.0,
         "urbanPct": 17.0
@@ -102709,7 +102730,7 @@ window.CDF_DATA = {
       },
       {
         "cat": "Police & security",
-        "ruralN": 53,
+        "ruralN": 54,
         "urbanN": 31,
         "ruralPct": 1.7,
         "urbanPct": 3.4
@@ -102717,17 +102738,17 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4495,
+    "total": 4496,
     "statuses": {
       "approved": 3025,
-      "completed": 1099,
+      "completed": 1100,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 312,
       "stalled": 10,
       "unknown": 1
     },
-    "completedPct": 24.4,
+    "completedPct": 24.5,
     "approvedPct": 67.5,
     "withPhoto": 25,
     "constituencies": 156,

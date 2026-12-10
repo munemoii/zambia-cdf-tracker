@@ -2,11 +2,11 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4495,
-  "attributed": 4284,
+  "totalProjects": 4496,
+  "attributed": 4285,
   "unattributed": 211,
   "councils": 113,
-  "councilCompleted": 975
+  "councilCompleted": 976
  },
  "councils": [
   {
@@ -316,8 +316,8 @@ window.CDF_LEAGUE = {
   },
   {
    "council": "Choma Municipal Council",
-   "named": 113,
-   "completed": 16,
+   "named": 112,
+   "completed": 15,
    "statusPct": 100,
    "yearPct": 93,
    "amountPct": 92,
@@ -1628,12 +1628,12 @@ window.CDF_LEAGUE = {
   },
   {
    "council": "Lundazi Town Council",
-   "named": 19,
-   "completed": 4,
+   "named": 21,
+   "completed": 6,
    "statusPct": 100,
-   "yearPct": 79,
-   "amountPct": 0,
-   "composite": 59.7,
+   "yearPct": 71,
+   "amountPct": 10,
+   "composite": 60.3,
    "latest": "2025-11-25",
    "constituencies": [
     {
