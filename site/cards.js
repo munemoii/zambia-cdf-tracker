@@ -2165,7 +2165,7 @@ window.CDF_CARDS = {
    "approved": 43,
    "stalled": 0,
    "notStated": 0,
-   "held": 3
+   "held": 5
   },
   "publishers": [
    "Kasempa Town Council"
