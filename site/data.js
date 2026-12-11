@@ -28143,7 +28143,7 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": "Funding note added 2026-12-11 (Daily Blitz): the cited source (source 456, Kalomo Town Council, 11 February 2025) states the drilling rig was funded through the Kalomo Central Constituency Development Fund (CDF) 2023 and 2024 allocations, purchased at K5,020,000.00 — re-read firsthand by the coordinator. Because the funding spans two CDF allocations, no single funding year is published for this project.",
                 "source": {
                   "publisher": "Kalomo Town Council",
                   "title": "Kalomo Town Council Acquires Borehole Drilling Rig under Kalomo Central CDF 2023 and 2024 Allocations",
@@ -80359,13 +80359,13 @@ window.CDF_DATA = {
         "totalProjects": 292,
         "fundingYears": {
           "2021": 8,
-          "2022": 66,
+          "2022": 67,
           "2023": 43,
           "2024": 28,
           "2025": 56,
           "2026": 50
         },
-        "fundingYearKnown": 251,
+        "fundingYearKnown": 252,
         "constituencies": [
           {
             "name": "Chilubi",
@@ -81073,14 +81073,14 @@ window.CDF_DATA = {
                 "status": "ongoing",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": "Funding year pinned 2026-12-11 (Daily Blitz): the cited source (source 127, Nsama Town Council stakeholders' engagement minutes, 16 December 2024), Table 2 'CDF Projects under 2022 allocation', row 11, lists 'Construction of a 1x3 Class Room Block at Banda' — Katwatwa ward, KFMM General Dealers, contract sum K1,189,064.14, status 'Work in progress' — re-read firsthand by the coordinator. The table's stated allocation year (2022) is this project's funding year.",
                 "source": {
                   "publisher": "Nsama Town Council",
                   "title": "Minutes of the Nsama Stakeholders' Engagement Meeting held on 16th December 2024",
                   "url": "https://www.nsamacouncil.gov.zm/wp-content/uploads/2025/08/Stakholders-meeting-minutes_17.12.2024-1-1.pdf",
                   "date": "2024-12-16"
                 },
-                "fundingYear": null
+                "fundingYear": 2022
               },
               {
                 "id": 4478,
@@ -102421,13 +102421,13 @@ window.CDF_DATA = {
     "fundingYears": {
       "2020": 2,
       "2021": 11,
-      "2022": 542,
+      "2022": 543,
       "2023": 480,
       "2024": 696,
       "2025": 1231,
       "2026": 643
     },
-    "fundingYearKnown": 3605
+    "fundingYearKnown": 3606
   },
   "people": {
     "bursaries": [
