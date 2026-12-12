@@ -2,8 +2,8 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_DATA = {
   "meta": {
-    "snapshotDate": "11 December 2026",
-    "lastChecked": "11 December 2026"
+    "snapshotDate": "12 December 2026",
+    "lastChecked": "12 December 2026"
   },
   "years": [
     {
@@ -153,6 +153,14 @@ window.CDF_DATA = {
     }
   ],
   "news": [
+    {
+      "date": "12 December 2026",
+      "source": "News Diggers, 12 December 2026",
+      "title": "Mulobezi CDF committee member fined K35,000 over an undisclosed interest in a K200,000 loan to his brother's firm",
+      "text": "The Sesheke Subordinate Court has fined a Mulobezi Constituency Development Fund committee member K35,000 for failing to disclose an interest in a K200,000 CDF empowerment loan application involving his brother's company.\n\nHamanyanga Hamanyanga, 35, of Kashitu Compound in Mulobezi, was sentenced to nine months' simple imprisonment in default of payment. In a statement issued on Friday 11 December 2026, the Anti-Corruption Commission's Head of Corporate Communications, Joseph Mwenya, said Hamanyanga had participated in recommending a loan to his brother's company without disclosing his interest, and the Commission urged everyone involved in allocating and approving empowerment loans to avoid conflicts of interest and to act with integrity, transparency and impartiality.\n\nWhy it matters here: empowerment loans are one of the CDF's three components, and they are recommended and approved by the local committees this case concerns. A court conviction of a serving committee member over an undisclosed interest in a loan to a family company is a direct test of the safeguards around that money — the fine is K35,000 against a K200,000 loan. No project row or figure on this tracker changes on the strength of this report.",
+      "url": "https://diggers.news/local/2026/12/12/cdf-committee-member-fined-over-k200000-loan-awarded-to-brothers-firm/",
+      "page": "developments/mulobezi-cdf-committee-member-fined-k35-000-over-an-undisclosed-interest-in-a-k200-000-loan-to-his-brother-s-firm.html"
+    },
     {
       "date": "10 December 2026",
       "source": "News Diggers, 10 December 2026",
