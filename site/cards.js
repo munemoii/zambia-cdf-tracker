@@ -350,13 +350,13 @@ window.CDF_CARDS = {
    "neverStarted": 9
   },
   "published": {
-   "named": 38,
-   "completed": 1,
+   "named": 37,
+   "completed": 0,
    "inProgress": 0,
    "approved": 37,
    "stalled": 0,
    "notStated": 0,
-   "held": 1
+   "held": 2
   },
   "publishers": [
    "Ndola City Council",
@@ -812,13 +812,13 @@ window.CDF_CARDS = {
    "neverStarted": 1
   },
   "published": {
-   "named": 2,
-   "completed": 2,
+   "named": 3,
+   "completed": 3,
    "inProgress": 0,
    "approved": 0,
    "stalled": 0,
    "notStated": 0,
-   "held": 26
+   "held": 25
   },
   "publishers": [
    "Luanshya Municipal Council",

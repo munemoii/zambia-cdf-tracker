@@ -523,8 +523,8 @@ window.CDF_LEAGUE = {
   },
   {
    "council": "Ndola City Council",
-   "named": 145,
-   "completed": 13,
+   "named": 144,
+   "completed": 12,
    "statusPct": 100,
    "yearPct": 88,
    "amountPct": 62,
@@ -1947,6 +1947,27 @@ window.CDF_LEAGUE = {
    "rank": 105
   },
   {
+   "council": "Luanshya Municipal Council",
+   "named": 5,
+   "completed": 4,
+   "statusPct": 100,
+   "yearPct": 20,
+   "amountPct": 0,
+   "composite": 40.0,
+   "latest": "2026-06-04",
+   "constituencies": [
+    {
+     "name": "Luanshya",
+     "slug": "luanshya"
+    },
+    {
+     "name": "Roan",
+     "slug": "roan"
+    }
+   ],
+   "rank": 106
+  },
+  {
    "council": "Shibuyunji Town Council",
    "named": 23,
    "completed": 19,
@@ -1961,7 +1982,7 @@ window.CDF_LEAGUE = {
      "slug": "mwembeshi"
     }
    ],
-   "rank": 106
+   "rank": 107
   },
   {
    "council": "Sinazongwe Town Council",
@@ -1978,7 +1999,7 @@ window.CDF_LEAGUE = {
      "slug": "sinazongwe"
     }
    ],
-   "rank": 107
+   "rank": 108
   },
   {
    "council": "Chavuma Town Council",
@@ -1995,7 +2016,7 @@ window.CDF_LEAGUE = {
      "slug": "chavuma"
     }
    ],
-   "rank": 108
+   "rank": 109
   },
   {
    "council": "Chembe Town Council",
@@ -2012,7 +2033,7 @@ window.CDF_LEAGUE = {
      "slug": "chembe"
     }
    ],
-   "rank": 109
+   "rank": 110
   },
   {
    "council": "Lusangazi Town Council",
@@ -2027,27 +2048,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Msanzala",
      "slug": "msanzala"
-    }
-   ],
-   "rank": 110
-  },
-  {
-   "council": "Luanshya Municipal Council",
-   "named": 4,
-   "completed": 3,
-   "statusPct": 100,
-   "yearPct": 0,
-   "amountPct": 0,
-   "composite": 33.3,
-   "latest": "2026-06-04",
-   "constituencies": [
-    {
-     "name": "Luanshya",
-     "slug": "luanshya"
-    },
-    {
-     "name": "Roan",
-     "slug": "roan"
     }
    ],
    "rank": 111

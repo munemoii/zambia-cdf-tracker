@@ -568,12 +568,12 @@ window.CDF_DATA = {
             "status": "completed",
             "completionPct": null,
             "photo": null,
-            "note": " Commissioned per Chilanga Town Council official Facebook post, 14 March 2026 (CDF Photo Focus; cost K1,613,062.04 as published).",
+            "note": "Citation repaired 2026-12-12 (Daily Blitz audit): completion is proved by Chilanga Town Council's article of 14 March 2026 (source 748), which reports the MP commissioning 'a Market Shelter in Chinyanja Ward valued at K1,613,062.04' among the completed CDF projects — read in full on the coordinator's live-browser leg. Approval, ward, amount and the 2023 funding year rest on the Chilanga CDFC minutes of 14 April 2023 (source 30), Appendix 2 item 12 and Appendix 3 item 15 (K1,613,062.04, Chinyanja). The article names the market shelter only; the 'ablution block (phase 1)' wording in this row's name rests on the minutes and the ZPPA tender title (57268/1/46/2024, 'Construction of Chinyanja Market shelter and ablution block in Chilanga Constituency CDF 2023').",
             "source": {
               "publisher": "Chilanga Town Council",
-              "title": "Minutes of the Chilanga CDFC meeting held 14 April 2023 (incl. 2023 project appraisal table and incomplete-projects report)",
-              "url": "http://www.chilangacouncil.gov.zm/wp-content/uploads/2025/11/CDFC-14TH-APRIL-2023-MINUTES-FINAL-pdf.pdf",
-              "date": "2023-04-14"
+              "title": "CELEBRATION OF THE COMPLETION OF TRADING INFRASTRUCTURES, EDUCTION, HEALTH IN CHILANGA UNDER CDF",
+              "url": "https://www.chilangacouncil.gov.zm/?p=5729",
+              "date": "2026-03-14"
             },
             "fundingYear": 2023
           },
@@ -38673,21 +38673,20 @@ window.CDF_DATA = {
         "totalProjects": 657,
         "fundingYears": {
           "2022": 27,
-          "2023": 143,
+          "2023": 144,
           "2024": 131,
           "2025": 199,
           "2026": 69
         },
-        "fundingYearKnown": 569,
+        "fundingYearKnown": 570,
         "constituencies": [
           {
             "name": "Bwana Mkubwa",
             "url": "constituencies/bwana-mkubwa.html",
-            "count": 38,
-            "budgetM": 27.39,
+            "count": 37,
+            "budgetM": 26.84,
             "statusCounts": {
-              "approved": 37,
-              "completed": 1
+              "approved": 37
             },
             "projects": [
               {
@@ -38857,27 +38856,6 @@ window.CDF_DATA = {
                   "date": "2026-09-24"
                 },
                 "fundingYear": 2026
-              },
-              {
-                "id": 2891,
-                "url": "projects/2891-construction-of-maternity-annex-at-kantolomba.html",
-                "name": "Construction of Maternity Annex at Kantolomba",
-                "ward": null,
-                "component": "community",
-                "category": "health",
-                "contractor": null,
-                "budgetM": 0.55,
-                "status": "completed",
-                "completionPct": null,
-                "photo": null,
-                "note": null,
-                "source": {
-                  "publisher": "Ndola City Council",
-                  "title": "Council news listing (Uncategorized) — Twatasha Clinic commissioned in Pamodzi Ward, Chifubu; Pine Groove Market Shelter and ablution block commissioned in Kawama Ward, Chifubu",
-                  "url": "https://www.ndolacouncil.gov.zm/?cat=1",
-                  "date": null
-                },
-                "fundingYear": null
               },
               {
                 "id": 3567,
@@ -52576,10 +52554,10 @@ window.CDF_DATA = {
           {
             "name": "Roan",
             "url": "constituencies/roan.html",
-            "count": 2,
+            "count": 3,
             "budgetM": 0,
             "statusCounts": {
-              "completed": 2
+              "completed": 3
             },
             "projects": [
               {
@@ -52623,6 +52601,27 @@ window.CDF_DATA = {
                   "date": "2026-06-04"
                 },
                 "fundingYear": null
+              },
+              {
+                "id": 4582,
+                "url": "projects/4582-paving-of-roan-antelope-hospital.html",
+                "name": "Paving of Roan Antelope Hospital",
+                "ward": "Kafubu",
+                "component": "community",
+                "category": "infrastructure",
+                "contractor": null,
+                "budgetM": null,
+                "status": "completed",
+                "completionPct": 100.0,
+                "photo": null,
+                "note": "Landed 2026-12-12 (Daily Blitz): Luanshya Municipal Council's CDF Tracking Tool (source 747), item 67, plainly states 'PAVING OF ROAN ANTELOPE HOSPITAL DRIVEWAY' — Kafubu ward, Roan constituency, financial year 2023, 15 May 2024 to 11 October 2024, 100%, 'Completed and commissioned' — re-read firsthand by the coordinator. A published completion also implies the project was approved. The Tracking Tool's amount columns cannot be mapped to this item with certainty, so no budget is published. Previously held (copperbelt/held.csv) on a ZPPA tender notice that stated neither CDF funding nor the constituency in words.",
+                "source": {
+                  "publisher": "Luanshya Municipal Council",
+                  "title": "CDF Tracking Tool Data Base (Luanshya District Consolidated Community Projects under CDF from 2022 to date)",
+                  "url": "http://www.luanshyacouncil.gov.zm/wp-content/uploads/2025/12/LUANSHYA-DISTRICT-CONSOLIDATED-COMMUNITY-PROJECTS-UNDER-CDF-FROM-2022-TO-2025.pdf",
+                  "date": "2025-12"
+                },
+                "fundingYear": 2023
               }
             ]
           },
@@ -78325,7 +78324,7 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": "Senanga Town Council stakeholder minutes, 4 Dec 2024, Appendix 2 'Capital Projects': contract sum and Project Status as printed; Source of Funds printed as 2022 CDF. The table's % column is payment performance (Amount Paid as at 31 Dec), NOT physical completion, so completion_pct left blank.",
+                "note": "Senanga Town Council stakeholder minutes, 4 Dec 2024, Appendix 2 'Capital Projects': contract sum and Project Status as printed; Source of Funds printed as 2023 CDF. The table's % column is payment performance (Amount Paid as at 31 Dec), NOT physical completion, so completion_pct left blank. Note corrected 2026-12-12 (Daily Blitz audit): Appendix 2 row 34 of the cited minutes prints '2023 CDF Funding' for this row — re-read firsthand by the coordinator; the earlier note misstated the printed year. No data field changed.",
                 "source": {
                   "publisher": "Senanga Town Council",
                   "title": "Minutes of the Community/Citizens Stakeholder Meeting for 2025 Budget Preparation (Appendix 2: Capital Projects status table)",
@@ -92638,12 +92637,12 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": " Commissioned per Chilanga Town Council official Facebook post, 14 March 2026 (CDF Photo Focus; cost K1,613,062.04 as published).",
+                "note": "Citation repaired 2026-12-12 (Daily Blitz audit): completion is proved by Chilanga Town Council's article of 14 March 2026 (source 748), which reports the MP commissioning 'a Market Shelter in Chinyanja Ward valued at K1,613,062.04' among the completed CDF projects — read in full on the coordinator's live-browser leg. Approval, ward, amount and the 2023 funding year rest on the Chilanga CDFC minutes of 14 April 2023 (source 30), Appendix 2 item 12 and Appendix 3 item 15 (K1,613,062.04, Chinyanja). The article names the market shelter only; the 'ablution block (phase 1)' wording in this row's name rests on the minutes and the ZPPA tender title (57268/1/46/2024, 'Construction of Chinyanja Market shelter and ablution block in Chilanga Constituency CDF 2023').",
                 "source": {
                   "publisher": "Chilanga Town Council",
-                  "title": "Minutes of the Chilanga CDFC meeting held 14 April 2023 (incl. 2023 project appraisal table and incomplete-projects report)",
-                  "url": "http://www.chilangacouncil.gov.zm/wp-content/uploads/2025/11/CDFC-14TH-APRIL-2023-MINUTES-FINAL-pdf.pdf",
-                  "date": "2023-04-14"
+                  "title": "CELEBRATION OF THE COMPLETION OF TRADING INFRASTRUCTURES, EDUCTION, HEALTH IN CHILANGA UNDER CDF",
+                  "url": "https://www.chilangacouncil.gov.zm/?p=5729",
+                  "date": "2026-03-14"
                 },
                 "fundingYear": 2023
               },
@@ -102430,12 +102429,12 @@ window.CDF_DATA = {
       "2020": 2,
       "2021": 11,
       "2022": 543,
-      "2023": 480,
+      "2023": 481,
       "2024": 696,
       "2025": 1231,
       "2026": 643
     },
-    "fundingYearKnown": 3606
+    "fundingYearKnown": 3607
   },
   "people": {
     "bursaries": [
