@@ -22711,16 +22711,16 @@ window.CDF_DATA = {
       {
         "name": "Southern",
         "province": "Southern",
-        "totalProjects": 746,
+        "totalProjects": 744,
         "fundingYears": {
           "2021": 2,
           "2022": 50,
           "2023": 53,
-          "2024": 135,
+          "2024": 134,
           "2025": 219,
           "2026": 137
         },
-        "fundingYearKnown": 596,
+        "fundingYearKnown": 595,
         "constituencies": [
           {
             "name": "Bweengwa",
@@ -25437,11 +25437,11 @@ window.CDF_DATA = {
           {
             "name": "Choma",
             "url": "constituencies/choma.html",
-            "count": 64,
-            "budgetM": 33.23,
+            "count": 63,
+            "budgetM": 32.53,
             "statusCounts": {
               "approved": 53,
-              "completed": 8,
+              "completed": 7,
               "ongoing": 3
             },
             "projects": [
@@ -25580,27 +25580,6 @@ window.CDF_DATA = {
                 "category": "health",
                 "contractor": "Unlimited Eagle Innovations",
                 "budgetM": 0.825,
-                "status": "completed",
-                "completionPct": null,
-                "photo": null,
-                "note": null,
-                "source": {
-                  "publisher": "Choma Municipal Council",
-                  "title": "CDF Newsletter Issue 004-2026 (Mapanza Clinic staff house completed under 2024 CDF)",
-                  "url": "http://www.chomacouncil.gov.zm/wp-content/uploads/2026/08/2026-Choma-CDF-Newsletter.pdf",
-                  "date": "2026"
-                },
-                "fundingYear": 2024
-              },
-              {
-                "id": 1275,
-                "url": "projects/1275-completion-of-munzuma-opd.html",
-                "name": "Completion of Munzuma OPD",
-                "ward": "Singani",
-                "component": "community",
-                "category": "health",
-                "contractor": "Buwaz Hardware and General Dealers",
-                "budgetM": 0.7,
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
@@ -37663,37 +37642,13 @@ window.CDF_DATA = {
           {
             "name": "Sinazongwe",
             "url": "constituencies/sinazongwe.html",
-            "count": 47,
+            "count": 46,
             "budgetM": 1.03,
             "statusCounts": {
-              "completed": 46,
-              "in_progress": 1
+              "in_progress": 1,
+              "completed": 45
             },
             "projects": [
-              {
-                "id": 1486,
-                "url": "projects/1486-1x2-classroom-block-at-mandonda-community-school.html",
-                "name": "1x2 Classroom Block at Mandonda Community School",
-                "ward": null,
-                "component": "community",
-                "category": "education",
-                "contractor": null,
-                "budgetM": null,
-                "status": "completed",
-                "completionPct": null,
-                "photo": {
-                  "url": "/photos/mandonda-classroom.jpg",
-                  "credit": "Sinazongwe Town Council"
-                },
-                "note": null,
-                "source": {
-                  "publisher": "Sinazongwe Town Council",
-                  "title": "Sinazongwe's Mandonda Community School: First Classroom Ever",
-                  "url": "https://www.sinazongwecouncil.gov.zm/?p=5722",
-                  "date": null
-                },
-                "fundingYear": null
-              },
               {
                 "id": 1487,
                 "url": "projects/1487-construction-of-1x2-classroom-block-at-siamwemu-primary-school.html",
@@ -72180,7 +72135,7 @@ window.CDF_DATA = {
                 "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the facilities commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -72201,7 +72156,7 @@ window.CDF_DATA = {
                 "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the facilities commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -72222,7 +72177,7 @@ window.CDF_DATA = {
                 "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the facilities commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -72243,7 +72198,7 @@ window.CDF_DATA = {
                 "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the facilities commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -72264,7 +72219,7 @@ window.CDF_DATA = {
                 "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the facilities commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -72282,10 +72237,10 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the facilities commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published.",
+                "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the facilities commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published. Citation checked 2026-12-13 (Daily Blitz): the coordinator read the full issue firsthand; page 20 names Mukola among the ten commissioned health posts, as this note states. The source's registered title previously named only the issue's Lunte banana-boats article (p.13) and has been broadened to the issue.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -72306,7 +72261,7 @@ window.CDF_DATA = {
                 "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the facilities commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -72327,7 +72282,7 @@ window.CDF_DATA = {
                 "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the facilities commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published. Correction 2026-11-23 (Daily Blitz audit): an amount of K704,558.14, ward Mutaa and funding year 2024 previously carried on this row are not stated in the cited publication (re-read firsthand by the coordinator, 2026-11-23) and have been unpublished; the publication funds the ten health posts collectively under the 2024 and part of the 2025 CDF allocation, with no per-project amount, ward or single year.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -72348,7 +72303,7 @@ window.CDF_DATA = {
                 "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the facilities commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -72369,7 +72324,7 @@ window.CDF_DATA = {
                 "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the facilities commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -72390,7 +72345,7 @@ window.CDF_DATA = {
                 "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the police posts commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -72411,7 +72366,7 @@ window.CDF_DATA = {
                 "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the police posts commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -72432,7 +72387,7 @@ window.CDF_DATA = {
                 "note": "Named in the National Assembly of Zambia's News Flash (Issue No. 026, October 2025) among the police posts commissioned under 'the 2024 and part of the 2025 Constituency Development Fund (CDF) allocation' in Kalabo District. The publication gives no per-project amount, ward or single funding year, so none is published.",
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -85181,7 +85136,7 @@ window.CDF_DATA = {
                 "note": null,
                 "source": {
                   "publisher": "National Assembly of Zambia",
-                  "title": "Two Banana Boats Handed Over to Enhance Water Transport in Lunte (Newsflash, Issue No. 026, October 2025)",
+                  "title": "Newsflash Issue No. 026 (October 2025) — Liuwa commissioned CDF health and police posts (p.20); Lunte banana boats handover (p.13)",
                   "url": "https://pbo.parliament.gov.zm/sites/default/files/news-letter/OCTOBER%20NEWSFLASH%202025-MUKS.pdf",
                   "date": "2025-10"
                 },
@@ -102424,17 +102379,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4496,
+    "totalProjects": 4494,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
       "2022": 543,
       "2023": 481,
-      "2024": 696,
+      "2024": 695,
       "2025": 1231,
       "2026": 643
     },
-    "fundingYearKnown": 3607
+    "fundingYearKnown": 3606
   },
   "people": {
     "bursaries": [
@@ -102575,12 +102530,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Southern",
-        "tracked": 746,
-        "completed": 219,
+        "tracked": 744,
+        "completed": 217,
         "underway": 38,
         "approved": 487,
         "other": 2,
-        "completedPct": 29.4,
+        "completedPct": 29.2,
         "ruralPct": 74.3,
         "urbanPct": 25.7
       },
@@ -102680,9 +102635,9 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3131,
-        "completed": 898,
-        "pct": 28.7
+        "projects": 3129,
+        "completed": 896,
+        "pct": 28.6
       },
       {
         "label": "Urban provinces",
@@ -102702,7 +102657,7 @@ window.CDF_DATA = {
     "typeMix": [
       {
         "cat": "Education",
-        "ruralN": 954,
+        "ruralN": 953,
         "urbanN": 201,
         "ruralPct": 30.5,
         "urbanPct": 22.0
@@ -102716,7 +102671,7 @@ window.CDF_DATA = {
       },
       {
         "cat": "Other community works",
-        "ruralN": 539,
+        "ruralN": 538,
         "urbanN": 184,
         "ruralPct": 17.2,
         "urbanPct": 20.2
@@ -102725,7 +102680,7 @@ window.CDF_DATA = {
         "cat": "Health",
         "ruralN": 565,
         "urbanN": 155,
-        "ruralPct": 18.0,
+        "ruralPct": 18.1,
         "urbanPct": 17.0
       },
       {
@@ -102745,19 +102700,19 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4496,
+    "total": 4494,
     "statuses": {
       "approved": 3025,
-      "completed": 1100,
+      "completed": 1098,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 312,
       "stalled": 10,
       "unknown": 1
     },
-    "completedPct": 24.5,
+    "completedPct": 24.4,
     "approvedPct": 67.5,
-    "withPhoto": 25,
+    "withPhoto": 24,
     "constituencies": 156,
     "provinces": 10
   }

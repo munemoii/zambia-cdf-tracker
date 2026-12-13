@@ -2718,13 +2718,13 @@ window.CDF_CARDS = {
    "neverStarted": 7
   },
   "published": {
-   "named": 64,
-   "completed": 8,
+   "named": 63,
+   "completed": 7,
    "inProgress": 3,
    "approved": 53,
    "stalled": 0,
    "notStated": 0,
-   "held": 1
+   "held": 2
   },
   "publishers": [
    "Choma Municipal Council"
@@ -3075,13 +3075,13 @@ window.CDF_CARDS = {
    "neverStarted": 2
   },
   "published": {
-   "named": 47,
-   "completed": 46,
+   "named": 46,
+   "completed": 45,
    "inProgress": 1,
    "approved": 0,
    "stalled": 0,
    "notStated": 0,
-   "held": 0
+   "held": 1
   },
   "publishers": [
    "Sinazongwe Town Council"

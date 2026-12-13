@@ -2,11 +2,11 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4496,
-  "attributed": 4285,
+  "totalProjects": 4494,
+  "attributed": 4283,
   "unattributed": 211,
   "councils": 113,
-  "councilCompleted": 976
+  "councilCompleted": 974
  },
  "councils": [
   {
@@ -316,8 +316,8 @@ window.CDF_LEAGUE = {
   },
   {
    "council": "Choma Municipal Council",
-   "named": 112,
-   "completed": 15,
+   "named": 111,
+   "completed": 14,
    "statusPct": 100,
    "yearPct": 93,
    "amountPct": 92,
@@ -1986,8 +1986,8 @@ window.CDF_LEAGUE = {
   },
   {
    "council": "Sinazongwe Town Council",
-   "named": 47,
-   "completed": 46,
+   "named": 46,
+   "completed": 45,
    "statusPct": 100,
    "yearPct": 2,
    "amountPct": 2,
