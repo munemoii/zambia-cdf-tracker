@@ -4863,7 +4863,10 @@ window.CDF_DATA = {
             "budgetM": 4.1,
             "status": "completed",
             "completionPct": null,
-            "photo": null,
+            "photo": {
+              "url": "/photos/bauleni-classroom-block.jpg",
+              "credit": "Lusaka City Council"
+            },
             "note": "Officially handed over on 10 April 2026 per Lusaka City Council's post (source 749); the council states the block was constructed through the CDF at a cost of K4.1 million. The post publishes no ward, no contractor and no CDF funding year, so none is published. Corroborated by ZPPA tender 28482/1/88/2022 (Lusaka Central) and a later council post of 16 October 2026; the tender year is not treated as the funding year.",
             "source": {
               "publisher": "Lusaka City Council",
@@ -96929,7 +96932,10 @@ window.CDF_DATA = {
                 "budgetM": 4.1,
                 "status": "completed",
                 "completionPct": null,
-                "photo": null,
+                "photo": {
+                  "url": "/photos/bauleni-classroom-block.jpg",
+                  "credit": "Lusaka City Council"
+                },
                 "note": "Officially handed over on 10 April 2026 per Lusaka City Council's post (source 749); the council states the block was constructed through the CDF at a cost of K4.1 million. The post publishes no ward, no contractor and no CDF funding year, so none is published. Corroborated by ZPPA tender 28482/1/88/2022 (Lusaka Central) and a later council post of 16 October 2026; the tender year is not treated as the funding year.",
                 "source": {
                   "publisher": "Lusaka City Council",
@@ -102796,7 +102802,7 @@ window.CDF_DATA = {
     },
     "completedPct": 24.5,
     "approvedPct": 67.5,
-    "withPhoto": 24,
+    "withPhoto": 25,
     "constituencies": 156,
     "provinces": 10
   }
