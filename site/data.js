@@ -22756,7 +22756,7 @@ window.CDF_DATA = {
       {
         "name": "Southern",
         "province": "Southern",
-        "totalProjects": 744,
+        "totalProjects": 747,
         "fundingYears": {
           "2021": 2,
           "2022": 50,
@@ -30281,11 +30281,11 @@ window.CDF_DATA = {
           {
             "name": "Magoye",
             "url": "constituencies/magoye.html",
-            "count": 16,
-            "budgetM": 7.46,
+            "count": 19,
+            "budgetM": 9.53,
             "statusCounts": {
               "approved": 5,
-              "completed": 11
+              "completed": 14
             },
             "projects": [
               {
@@ -30394,6 +30394,27 @@ window.CDF_DATA = {
                 "fundingYear": 2022
               },
               {
+                "id": 4585,
+                "url": "projects/4585-construction-of-a-1x3-classroom-block-at-dumba-primary-school.html",
+                "name": "Construction of a 1x3 Classroom Block at Dumba Primary School",
+                "ward": "Ngwezi",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 1.0464,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Handed over as a completed CDF project by Mazabuka Municipal Council on 14 December 2026 (council post, source 750); the post gives this project's value. Dumba Primary School is described in coverage as the community's first school. No funding year is stated, so none is carried.",
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "Mazabuka Municipal Council Hands Over Three CDF Projects in Dumba (official Facebook post, 14 December 2026)",
+                  "url": "https://www.facebook.com/mazabukacouncil.mazabukacouncil/posts/pfbid02D8ytBFq3VYmPWBAcxW3BzHvZmRXdwNtWL2cJURbtQy5EUAZVNFK9aVscxdPHvhHZl",
+                  "date": "2026-12-14"
+                },
+                "fundingYear": null
+              },
+              {
                 "id": 1383,
                 "url": "projects/1383-construction-of-a-1x3-classroom-block-at-lukuba-pre-school.html",
                 "name": "Construction of a 1x3 Classroom Block at Lukuba Pre School",
@@ -30436,6 +30457,27 @@ window.CDF_DATA = {
                 "fundingYear": 2023
               },
               {
+                "id": 4586,
+                "url": "projects/4586-construction-of-a-staff-house-at-dumba-primary-school.html",
+                "name": "Construction of a Staff House at Dumba Primary School",
+                "ward": "Ngwezi",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.6,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Handed over as a completed CDF project by Mazabuka Municipal Council on 14 December 2026 (council post, source 750); the post gives this project's value. Dumba Primary School is described in coverage as the community's first school. No funding year is stated, so none is carried.",
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "Mazabuka Municipal Council Hands Over Three CDF Projects in Dumba (official Facebook post, 14 December 2026)",
+                  "url": "https://www.facebook.com/mazabukacouncil.mazabukacouncil/posts/pfbid02D8ytBFq3VYmPWBAcxW3BzHvZmRXdwNtWL2cJURbtQy5EUAZVNFK9aVscxdPHvhHZl",
+                  "date": "2026-12-14"
+                },
+                "fundingYear": null
+              },
+              {
                 "id": 1784,
                 "url": "projects/1784-construction-of-a-staff-house-at-itebe-clinic.html",
                 "name": "Construction of a Staff House at Itebe Clinic",
@@ -30474,6 +30516,27 @@ window.CDF_DATA = {
                   "title": "Magoye MP Commissions Two Key CDF Projects (7 April 2025)",
                   "url": "https://www.parliament.gov.zm/node/12363",
                   "date": "2025-04-07"
+                },
+                "fundingYear": null
+              },
+              {
+                "id": 4587,
+                "url": "projects/4587-construction-of-an-ablution-block-with-water-reticulation-at-dumba-primary-school.html",
+                "name": "Construction of an Ablution Block with Water Reticulation at Dumba Primary School",
+                "ward": "Ngwezi",
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": 0.4285,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Handed over as a completed CDF project by Mazabuka Municipal Council on 14 December 2026 (council post, source 750); the post gives this project's value. Dumba Primary School is described in coverage as the community's first school. No funding year is stated, so none is carried.",
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "Mazabuka Municipal Council Hands Over Three CDF Projects in Dumba (official Facebook post, 14 December 2026)",
+                  "url": "https://www.facebook.com/mazabukacouncil.mazabukacouncil/posts/pfbid02D8ytBFq3VYmPWBAcxW3BzHvZmRXdwNtWL2cJURbtQy5EUAZVNFK9aVscxdPHvhHZl",
+                  "date": "2026-12-14"
                 },
                 "fundingYear": null
               },
@@ -102469,7 +102532,7 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4496,
+    "totalProjects": 4499,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
@@ -102620,12 +102683,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Southern",
-        "tracked": 744,
-        "completed": 217,
+        "tracked": 747,
+        "completed": 220,
         "underway": 38,
         "approved": 487,
         "other": 2,
-        "completedPct": 29.2,
+        "completedPct": 29.5,
         "ruralPct": 74.3,
         "urbanPct": 25.7
       },
@@ -102725,9 +102788,9 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3129,
-        "completed": 896,
-        "pct": 28.6
+        "projects": 3132,
+        "completed": 899,
+        "pct": 28.7
       },
       {
         "label": "Urban provinces",
@@ -102747,14 +102810,14 @@ window.CDF_DATA = {
     "typeMix": [
       {
         "cat": "Education",
-        "ruralN": 953,
+        "ruralN": 955,
         "urbanN": 203,
         "ruralPct": 30.5,
         "urbanPct": 22.2
       },
       {
         "cat": "Water & sanitation",
-        "ruralN": 832,
+        "ruralN": 833,
         "urbanN": 197,
         "ruralPct": 26.6,
         "urbanPct": 21.5
@@ -102770,7 +102833,7 @@ window.CDF_DATA = {
         "cat": "Health",
         "ruralN": 565,
         "urbanN": 155,
-        "ruralPct": 18.1,
+        "ruralPct": 18.0,
         "urbanPct": 16.9
       },
       {
@@ -102790,10 +102853,10 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4496,
+    "total": 4499,
     "statuses": {
       "approved": 3025,
-      "completed": 1100,
+      "completed": 1103,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 312,
