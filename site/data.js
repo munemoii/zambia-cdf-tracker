@@ -333,7 +333,7 @@ window.CDF_DATA = {
   "pilot": {
     "name": "Lusaka",
     "province": "Lusaka",
-    "totalProjects": 256,
+    "totalProjects": 258,
     "fundingYears": {
       "2022": 44,
       "2023": 24,
@@ -4845,13 +4845,34 @@ window.CDF_DATA = {
       {
         "name": "Lusaka Central",
         "url": "constituencies/lusaka-central.html",
-        "count": 2,
-        "budgetM": 3.0,
+        "count": 4,
+        "budgetM": 8.3,
         "statusCounts": {
-          "in_progress": 1,
-          "completed": 1
+          "completed": 3,
+          "in_progress": 1
         },
         "projects": [
+          {
+            "id": 4583,
+            "url": "projects/4583-construction-of-double-storey-1x6-classroom-block-at-bauleni-secondary-school.html",
+            "name": "Construction of Double-Storey 1x6 Classroom Block at Bauleni Secondary School",
+            "ward": null,
+            "component": "community",
+            "category": "education",
+            "contractor": null,
+            "budgetM": 4.1,
+            "status": "completed",
+            "completionPct": null,
+            "photo": null,
+            "note": "Officially handed over on 10 April 2026 per Lusaka City Council's post (source 749); the council states the block was constructed through the CDF at a cost of K4.1 million. The post publishes no ward, no contractor and no CDF funding year, so none is published. Corroborated by ZPPA tender 28482/1/88/2022 (Lusaka Central) and a later council post of 16 October 2026; the tender year is not treated as the funding year.",
+            "source": {
+              "publisher": "Lusaka City Council",
+              "title": "BAULENI SCHOOL GETS CDF POWERED MODERN DOUBLE-STOREY 1×6 CLASSROOM BLOCK",
+              "url": "https://facebook.com/100064458348933/posts/pfbid02kToQWqbjrHAfR6gSCCBvn9Tu2RdigSoBBcVcLTBibaNUyid8YPZPKp4HA46J2RMkl/",
+              "date": "2026-04-10"
+            },
+            "fundingYear": null
+          },
           {
             "id": 22,
             "url": "projects/22-construction-of-maternity-wing-and-mortuary-at-bauleni-mini-hospital.html",
@@ -4891,6 +4912,27 @@ window.CDF_DATA = {
               "title": "Bauleni Mini Hospital to get CDF mortuary (wall fence handed over)",
               "url": "https://www.lsk.gov.zm/?p=2849",
               "date": null
+            },
+            "fundingYear": null
+          },
+          {
+            "id": 4584,
+            "url": "projects/4584-renovations-at-prince-takamado-primary-school.html",
+            "name": "Renovations at Prince Takamado Primary School",
+            "ward": null,
+            "component": "community",
+            "category": "education",
+            "contractor": null,
+            "budgetM": 1.2,
+            "status": "completed",
+            "completionPct": null,
+            "photo": null,
+            "note": "Lusaka City Council's post of 10 April 2026 (source 749) states that Prince Takamado Primary School has benefited from CDF-funded renovations valued at approximately K1.2 million — the works comprised replacement of the old asbestos roofing with safer materials and repainting of the school, described as done. The amount is published as the council states it: approximately K1.2 million. The post publishes no ward, no contractor and no CDF funding year, so none is published. The Japanese Embassy's separate USD 23,000 contribution to the school's ablution block and solar borehole is donor-funded, not CDF, and is not recorded.",
+            "source": {
+              "publisher": "Lusaka City Council",
+              "title": "BAULENI SCHOOL GETS CDF POWERED MODERN DOUBLE-STOREY 1×6 CLASSROOM BLOCK",
+              "url": "https://facebook.com/100064458348933/posts/pfbid02kToQWqbjrHAfR6gSCCBvn9Tu2RdigSoBBcVcLTBibaNUyid8YPZPKp4HA46J2RMkl/",
+              "date": "2026-04-10"
             },
             "fundingYear": null
           }
@@ -92357,7 +92399,7 @@ window.CDF_DATA = {
       {
         "name": "Lusaka",
         "province": "Lusaka",
-        "totalProjects": 256,
+        "totalProjects": 258,
         "fundingYears": {
           "2022": 44,
           "2023": 24,
@@ -96869,13 +96911,34 @@ window.CDF_DATA = {
           {
             "name": "Lusaka Central",
             "url": "constituencies/lusaka-central.html",
-            "count": 2,
-            "budgetM": 3.0,
+            "count": 4,
+            "budgetM": 8.3,
             "statusCounts": {
-              "in_progress": 1,
-              "completed": 1
+              "completed": 3,
+              "in_progress": 1
             },
             "projects": [
+              {
+                "id": 4583,
+                "url": "projects/4583-construction-of-double-storey-1x6-classroom-block-at-bauleni-secondary-school.html",
+                "name": "Construction of Double-Storey 1x6 Classroom Block at Bauleni Secondary School",
+                "ward": null,
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 4.1,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Officially handed over on 10 April 2026 per Lusaka City Council's post (source 749); the council states the block was constructed through the CDF at a cost of K4.1 million. The post publishes no ward, no contractor and no CDF funding year, so none is published. Corroborated by ZPPA tender 28482/1/88/2022 (Lusaka Central) and a later council post of 16 October 2026; the tender year is not treated as the funding year.",
+                "source": {
+                  "publisher": "Lusaka City Council",
+                  "title": "BAULENI SCHOOL GETS CDF POWERED MODERN DOUBLE-STOREY 1×6 CLASSROOM BLOCK",
+                  "url": "https://facebook.com/100064458348933/posts/pfbid02kToQWqbjrHAfR6gSCCBvn9Tu2RdigSoBBcVcLTBibaNUyid8YPZPKp4HA46J2RMkl/",
+                  "date": "2026-04-10"
+                },
+                "fundingYear": null
+              },
               {
                 "id": 22,
                 "url": "projects/22-construction-of-maternity-wing-and-mortuary-at-bauleni-mini-hospital.html",
@@ -96915,6 +96978,27 @@ window.CDF_DATA = {
                   "title": "Bauleni Mini Hospital to get CDF mortuary (wall fence handed over)",
                   "url": "https://www.lsk.gov.zm/?p=2849",
                   "date": null
+                },
+                "fundingYear": null
+              },
+              {
+                "id": 4584,
+                "url": "projects/4584-renovations-at-prince-takamado-primary-school.html",
+                "name": "Renovations at Prince Takamado Primary School",
+                "ward": null,
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 1.2,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Lusaka City Council's post of 10 April 2026 (source 749) states that Prince Takamado Primary School has benefited from CDF-funded renovations valued at approximately K1.2 million — the works comprised replacement of the old asbestos roofing with safer materials and repainting of the school, described as done. The amount is published as the council states it: approximately K1.2 million. The post publishes no ward, no contractor and no CDF funding year, so none is published. The Japanese Embassy's separate USD 23,000 contribution to the school's ablution block and solar borehole is donor-funded, not CDF, and is not recorded.",
+                "source": {
+                  "publisher": "Lusaka City Council",
+                  "title": "BAULENI SCHOOL GETS CDF POWERED MODERN DOUBLE-STOREY 1×6 CLASSROOM BLOCK",
+                  "url": "https://facebook.com/100064458348933/posts/pfbid02kToQWqbjrHAfR6gSCCBvn9Tu2RdigSoBBcVcLTBibaNUyid8YPZPKp4HA46J2RMkl/",
+                  "date": "2026-04-10"
                 },
                 "fundingYear": null
               }
@@ -102379,7 +102463,7 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4494,
+    "totalProjects": 4496,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
@@ -102552,12 +102636,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Lusaka",
-        "tracked": 256,
-        "completed": 81,
+        "tracked": 258,
+        "completed": 83,
         "underway": 36,
         "approved": 137,
         "other": 2,
-        "completedPct": 31.6,
+        "completedPct": 32.2,
         "ruralPct": 18.5,
         "urbanPct": 81.5
       },
@@ -102642,9 +102726,9 @@ window.CDF_DATA = {
       {
         "label": "Urban provinces",
         "provinces": 2,
-        "projects": 913,
-        "completed": 146,
-        "pct": 16.0
+        "projects": 915,
+        "completed": 148,
+        "pct": 16.2
       },
       {
         "label": "In between",
@@ -102658,37 +102742,37 @@ window.CDF_DATA = {
       {
         "cat": "Education",
         "ruralN": 953,
-        "urbanN": 201,
+        "urbanN": 203,
         "ruralPct": 30.5,
-        "urbanPct": 22.0
+        "urbanPct": 22.2
       },
       {
         "cat": "Water & sanitation",
         "ruralN": 832,
         "urbanN": 197,
         "ruralPct": 26.6,
-        "urbanPct": 21.6
+        "urbanPct": 21.5
       },
       {
         "cat": "Other community works",
         "ruralN": 538,
         "urbanN": 184,
         "ruralPct": 17.2,
-        "urbanPct": 20.2
+        "urbanPct": 20.1
       },
       {
         "cat": "Health",
         "ruralN": 565,
         "urbanN": 155,
         "ruralPct": 18.1,
-        "urbanPct": 17.0
+        "urbanPct": 16.9
       },
       {
         "cat": "Roads & bridges",
         "ruralN": 187,
         "urbanN": 145,
         "ruralPct": 6.0,
-        "urbanPct": 15.9
+        "urbanPct": 15.8
       },
       {
         "cat": "Police & security",
@@ -102700,17 +102784,17 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4494,
+    "total": 4496,
     "statuses": {
       "approved": 3025,
-      "completed": 1098,
+      "completed": 1100,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 312,
       "stalled": 10,
       "unknown": 1
     },
-    "completedPct": 24.4,
+    "completedPct": 24.5,
     "approvedPct": 67.5,
     "withPhoto": 24,
     "constituencies": 156,

@@ -2,11 +2,11 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4494,
-  "attributed": 4283,
+  "totalProjects": 4496,
+  "attributed": 4285,
   "unattributed": 211,
   "councils": 113,
-  "councilCompleted": 974
+  "councilCompleted": 976
  },
  "councils": [
   {
@@ -1665,30 +1665,13 @@ window.CDF_LEAGUE = {
    "rank": 91
   },
   {
-   "council": "Sesheke Town Council",
-   "named": 24,
-   "completed": 17,
-   "statusPct": 100,
-   "yearPct": 46,
-   "amountPct": 29,
-   "composite": 58.3,
-   "latest": "2026-03-05",
-   "constituencies": [
-    {
-     "name": "Sesheke",
-     "slug": "sesheke"
-    }
-   ],
-   "rank": 92
-  },
-  {
    "council": "Lusaka City Council",
-   "named": 20,
-   "completed": 17,
+   "named": 22,
+   "completed": 19,
    "statusPct": 100,
-   "yearPct": 30,
-   "amountPct": 45,
-   "composite": 58.3,
+   "yearPct": 27,
+   "amountPct": 50,
+   "composite": 59.0,
    "latest": "2026-12-01",
    "constituencies": [
     {
@@ -1718,6 +1701,23 @@ window.CDF_LEAGUE = {
     {
      "name": "Munali",
      "slug": "munali"
+    }
+   ],
+   "rank": 92
+  },
+  {
+   "council": "Sesheke Town Council",
+   "named": 24,
+   "completed": 17,
+   "statusPct": 100,
+   "yearPct": 46,
+   "amountPct": 29,
+   "composite": 58.3,
+   "latest": "2026-03-05",
+   "constituencies": [
+    {
+     "name": "Sesheke",
+     "slug": "sesheke"
     }
    ],
    "rank": 93
