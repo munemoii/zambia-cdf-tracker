@@ -22761,11 +22761,11 @@ window.CDF_DATA = {
           "2021": 2,
           "2022": 50,
           "2023": 53,
-          "2024": 134,
+          "2024": 135,
           "2025": 219,
           "2026": 137
         },
-        "fundingYearKnown": 595,
+        "fundingYearKnown": 596,
         "constituencies": [
           {
             "name": "Bweengwa",
@@ -36663,14 +36663,14 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": "Funding year pinned 2026-12-14 (Daily Blitz audit): the cited Namwala Town Council branded-projects table (source 272) states this project's CDF year plainly — row 20: Mabiya, Health Post, 2024, Baambwe — while the live row left the year unpublished. Coordinator re-read the source firsthand before pinning.",
                 "source": {
                   "publisher": "Namwala Town Council",
                   "title": "Namwala brands 21 CDF community projects (completed projects 2022-2024, with CDF year and ward)",
                   "url": "https://www.namwalacouncil.gov.zm/?p=3085",
                   "date": null
                 },
-                "fundingYear": null
+                "fundingYear": 2024
               },
               {
                 "id": 1140,
@@ -37696,12 +37696,12 @@ window.CDF_DATA = {
             "projects": [
               {
                 "id": 1487,
-                "url": "projects/1487-construction-of-1x2-classroom-block-at-siamwemu-primary-school.html",
-                "name": "Construction of 1x2 Classroom Block at Siamwemu Primary School",
-                "ward": "Sinenga",
+                "url": "projects/1487-construction-of-1x2-classroom-block-at-siamvwemu-primary-school.html",
+                "name": "Construction of 1x2 Classroom Block at Siamvwemu Primary School",
+                "ward": "Sinenge",
                 "component": "community",
                 "category": "education",
-                "contractor": null,
+                "contractor": "ZIDAC",
                 "budgetM": 1.034,
                 "status": "in_progress",
                 "completionPct": null,
@@ -37709,7 +37709,7 @@ window.CDF_DATA = {
                   "url": "/photos/siamwemu-classroom.jpg",
                   "credit": "Sinazongwe Town Council"
                 },
-                "note": null,
+                "note": "Corrected 2026-12-14 (Daily Blitz audit): the cited Sinazongwe Town Council article (source 425) names the school 'Siamvwemu', places it in Sinenge Ward and states the project is 'implemented by ZIDAC' at K1,034,000.00 under the 2025 CDF, with the contractor actively constructing the foundation box walls at the spot check. The live row previously read the ward as 'Sinenga', left the contractor unpublished and spelt the school 'Siamwemu'. Coordinator re-read the source firsthand before correcting.",
                 "source": {
                   "publisher": "Sinazongwe Town Council",
                   "title": "Construction of a 1x2 CRB at Siamwemu Primary School — C.D.F Project Update",
@@ -88230,7 +88230,7 @@ window.CDF_DATA = {
             "name": "Chipili",
             "url": "constituencies/chipili.html",
             "count": 2,
-            "budgetM": 1.96,
+            "budgetM": 0,
             "statusCounts": {
               "ongoing": 2
             },
@@ -88243,11 +88243,11 @@ window.CDF_DATA = {
                 "component": "community",
                 "category": "education",
                 "contractor": "Munale Contractors and General Dealers",
-                "budgetM": 0.975,
+                "budgetM": null,
                 "status": "ongoing",
                 "completionPct": null,
                 "photo": null,
-                "note": "Chipili Town Council reports the construction 'is well underway', funded under the 2024 CDF at 'an estimated cost of K975,000' (the council's own qualifier). A June 2025 news report of a provincial handover lists this block among commissioned projects; that completion claim rests on news only and is not published.",
+                "note": "Chipili Town Council reports the construction 'is well underway', funded under the 2024 CDF at 'an estimated cost of K975,000' (the council's own qualifier). A June 2025 news report of a provincial handover lists this block among commissioned projects; that completion claim rests on news only and is not published. Amount unpublished 2026-12-14 (Daily Blitz audit): the council states this figure only as an estimated cost (K975,000); estimates are never published as budgets, so the amount no longer appears on the record. Coordinator re-read the source firsthand before unpublishing.",
                 "source": {
                   "publisher": "Chipili Town Council",
                   "title": "Construction of 1x3 Classroom Block at Mukabi Primary School and 1x3 Classroom Block at Malama Primary School Taking Shape",
@@ -88264,11 +88264,11 @@ window.CDF_DATA = {
                 "component": "community",
                 "category": "education",
                 "contractor": "Mulunga Emmanuel General Dealers",
-                "budgetM": 0.98,
+                "budgetM": null,
                 "status": "ongoing",
                 "completionPct": null,
                 "photo": null,
-                "note": "Chipili Town Council reports the construction 'is progressing well', funded under the 2024 CDF at 'an approximate cost of K980,000' (the council's own qualifier). A June 2025 news report of a provincial handover lists this block among commissioned projects; that completion claim rests on news only and is not published.",
+                "note": "Chipili Town Council reports the construction 'is progressing well', funded under the 2024 CDF at 'an approximate cost of K980,000' (the council's own qualifier). A June 2025 news report of a provincial handover lists this block among commissioned projects; that completion claim rests on news only and is not published. Amount unpublished 2026-12-14 (Daily Blitz audit): the council states this figure only as an approximate cost (K980,000); estimates are never published as budgets, so the amount no longer appears on the record. Coordinator re-read the source firsthand before unpublishing.",
                 "source": {
                   "publisher": "Chipili Town Council",
                   "title": "Construction of 1x3 Classroom Block at Mukabi Primary School and 1x3 Classroom Block at Malama Primary School Taking Shape",
@@ -90040,7 +90040,7 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": "Status as published in the Mansa Municipal Council list 'MANSA CENTRAL CDF PROJECTS FROM 2022-2024' (source 526, read 2026-11-03).",
+                "note": "Status as published in the Mansa Municipal Council list 'MANSA CENTRAL CDF PROJECTS FROM 2022-2024' (source 526, read 2026-11-03). Re-verified 2026-12-14 (Daily Blitz audit): the coordinator read source 526 in full via the live browser — row 10, under the 2022 heading: 'Completion of 1*2 CRB at Fimpulu primary school', Budget 184,727.82, Status 'Completed', matching this row's amount, year and status. The cited source 452 (Mansa CDFC minutes, 12 April 2023) shows the project still at tendering stage at that date and does not itself prove completion; the completed status rests on source 526, as this note states. Source 526 gives no ward (it has no ward column); the Fimpulu ward stands from the minutes record.",
                 "source": {
                   "publisher": "Mansa Municipal Council",
                   "title": "Mansa Central CDFC Minutes, 12 April 2023 - Progress Report on the 2022 Projects (MMC/CDC/59/04/23), in Mansa Central CDF 2023 Report",
@@ -90645,11 +90645,11 @@ window.CDF_DATA = {
                 "component": "community",
                 "category": "equipment",
                 "contractor": null,
-                "budgetM": 2.6601,
+                "budgetM": 2.6607,
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": "Budget corrected 2026-12-14 (Daily Blitz audit): the cited source 526 (Mansa Central CDF projects list 2022-2024), read in full by the coordinator via the live browser, states this row's Budget plainly as 2,660,690.00 (row 27, under the 2024 heading; Contract Amount 2,656,242.00; Status 'Completed'). The live record carried K2,660,090 — a transposed figure matching neither column. Corrected to the source's Budget figure.",
                 "source": {
                   "publisher": "Mansa Municipal Council",
                   "title": "MANSA CENTRAL CDF PROJECTS FROM 2022-2024 (council project list by funding year, prepared 14 Nov 2025)",
@@ -102475,11 +102475,11 @@ window.CDF_DATA = {
       "2021": 11,
       "2022": 543,
       "2023": 481,
-      "2024": 695,
+      "2024": 696,
       "2025": 1231,
       "2026": 643
     },
-    "fundingYearKnown": 3606
+    "fundingYearKnown": 3607
   },
   "people": {
     "bursaries": [
