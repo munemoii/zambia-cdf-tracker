@@ -491,7 +491,7 @@ window.CDF_LEAGUE = {
    "yearPct": 88,
    "amountPct": 62,
    "composite": 83.3,
-   "latest": "2026-09-24",
+   "latest": "2026-11-20",
    "constituencies": [
     {
      "name": "Bwana Mkubwa",

@@ -41722,12 +41722,12 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": "Completed: commissioned together with the Lubuto Market Shelter on 20 November 2026 (council article, source 703); the council's Facebook post of 16 November 2026 (source 705) ties the K977,000 drainage system to the market project and mentions Lubuto Secondary School only for pupil accessibility, settling this row — the drainage through Lubuto Market — against DB 3664 (in front of the school), which stays approved. Cost K977,000 as published.",
+                "note": "Completed: commissioned together with the Lubuto Market Shelter on 20 November 2026 (council article, source 703); the council's Facebook post of 16 November 2026 (source 705) ties the K977,000 drainage system to the market project and mentions Lubuto Secondary School only for pupil accessibility, settling this row — the drainage through Lubuto Market — against DB 3664 (in front of the school), which stays approved. Cost K977,000 as published. Citation repaired 2026-12-15 (Daily Blitz audit): the row was cited to source 633, Ndola City Council's 2026 ZDSP proposed/approved list, whose item 30 proves only an approved ZDSP project with no amount — it does not prove this completion. The completion and the K977,000 cost are proved by the council's own commissioning article (source 703, re-read firsthand by the coordinator on 2026-12-15: the drainage system was 'officially commissioned' and 'had cost K977,000'), corroborated by the council's Facebook post (source 705). The row is therefore re-cited to source 703; no field other than the citation changes.",
                 "source": {
                   "publisher": "Ndola City Council",
-                  "title": "2026 Proposed and Approved Project List by Ward (ZDSP)",
-                  "url": "https://www.ndolacouncil.gov.zm/wp-content/uploads/2026/09/2026-PROPOSED-AND-APPROVED-PROJECT-LIST-BY-WARD.pdf",
-                  "date": "2026-09-24"
+                  "title": "LUBUTO MARKET SHELTER BRINGS RELIEF TO RESIDENTS OF KABUSHI CONSTITUENCY",
+                  "url": "https://www.ndolacouncil.gov.zm/?p=5890",
+                  "date": "2026-11-20"
                 },
                 "fundingYear": 2026
               },
