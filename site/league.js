@@ -2,8 +2,8 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4536,
-  "attributed": 4325,
+  "totalProjects": 4564,
+  "attributed": 4353,
   "unattributed": 211,
   "councils": 113,
   "councilCompleted": 979
@@ -357,6 +357,27 @@ window.CDF_LEAGUE = {
    "rank": 19
   },
   {
+   "council": "Kabwe Municipal Council",
+   "named": 63,
+   "completed": 4,
+   "statusPct": 100,
+   "yearPct": 86,
+   "amountPct": 89,
+   "composite": 91.7,
+   "latest": "2025-06",
+   "constituencies": [
+    {
+     "name": "Bwacha",
+     "slug": "bwacha"
+    },
+    {
+     "name": "Kabwe Central",
+     "slug": "kabwe-central"
+    }
+   ],
+   "rank": 20
+  },
+  {
    "council": "Chipata City Council",
    "named": 220,
    "completed": 6,
@@ -375,7 +396,7 @@ window.CDF_LEAGUE = {
      "slug": "luangeni"
     }
    ],
-   "rank": 20
+   "rank": 21
   },
   {
    "council": "Senanga Town Council",
@@ -392,7 +413,7 @@ window.CDF_LEAGUE = {
      "slug": "senanga"
     }
    ],
-   "rank": 21
+   "rank": 22
   },
   {
    "council": "Mafinga Town Council",
@@ -407,27 +428,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Mafinga",
      "slug": "mafinga"
-    }
-   ],
-   "rank": 22
-  },
-  {
-   "council": "Kabwe Municipal Council",
-   "named": 35,
-   "completed": 4,
-   "statusPct": 100,
-   "yearPct": 74,
-   "amountPct": 80,
-   "composite": 84.7,
-   "latest": "2025-06",
-   "constituencies": [
-    {
-     "name": "Bwacha",
-     "slug": "bwacha"
-    },
-    {
-     "name": "Kabwe Central",
-     "slug": "kabwe-central"
     }
    ],
    "rank": 23

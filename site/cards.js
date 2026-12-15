@@ -11,13 +11,13 @@ window.CDF_CARDS = {
    "neverStarted": 5
   },
   "published": {
-   "named": 11,
+   "named": 24,
    "completed": 2,
    "inProgress": 0,
-   "approved": 9,
+   "approved": 22,
    "stalled": 0,
    "notStated": 0,
-   "held": 2
+   "held": 3
   },
   "publishers": [
    "Kabwe Municipal Council"
@@ -77,13 +77,13 @@ window.CDF_CARDS = {
    "neverStarted": 3
   },
   "published": {
-   "named": 24,
+   "named": 39,
    "completed": 2,
    "inProgress": 7,
-   "approved": 15,
+   "approved": 30,
    "stalled": 0,
    "notStated": 0,
-   "held": 1
+   "held": 2
   },
   "publishers": [
    "Kabwe Municipal Council"
