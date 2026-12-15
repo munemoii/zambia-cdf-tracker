@@ -22756,16 +22756,16 @@ window.CDF_DATA = {
       {
         "name": "Southern",
         "province": "Southern",
-        "totalProjects": 747,
+        "totalProjects": 767,
         "fundingYears": {
           "2021": 2,
           "2022": 50,
           "2023": 53,
           "2024": 135,
           "2025": 219,
-          "2026": 137
+          "2026": 157
         },
-        "fundingYearKnown": 596,
+        "fundingYearKnown": 616,
         "constituencies": [
           {
             "name": "Bweengwa",
@@ -30281,13 +30281,34 @@ window.CDF_DATA = {
           {
             "name": "Magoye",
             "url": "constituencies/magoye.html",
-            "count": 19,
+            "count": 39,
             "budgetM": 9.53,
             "statusCounts": {
-              "approved": 5,
+              "approved": 25,
               "completed": 14
             },
             "projects": [
+              {
+                "id": 4623,
+                "url": "projects/4623-additional-funds-for-completion-of-1x2-classroom-block-at-londe-community-school-and-construction-of-a-staff-house-at-manyana.html",
+                "name": "Additional Funds for Completion of 1x2 Classroom Block at Londe Community School and Construction of a Staff House at Manyana",
+                "ward": "Kalama",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
               {
                 "id": 1786,
                 "url": "projects/1786-classroom-block-at-chitongo-primary-school.html",
@@ -30308,6 +30329,27 @@ window.CDF_DATA = {
                   "date": "2023-08-10"
                 },
                 "fundingYear": 2023
+              },
+              {
+                "id": 4608,
+                "url": "projects/4608-completion-of-a-science-laboratory-at-kaleya-secondary-school.html",
+                "name": "Completion of a Science Laboratory at Kaleya Secondary School",
+                "ward": "Nachipooma",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 3103,
@@ -30352,6 +30394,27 @@ window.CDF_DATA = {
                 "fundingYear": 2023
               },
               {
+                "id": 4621,
+                "url": "projects/4621-construction-of-national-assembly-office.html",
+                "name": "Construction of National Assembly Office",
+                "ward": "Ngwezi",
+                "component": "community",
+                "category": "administration",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
                 "id": 3111,
                 "url": "projects/3111-construction-of-police-post-at-chivuna.html",
                 "name": "Construction of Police Post at Chivuna",
@@ -30373,6 +30436,48 @@ window.CDF_DATA = {
                 "fundingYear": 2023
               },
               {
+                "id": 4618,
+                "url": "projects/4618-construction-of-staff-house-at-chivuna-police-post.html",
+                "name": "Construction of Staff House at Chivuna Police Post",
+                "ward": "Chivuna",
+                "component": "community",
+                "category": "security",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4616,
+                "url": "projects/4616-construction-of-staff-house-at-mbiya-primary-school.html",
+                "name": "Construction of Staff House at Mbiya Primary School",
+                "ward": "Mwanachingwala",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
                 "id": 3104,
                 "url": "projects/3104-construction-of-staff-house-at-sheembwe-clinic.html",
                 "name": "Construction of Staff House at Sheembwe Clinic",
@@ -30392,6 +30497,27 @@ window.CDF_DATA = {
                   "date": "2024-06-28"
                 },
                 "fundingYear": 2022
+              },
+              {
+                "id": 4622,
+                "url": "projects/4622-construction-of-staff-houses-for-veterinary-officers-in-matimbya.html",
+                "name": "Construction of Staff Houses for Veterinary Officers in Matimbya",
+                "ward": "Ngwezi",
+                "component": "community",
+                "category": "administration",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 4585,
@@ -30583,6 +30709,216 @@ window.CDF_DATA = {
                 "fundingYear": 2024
               },
               {
+                "id": 4605,
+                "url": "projects/4605-drilling-of-4-boreholes-and-equipping-with-hand-pumps.html",
+                "name": "Drilling of 4 Boreholes and Equipping with Hand Pumps",
+                "ward": "Kalama",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4606,
+                "url": "projects/4606-drilling-of-4-boreholes-and-equipping-with-hand-pumps.html",
+                "name": "Drilling of 4 Boreholes and Equipping with Hand Pumps",
+                "ward": "Chivuna",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4607,
+                "url": "projects/4607-drilling-of-4-boreholes-and-equipping-with-hand-pumps.html",
+                "name": "Drilling of 4 Boreholes and Equipping with Hand Pumps",
+                "ward": "Nachipooma",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4609,
+                "url": "projects/4609-drilling-of-4-boreholes-and-equipping-with-hand-pumps.html",
+                "name": "Drilling of 4 Boreholes and Equipping with Hand Pumps",
+                "ward": "Nkonkola",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4610,
+                "url": "projects/4610-drilling-of-4-boreholes-and-equipping-with-hand-pumps.html",
+                "name": "Drilling of 4 Boreholes and Equipping with Hand Pumps",
+                "ward": "Munjile",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4611,
+                "url": "projects/4611-drilling-of-4-boreholes-and-equipping-with-hand-pumps.html",
+                "name": "Drilling of 4 Boreholes and Equipping with Hand Pumps",
+                "ward": "Munenga",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4612,
+                "url": "projects/4612-drilling-of-4-boreholes-and-equipping-with-hand-pumps.html",
+                "name": "Drilling of 4 Boreholes and Equipping with Hand Pumps",
+                "ward": "Ngwezi",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4614,
+                "url": "projects/4614-drilling-of-4-boreholes-and-equipping-with-hand-pumps.html",
+                "name": "Drilling of 4 Boreholes and Equipping with Hand Pumps",
+                "ward": "Mbaya",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4615,
+                "url": "projects/4615-drilling-of-4-boreholes-and-equipping-with-hand-pumps.html",
+                "name": "Drilling of 4 Boreholes and Equipping with Hand Pumps",
+                "ward": "Musuma",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4617,
+                "url": "projects/4617-drilling-of-4-boreholes-and-equipping-with-hand-pumps.html",
+                "name": "Drilling of 4 Boreholes and Equipping with Hand Pumps",
+                "ward": "Mwanachingwala",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
                 "id": 3110,
                 "url": "projects/3110-drilling-of-4-boreholes-in-munenga-ward.html",
                 "name": "Drilling of 4 Boreholes in Munenga Ward",
@@ -30667,6 +31003,27 @@ window.CDF_DATA = {
                 "fundingYear": 2023
               },
               {
+                "id": 4619,
+                "url": "projects/4619-equipping-of-nachityombwe-clinic.html",
+                "name": "Equipping of Nachityombwe Clinic",
+                "ward": "Mbaya",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
                 "id": 3106,
                 "url": "projects/3106-grading-and-gravelling-of-chivuna-junction-road.html",
                 "name": "Grading and Gravelling of Chivuna Junction Road",
@@ -30686,6 +31043,69 @@ window.CDF_DATA = {
                   "date": "2024-06-28"
                 },
                 "fundingYear": 2023
+              },
+              {
+                "id": 4613,
+                "url": "projects/4613-mud-drilling-and-mechanization-of-30-litre-tank.html",
+                "name": "Mud Drilling and Mechanization of 30 Litre Tank",
+                "ward": "Itebe",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4624,
+                "url": "projects/4624-presidential-constituency-energy-initiative.html",
+                "name": "Presidential Constituency Energy Initiative",
+                "ward": null,
+                "component": "community",
+                "category": "infrastructure",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4620,
+                "url": "projects/4620-procurement-of-desks.html",
+                "name": "Procurement of Desks",
+                "ward": "All wards",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": null,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Mazabuka Municipal Council",
+                  "title": "APPROVED LIST OF 2026 CDF COMMUNITY PROJECTS — MAGOYE CONSTITUENCY",
+                  "url": "https://www.mazabukacouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-LIST-OF-2026-CDF-COMMUNITY-PROJECTS-MAGOYE-CONSTITUENCY.pdf",
+                  "date": "2026-12-08"
+                },
+                "fundingYear": 2026
               }
             ]
           },
@@ -38733,15 +39153,15 @@ window.CDF_DATA = {
       {
         "name": "Copperbelt",
         "province": "Copperbelt",
-        "totalProjects": 657,
+        "totalProjects": 674,
         "fundingYears": {
           "2022": 27,
           "2023": 144,
           "2024": 131,
           "2025": 199,
-          "2026": 69
+          "2026": 86
         },
-        "fundingYearKnown": 570,
+        "fundingYearKnown": 587,
         "constituencies": [
           {
             "name": "Bwana Mkubwa",
@@ -41757,11 +42177,11 @@ window.CDF_DATA = {
           {
             "name": "Kafulafuta",
             "url": "constituencies/kafulafuta.html",
-            "count": 34,
-            "budgetM": 4.77,
+            "count": 51,
+            "budgetM": 24.68,
             "statusCounts": {
               "completed": 11,
-              "approved": 23
+              "approved": 40
             },
             "projects": [
               {
@@ -41954,6 +42374,27 @@ window.CDF_DATA = {
                 "fundingYear": 2025
               },
               {
+                "id": 4590,
+                "url": "projects/4590-completion-of-road-works-on-chabu-road.html",
+                "name": "Completion of Road Works on Chabu Road",
+                "ward": "Mwatishi",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 1.8639,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
+              },
+              {
                 "id": 4550,
                 "url": "projects/4550-completion-of-staff-house-at-bangwe-health-post.html",
                 "name": "Completion of Staff House at Bangwe Health Post",
@@ -42015,6 +42456,27 @@ window.CDF_DATA = {
                   "date": "2024-02-17"
                 },
                 "fundingYear": 2022
+              },
+              {
+                "id": 4602,
+                "url": "projects/4602-construction-of-1x2-classroom-block-and-supply-of-60-double-seater-desks-at-mpulabushi-primary-school.html",
+                "name": "Construction of 1x2 Classroom Block and Supply of 60 Double Seater Desks at Mpulabushi Primary School",
+                "ward": "Katonte",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.995,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 4561,
@@ -42143,6 +42605,27 @@ window.CDF_DATA = {
                 "fundingYear": 2022
               },
               {
+                "id": 4600,
+                "url": "projects/4600-construction-of-maternity-annex-at-lupiya-health-post.html",
+                "name": "Construction of Maternity Annex at Lupiya Health Post",
+                "ward": "Majaliwa",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 1.4248,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
+              },
+              {
                 "id": 4564,
                 "url": "projects/4564-construction-of-phase-1-of-maternity-annex-at-mbotwa-health-centre.html",
                 "name": "Construction of Phase 1 of Maternity Annex at Mbotwa Health Centre",
@@ -42164,6 +42647,27 @@ window.CDF_DATA = {
                 "fundingYear": 2025
               },
               {
+                "id": 4603,
+                "url": "projects/4603-construction-of-phase-1-of-police-post-in-mutaba-ward.html",
+                "name": "Construction of Phase 1 of Police Post in Mutaba Ward",
+                "ward": "Mutaba",
+                "component": "community",
+                "category": "security",
+                "contractor": null,
+                "budgetM": 0.5678,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
+              },
+              {
                 "id": 4568,
                 "url": "projects/4568-construction-of-phase-2-of-1x2-classroom-block-at-kapalu-community-school.html",
                 "name": "Construction of Phase 2 of 1x2 Classroom Block at Kapalu Community School",
@@ -42183,6 +42687,27 @@ window.CDF_DATA = {
                   "date": "2025-06-12"
                 },
                 "fundingYear": 2025
+              },
+              {
+                "id": 4597,
+                "url": "projects/4597-construction-of-phase-2-of-maternity-annex-at-mbotwa.html",
+                "name": "Construction of Phase 2 of Maternity Annex at Mbotwa",
+                "ward": "Miengwe",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.6992,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 4570,
@@ -42269,6 +42794,90 @@ window.CDF_DATA = {
                 "fundingYear": 2025
               },
               {
+                "id": 4599,
+                "url": "projects/4599-construction-of-a-semi-detached-staff-house-at-kabomba-primary-school.html",
+                "name": "Construction of a Semi-Detached Staff House at Kabomba Primary School",
+                "ward": "Chondwe",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 1.32,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4593,
+                "url": "projects/4593-contribution-for-repair-of-roof-at-masaiti-district-pharmacy.html",
+                "name": "Contribution for Repair of Roof at Masaiti District Pharmacy",
+                "ward": "Shimbanga",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.039,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4596,
+                "url": "projects/4596-contribution-towards-construction-of-2mw-solar-power-plant.html",
+                "name": "Contribution towards Construction of 2MW Solar Power Plant",
+                "ward": "Miengwe",
+                "component": "community",
+                "category": "infrastructure",
+                "contractor": null,
+                "budgetM": 5.9,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "The district's contribution under the Presidential Constituency Energy Initiative; the annex prints the designated ward as 'All 8 wards Miengwe' — Miengwe is recorded.",
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4592,
+                "url": "projects/4592-drilling-and-construction-of-32-boreholes-in-all-eight-wards.html",
+                "name": "Drilling and Construction of 32 Boreholes in All Eight Wards",
+                "ward": "All wards",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 2.4,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
+              },
+              {
                 "id": 4549,
                 "url": "projects/4549-drilling-of-80m-borehole-at-washa-community-school.html",
                 "name": "Drilling of 80m Borehole at Washa Community School",
@@ -42332,6 +42941,48 @@ window.CDF_DATA = {
                 "fundingYear": 2025
               },
               {
+                "id": 4604,
+                "url": "projects/4604-installation-of-starlink-internet-network-at-katonte-health-post.html",
+                "name": "Installation of Starlink Internet Network at Katonte Health Post",
+                "ward": "Katonte",
+                "component": "community",
+                "category": "communication",
+                "contractor": null,
+                "budgetM": 0.025,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4595,
+                "url": "projects/4595-insurance-and-servicing-of-earth-equipment-and-monitoring-vehicles.html",
+                "name": "Insurance and Servicing of Earth Equipment and Monitoring Vehicles",
+                "ward": "All wards",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": 0.495,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
+              },
+              {
                 "id": 1450,
                 "url": "projects/1450-matipa-health-post.html",
                 "name": "Matipa Health Post",
@@ -42351,6 +43002,27 @@ window.CDF_DATA = {
                   "date": "2024-02-17"
                 },
                 "fundingYear": 2022
+              },
+              {
+                "id": 4598,
+                "url": "projects/4598-procurement-of-medical-and-non-medical-equipment-for-mbotwa-maternity-annex.html",
+                "name": "Procurement of Medical and Non-Medical Equipment for Mbotwa Maternity Annex",
+                "ward": "Miengwe",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.4,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 1462,
@@ -42374,6 +43046,69 @@ window.CDF_DATA = {
                 "fundingYear": null
               },
               {
+                "id": 4591,
+                "url": "projects/4591-reconstruction-of-mobe-bridge-embankment.html",
+                "name": "Reconstruction of Mobe Bridge Embankment",
+                "ward": "Ishitwe",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 1.803,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "The source prints Final BOQ K1,802,956 and Engineers Estimate K1,802,950 for this row; the approved total of K19,902,581.36 reconciles only with K1,802,950, which is recorded.",
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4589,
+                "url": "projects/4589-redesigning-and-construction-of-roof-on-maternity-annex-at-matipa-health-post.html",
+                "name": "Redesigning and Construction of Roof on Maternity Annex at Matipa Health Post",
+                "ward": "Miengwe",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.2,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4588,
+                "url": "projects/4588-rehabilitation-of-2km-of-selected-township-roads-in-mapalo-ward.html",
+                "name": "Rehabilitation of 2km of Selected Township Roads in Mapalo Ward",
+                "ward": "Mapalo",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 1.05,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
+              },
+              {
                 "id": 4562,
                 "url": "projects/4562-rehabilitation-of-roads-in-mapalo.html",
                 "name": "Rehabilitation of Roads in Mapalo",
@@ -42393,6 +43128,27 @@ window.CDF_DATA = {
                   "date": "2025-06-12"
                 },
                 "fundingYear": 2025
+              },
+              {
+                "id": 4594,
+                "url": "projects/4594-repair-of-roof-and-installation-of-floor-tiles-at-chiwala-health-post.html",
+                "name": "Repair of Roof and Installation of Floor Tiles at Chiwala Health Post",
+                "ward": "Majaliwa",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.32,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 4551,
@@ -42456,6 +43212,27 @@ window.CDF_DATA = {
                   "date": "2025-06-12"
                 },
                 "fundingYear": 2025
+              },
+              {
+                "id": 4601,
+                "url": "projects/4601-supply-and-delivery-of-medical-and-non-medical-equipment-for-mbotwa-maternity-annex.html",
+                "name": "Supply and Delivery of Medical and Non-Medical Equipment for Mbotwa Maternity Annex",
+                "ward": "Majaliwa",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.4,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "The source's annex prints Majaliwa as this row's designated ward, although the Mbotwa maternity annex itself is listed in Miengwe Ward in the same document; the ward is recorded as printed.",
+                "source": {
+                  "publisher": "Masaiti Town Council",
+                  "title": "Kafulafuta – 2026 Approved CDF Projects: PLGO approval notification KAF/02 (23 March 2026) and List of 2026 Community Projects Recommended by the Kafulafuta CDF Committee (stamped 16 March 2026)",
+                  "url": "https://www.masaiticouncil.gov.zm/wp-content/uploads/2026/09/2026-Kafulafuta-Community-Project.pdf",
+                  "date": "2026-03-23"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 1456,
@@ -102532,7 +103309,7 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4499,
+    "totalProjects": 4536,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
@@ -102540,9 +103317,9 @@ window.CDF_DATA = {
       "2023": 481,
       "2024": 696,
       "2025": 1231,
-      "2026": 643
+      "2026": 680
     },
-    "fundingYearKnown": 3607
+    "fundingYearKnown": 3644
   },
   "people": {
     "bursaries": [
@@ -102683,12 +103460,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Southern",
-        "tracked": 747,
+        "tracked": 767,
         "completed": 220,
         "underway": 38,
-        "approved": 487,
+        "approved": 507,
         "other": 2,
-        "completedPct": 29.5,
+        "completedPct": 28.7,
         "ruralPct": 74.3,
         "urbanPct": 25.7
       },
@@ -102716,12 +103493,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Copperbelt",
-        "tracked": 657,
+        "tracked": 674,
         "completed": 65,
         "underway": 47,
-        "approved": 545,
+        "approved": 562,
         "other": 0,
-        "completedPct": 9.9,
+        "completedPct": 9.6,
         "ruralPct": 17.3,
         "urbanPct": 82.7
       }
@@ -102788,16 +103565,16 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3132,
+        "projects": 3152,
         "completed": 899,
-        "pct": 28.7
+        "pct": 28.5
       },
       {
         "label": "Urban provinces",
         "provinces": 2,
-        "projects": 915,
+        "projects": 932,
         "completed": 148,
-        "pct": 16.2
+        "pct": 15.9
       },
       {
         "label": "In between",
@@ -102810,52 +103587,52 @@ window.CDF_DATA = {
     "typeMix": [
       {
         "cat": "Education",
-        "ruralN": 955,
-        "urbanN": 203,
-        "ruralPct": 30.5,
-        "urbanPct": 22.2
+        "ruralN": 958,
+        "urbanN": 205,
+        "ruralPct": 30.4,
+        "urbanPct": 22.0
       },
       {
         "cat": "Water & sanitation",
-        "ruralN": 833,
-        "urbanN": 197,
-        "ruralPct": 26.6,
-        "urbanPct": 21.5
+        "ruralN": 843,
+        "urbanN": 198,
+        "ruralPct": 26.7,
+        "urbanPct": 21.2
       },
       {
         "cat": "Other community works",
-        "ruralN": 538,
-        "urbanN": 184,
+        "ruralN": 542,
+        "urbanN": 187,
         "ruralPct": 17.2,
         "urbanPct": 20.1
       },
       {
         "cat": "Health",
-        "ruralN": 565,
-        "urbanN": 155,
+        "ruralN": 567,
+        "urbanN": 162,
         "ruralPct": 18.0,
-        "urbanPct": 16.9
+        "urbanPct": 17.4
       },
       {
         "cat": "Roads & bridges",
         "ruralN": 187,
-        "urbanN": 145,
-        "ruralPct": 6.0,
-        "urbanPct": 15.8
+        "urbanN": 148,
+        "ruralPct": 5.9,
+        "urbanPct": 15.9
       },
       {
         "cat": "Police & security",
-        "ruralN": 54,
-        "urbanN": 31,
+        "ruralN": 55,
+        "urbanN": 32,
         "ruralPct": 1.7,
         "urbanPct": 3.4
       }
     ]
   },
   "record": {
-    "total": 4499,
+    "total": 4536,
     "statuses": {
-      "approved": 3025,
+      "approved": 3062,
       "completed": 1103,
       "funded": 10,
       "in_progress": 38,
@@ -102863,8 +103640,8 @@ window.CDF_DATA = {
       "stalled": 10,
       "unknown": 1
     },
-    "completedPct": 24.5,
-    "approvedPct": 67.5,
+    "completedPct": 24.3,
+    "approvedPct": 67.7,
     "withPhoto": 25,
     "constituencies": 156,
     "provinces": 10

@@ -489,10 +489,10 @@ window.CDF_CARDS = {
    "neverStarted": 1
   },
   "published": {
-   "named": 34,
+   "named": 51,
    "completed": 11,
    "inProgress": 0,
-   "approved": 23,
+   "approved": 40,
    "stalled": 0,
    "notStated": 0,
    "held": 21
@@ -2872,10 +2872,10 @@ window.CDF_CARDS = {
    "neverStarted": 2
   },
   "published": {
-   "named": 19,
+   "named": 39,
    "completed": 14,
    "inProgress": 0,
-   "approved": 5,
+   "approved": 25,
    "stalled": 0,
    "notStated": 0,
    "held": 2
