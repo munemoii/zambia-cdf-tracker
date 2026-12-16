@@ -53752,7 +53752,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED — Bwacha Constituency: 2026 Approved Community Projects (Final)",
-                  "url": "https://www.kabwecouncil.gov.zm/?page_id=195",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-BWACHA-COMMUNTY-PROJECTS-2026.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -53773,7 +53773,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED — Bwacha Constituency: 2026 Approved Community Projects (Final)",
-                  "url": "https://www.kabwecouncil.gov.zm/?page_id=195",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-BWACHA-COMMUNTY-PROJECTS-2026.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -53794,7 +53794,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED — Bwacha Constituency: 2026 Approved Community Projects (Final)",
-                  "url": "https://www.kabwecouncil.gov.zm/?page_id=195",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-BWACHA-COMMUNTY-PROJECTS-2026.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -53857,7 +53857,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED — Bwacha Constituency: 2026 Approved Community Projects (Final)",
-                  "url": "https://www.kabwecouncil.gov.zm/?page_id=195",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-BWACHA-COMMUNTY-PROJECTS-2026.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -53878,7 +53878,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED — Bwacha Constituency: 2026 Approved Community Projects (Final)",
-                  "url": "https://www.kabwecouncil.gov.zm/?page_id=195",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-BWACHA-COMMUNTY-PROJECTS-2026.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -53899,7 +53899,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED — Bwacha Constituency: 2026 Approved Community Projects (Final)",
-                  "url": "https://www.kabwecouncil.gov.zm/?page_id=195",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-BWACHA-COMMUNTY-PROJECTS-2026.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -53920,7 +53920,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED — Bwacha Constituency: 2026 Approved Community Projects (Final)",
-                  "url": "https://www.kabwecouncil.gov.zm/?page_id=195",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-BWACHA-COMMUNTY-PROJECTS-2026.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -53941,7 +53941,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED — Bwacha Constituency: 2026 Approved Community Projects (Final)",
-                  "url": "https://www.kabwecouncil.gov.zm/?page_id=195",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-BWACHA-COMMUNTY-PROJECTS-2026.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -53962,7 +53962,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED — Bwacha Constituency: 2026 Approved Community Projects (Final)",
-                  "url": "https://www.kabwecouncil.gov.zm/?page_id=195",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-BWACHA-COMMUNTY-PROJECTS-2026.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -53983,7 +53983,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED — Bwacha Constituency: 2026 Approved Community Projects (Final)",
-                  "url": "https://www.kabwecouncil.gov.zm/?page_id=195",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-BWACHA-COMMUNTY-PROJECTS-2026.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -54004,7 +54004,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED — Bwacha Constituency: 2026 Approved Community Projects (Final)",
-                  "url": "https://www.kabwecouncil.gov.zm/?page_id=195",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-BWACHA-COMMUNTY-PROJECTS-2026.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -54025,7 +54025,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED — Bwacha Constituency: 2026 Approved Community Projects (Final)",
-                  "url": "https://www.kabwecouncil.gov.zm/?page_id=195",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-BWACHA-COMMUNTY-PROJECTS-2026.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -54046,7 +54046,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED — Bwacha Constituency: 2026 Approved Community Projects (Final)",
-                  "url": "https://www.kabwecouncil.gov.zm/?page_id=195",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-BWACHA-COMMUNTY-PROJECTS-2026.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -54968,7 +54968,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55010,7 +55010,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55031,7 +55031,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55052,7 +55052,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55157,7 +55157,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55178,7 +55178,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55220,7 +55220,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55325,7 +55325,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55346,7 +55346,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55367,7 +55367,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55388,7 +55388,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55430,7 +55430,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55535,7 +55535,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55556,7 +55556,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
@@ -55577,7 +55577,7 @@ window.CDF_DATA = {
                 "source": {
                   "publisher": "Kabwe Municipal Council",
                   "title": "APPROVED FINAL — Kabwe Central Constituency: 2026 Approved Community Projects",
-                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-FINAL-KABWE-CENTRAL-COMMUNTY-PROJECTS-2026.docx",
+                  "url": "https://www.kabwecouncil.gov.zm/wp-content/uploads/2026/12/APPROVED-KABWE-CENTRAL-2026-COMMUNITY-PROJECTS.docx",
                   "date": null
                 },
                 "fundingYear": 2026
