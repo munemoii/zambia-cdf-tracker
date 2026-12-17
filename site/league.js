@@ -2,11 +2,11 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4672,
-  "attributed": 4460,
+  "totalProjects": 4674,
+  "attributed": 4462,
   "unattributed": 212,
   "councils": 113,
-  "councilCompleted": 987
+  "councilCompleted": 989
  },
  "councils": [
   {
@@ -1842,6 +1842,23 @@ window.CDF_LEAGUE = {
    "rank": 100
   },
   {
+   "council": "Kasempa Town Council",
+   "named": 53,
+   "completed": 10,
+   "statusPct": 100,
+   "yearPct": 42,
+   "amountPct": 9,
+   "composite": 50.3,
+   "latest": "2026-06-30",
+   "constituencies": [
+    {
+     "name": "Kasempa",
+     "slug": "kasempa"
+    }
+   ],
+   "rank": 101
+  },
+  {
    "council": "Kitwe City Council",
    "named": 35,
    "completed": 8,
@@ -1872,7 +1889,7 @@ window.CDF_LEAGUE = {
      "slug": "wusakile"
     }
    ],
-   "rank": 101
+   "rank": 102
   },
   {
    "council": "Mkushi Town Council",
@@ -1887,23 +1904,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Mkushi North",
      "slug": "mkushi-north"
-    }
-   ],
-   "rank": 102
-  },
-  {
-   "council": "Kasempa Town Council",
-   "named": 51,
-   "completed": 8,
-   "statusPct": 100,
-   "yearPct": 39,
-   "amountPct": 6,
-   "composite": 48.3,
-   "latest": "2026-06-30",
-   "constituencies": [
-    {
-     "name": "Kasempa",
-     "slug": "kasempa"
     }
    ],
    "rank": 103

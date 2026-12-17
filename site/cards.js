@@ -2159,13 +2159,13 @@ window.CDF_CARDS = {
    "neverStarted": 1
   },
   "published": {
-   "named": 51,
-   "completed": 8,
+   "named": 53,
+   "completed": 10,
    "inProgress": 0,
    "approved": 43,
    "stalled": 0,
    "notStated": 0,
-   "held": 5
+   "held": 3
   },
   "publishers": [
    "Kasempa Town Council"

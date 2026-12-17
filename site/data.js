@@ -65629,17 +65629,17 @@ window.CDF_DATA = {
       {
         "name": "North-Western",
         "province": "North-Western",
-        "totalProjects": 452,
+        "totalProjects": 454,
         "fundingYears": {
           "2020": 2,
           "2021": 1,
           "2022": 64,
           "2023": 52,
-          "2024": 65,
+          "2024": 67,
           "2025": 96,
           "2026": 41
         },
-        "fundingYearKnown": 321,
+        "fundingYearKnown": 323,
         "constituencies": [
           {
             "name": "Chavuma",
@@ -67803,11 +67803,11 @@ window.CDF_DATA = {
           {
             "name": "Kasempa",
             "url": "constituencies/kasempa.html",
-            "count": 51,
-            "budgetM": 1.95,
+            "count": 53,
+            "budgetM": 2.89,
             "statusCounts": {
               "approved": 43,
-              "completed": 8
+              "completed": 10
             },
             "projects": [
               {
@@ -68867,6 +68867,27 @@ window.CDF_DATA = {
                 "fundingYear": 2023
               },
               {
+                "id": 4761,
+                "url": "projects/4761-solar-powered-police-staff-housing-at-kankolonkolo.html",
+                "name": "Solar-Powered Police Staff Housing at Kankolonkolo",
+                "ward": "Ingwe",
+                "component": "community",
+                "category": "security",
+                "contractor": null,
+                "budgetM": 0.4665,
+                "status": "completed",
+                "completionPct": 100.0,
+                "photo": null,
+                "note": "Landed 2026-12-17 (Daily Blitz): Kasempa Town Council's own article of 30 Dec 2025 (source 763, re-read firsthand by the coordinator) states the project was commissioned and is a CDF 2024 project funded at the total cost stated. A published completion also implies the project was approved. Previously held (north-western/held.csv) on a secondary Chalo Chatu summary that gave 2024 only as the commissioning year.",
+                "source": {
+                  "publisher": "Kasempa Town Council",
+                  "title": "HON TAMBATAMBA COMMISSIONS CDF STAFF HOUSES AND INSPECTS CHIEF'S PALACE",
+                  "url": "https://www.kasempacouncil.gov.zm/?p=4787",
+                  "date": "2025-12-30"
+                },
+                "fundingYear": 2024
+              },
+              {
                 "id": 312,
                 "url": "projects/312-supplying-of-electricity-across-the-district.html",
                 "name": "Supplying of Electricity Across the District",
@@ -68886,6 +68907,27 @@ window.CDF_DATA = {
                   "date": null
                 },
                 "fundingYear": 2023
+              },
+              {
+                "id": 4762,
+                "url": "projects/4762-teacher-s-staff-house-at-kizhiba.html",
+                "name": "Teacher's Staff House at Kizhiba",
+                "ward": null,
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.4702,
+                "status": "completed",
+                "completionPct": 100.0,
+                "photo": null,
+                "note": "Landed 2026-12-17 (Daily Blitz): Kasempa Town Council's own article of 30 Dec 2025 (source 763, re-read firsthand by the coordinator) states the project was commissioned and is a CDF 2024 project funded at the total cost stated. A published completion also implies the project was approved. Previously held (north-western/held.csv) on a secondary Chalo Chatu summary that gave 2024 only as the commissioning year.",
+                "source": {
+                  "publisher": "Kasempa Town Council",
+                  "title": "HON TAMBATAMBA COMMISSIONS CDF STAFF HOUSES AND INSPECTS CHIEF'S PALACE",
+                  "url": "https://www.kasempacouncil.gov.zm/?p=4787",
+                  "date": "2025-12-30"
+                },
+                "fundingYear": 2024
               }
             ]
           },
@@ -106166,17 +106208,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4672,
+    "totalProjects": 4674,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
       "2022": 602,
       "2023": 481,
-      "2024": 706,
+      "2024": 708,
       "2025": 1250,
       "2026": 722
     },
-    "fundingYearKnown": 3774
+    "fundingYearKnown": 3776
   },
   "people": {
     "bursaries": [
@@ -106328,12 +106370,12 @@ window.CDF_DATA = {
       },
       {
         "name": "North-Western",
-        "tracked": 452,
-        "completed": 56,
+        "tracked": 454,
+        "completed": 58,
         "underway": 12,
         "approved": 382,
         "other": 2,
-        "completedPct": 12.4,
+        "completedPct": 12.8,
         "ruralPct": 58.3,
         "urbanPct": 41.7
       },
@@ -106436,9 +106478,9 @@ window.CDF_DATA = {
       {
         "label": "In between",
         "provinces": 1,
-        "projects": 452,
-        "completed": 56,
-        "pct": 12.4
+        "projects": 454,
+        "completed": 58,
+        "pct": 12.8
       }
     ],
     "typeMix": [
@@ -106487,10 +106529,10 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4672,
+    "total": 4674,
     "statuses": {
       "approved": 3189,
-      "completed": 1112,
+      "completed": 1114,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 312,
@@ -106498,7 +106540,7 @@ window.CDF_DATA = {
       "unknown": 1
     },
     "completedPct": 23.8,
-    "approvedPct": 68.5,
+    "approvedPct": 68.4,
     "withPhoto": 25,
     "constituencies": 156,
     "provinces": 10
