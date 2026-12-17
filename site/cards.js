@@ -145,8 +145,8 @@ window.CDF_CARDS = {
    "neverStarted": 4
   },
   "published": {
-   "named": 12,
-   "completed": 12,
+   "named": 13,
+   "completed": 13,
    "inProgress": 0,
    "approved": 0,
    "stalled": 0,
@@ -213,13 +213,13 @@ window.CDF_CARDS = {
    "neverStarted": 3
   },
   "published": {
-   "named": 2,
-   "completed": 2,
+   "named": 104,
+   "completed": 5,
    "inProgress": 0,
-   "approved": 0,
+   "approved": 99,
    "stalled": 0,
    "notStated": 0,
-   "held": 1
+   "held": 7
   },
   "publishers": [
    "Luano Town Council",
@@ -327,8 +327,8 @@ window.CDF_CARDS = {
    "neverStarted": 5
   },
   "published": {
-   "named": 54,
-   "completed": 25,
+   "named": 58,
+   "completed": 29,
    "inProgress": 0,
    "approved": 29,
    "stalled": 0,

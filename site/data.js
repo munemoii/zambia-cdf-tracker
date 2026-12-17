@@ -53587,15 +53587,15 @@ window.CDF_DATA = {
       {
         "name": "Central",
         "province": "Central",
-        "totalProjects": 457,
+        "totalProjects": 564,
         "fundingYears": {
-          "2022": 27,
+          "2022": 86,
           "2023": 32,
-          "2024": 56,
-          "2025": 182,
-          "2026": 57
+          "2024": 66,
+          "2025": 201,
+          "2026": 71
         },
-        "fundingYearKnown": 354,
+        "fundingYearKnown": 456,
         "constituencies": [
           {
             "name": "Bwacha",
@@ -59201,10 +59201,10 @@ window.CDF_DATA = {
           {
             "name": "Keembe",
             "url": "constituencies/keembe.html",
-            "count": 12,
+            "count": 13,
             "budgetM": 5.15,
             "statusCounts": {
-              "completed": 12
+              "completed": 13
             },
             "projects": [
               {
@@ -59416,6 +59416,27 @@ window.CDF_DATA = {
                   "date": null
                 },
                 "fundingYear": 2023
+              },
+              {
+                "id": 4657,
+                "url": "projects/4657-malambanyama-laboratory.html",
+                "name": "Malambanyama Laboratory",
+                "ward": null,
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": null,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "National Assembly of Zambia (Committee on Local Government Accounts)",
+                  "title": "Report on the Report of the Auditor General on the Constituency Development Fund for the financial year ended 31st December 2023",
+                  "url": "https://pbo.parliament.gov.zm/sites/default/files/documents/committee_reports/REPORT%20OF%20THECOMMITTEE%20ON%20LOCAL%20GOVERNMENT%20ACCOUNTS%20ON%20THE%20REPORT%20OF%20THE%20AUDITOR%20GENERAL%20ON%20THE%20CONSTITUENCY%20DEVELOPMENT%20FUND%20FOR%20THE%20FINANCIAL%20YEAR%20ENDED%2031ST%20DECEMBER%2C%202023%20FOR%20THE%20FOURTH%20SESSION%20OF%20THE%2013TH%20NA_0.pdf",
+                  "date": null
+                },
+                "fundingYear": null
               },
               {
                 "id": 3051,
@@ -59949,12 +59970,769 @@ window.CDF_DATA = {
           {
             "name": "Mkushi South",
             "url": "constituencies/mkushi-south.html",
-            "count": 2,
-            "budgetM": 0,
+            "count": 104,
+            "budgetM": 68.58,
             "statusCounts": {
-              "completed": 2
+              "approved": 99,
+              "completed": 5
             },
             "projects": [
+              {
+                "id": 4749,
+                "url": "projects/4749-block-making.html",
+                "name": "Block Making",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": 1.3,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4742,
+                "url": "projects/4742-borehole-construction-of-14-boreholes.html",
+                "name": "Borehole Construction of 14 Boreholes",
+                "ward": "All Wards",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.76,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4689,
+                "url": "projects/4689-completion-of-1x3-crb-at-chimika-primary-school.html",
+                "name": "Completion of 1x3 CRB at Chimika Primary School",
+                "ward": "Chimika",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.266,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4683,
+                "url": "projects/4683-completion-of-1x3-crb-at-chitambo-shimko-primary-school.html",
+                "name": "Completion of 1x3 CRB at Chitambo Shimko Primary School",
+                "ward": "Lwambulu",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.192,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4694,
+                "url": "projects/4694-completion-of-1x3-crb-at-munda-namuko-primary-school.html",
+                "name": "Completion of 1x3 CRB at Munda Namuko Primary School",
+                "ward": "Munda",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.255,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4758,
+                "url": "projects/4758-completion-of-boreholes.html",
+                "name": "Completion of Boreholes",
+                "ward": "All wards",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.1,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4666,
+                "url": "projects/4666-completion-of-lumba-health-post.html",
+                "name": "Completion of Lumba Health Post",
+                "ward": "Katukutu",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.1052,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4707,
+                "url": "projects/4707-completion-of-mboroma-police-post.html",
+                "name": "Completion of Mboroma police post",
+                "ward": "Muswishi",
+                "component": "community",
+                "category": "security",
+                "contractor": null,
+                "budgetM": 0.4972,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4726,
+                "url": "projects/4726-completion-of-mboshya-lusemfwa-bridge.html",
+                "name": "Completion of Mboshya-Lusemfwa Bridge",
+                "ward": "Chipaba",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 4.8,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2024 Approved Community Projects — Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2024-Approved-Community-Projects.pdf",
+                  "date": "2024-03-07"
+                },
+                "fundingYear": 2024
+              },
+              {
+                "id": 4671,
+                "url": "projects/4671-completion-of-sonkolo-health-post.html",
+                "name": "Completion of Sonkolo Health Post",
+                "ward": "Nkomashi",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.1145,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4677,
+                "url": "projects/4677-completion-of-a-1x3-crb-at-mboshya-primary-school.html",
+                "name": "Completion of a 1x3 CRB at Mboshya Primary School",
+                "ward": "Chipaba",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.1295,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4739,
+                "url": "projects/4739-completion-of-a-footbridge-across-mibanga-stream.html",
+                "name": "Completion of a Footbridge Across Mibanga Stream",
+                "ward": "Mibanga",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 0.1,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4679,
+                "url": "projects/4679-completion-of-a-health-post-at-kabololwe-community.html",
+                "name": "Completion of a Health Post at Kabololwe Community",
+                "ward": "Lundashi",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.0657,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4734,
+                "url": "projects/4734-completion-of-a-health-post-at-kabolowe.html",
+                "name": "Completion of a Health Post at Kabolowe",
+                "ward": "Lundashi",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 1.5,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4733,
+                "url": "projects/4733-completion-of-a-health-post-at-lumba.html",
+                "name": "Completion of a Health Post at Lumba",
+                "ward": "Katukutu",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 1.5,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4705,
+                "url": "projects/4705-completion-of-a-mother-s-shelter-at-ching-ombe-health-centre.html",
+                "name": "Completion of a Mother's Shelter at Ching'ombe Health Centre",
+                "ward": "Ching'ombe",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.066,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4696,
+                "url": "projects/4696-completion-of-existing-1x2-crb-at-kanshibulwa-primary-school.html",
+                "name": "Completion of existing 1x2 CRB at Kanshibulwa Primary School",
+                "ward": "Munda",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.1,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4691,
+                "url": "projects/4691-completion-of-staff-house-at-chembe-primary-school.html",
+                "name": "Completion of staff house at Chembe primary school",
+                "ward": "Mwalala",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.095,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4721,
+                "url": "projects/4721-completion-of-staff-house-at-kanshibulwa-primary-school.html",
+                "name": "Completion of staff house at Kanshibulwa Primary School",
+                "ward": "Munda",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.55,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2024 Approved Community Projects — Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2024-Approved-Community-Projects.pdf",
+                  "date": "2024-03-07"
+                },
+                "fundingYear": 2024
+              },
+              {
+                "id": 4746,
+                "url": "projects/4746-construction-of-2-chiefs-places.html",
+                "name": "Construction of (2) Chiefs Places",
+                "ward": null,
+                "component": "community",
+                "category": "infrastructure",
+                "contractor": null,
+                "budgetM": 2.0,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4714,
+                "url": "projects/4714-construction-of-1x3-crb-at-chimanika-primary-school.html",
+                "name": "Construction of 1x3 CRB at Chimanika Primary School",
+                "ward": "Katukutu",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.142,
+                "status": "completed",
+                "completionPct": 100.0,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2023 Approved Community Projects — Mkushi South Constituency (MLGRD-headed status list)",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2023-Approved-community-projects.pdf",
+                  "date": "2023-12-05"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4720,
+                "url": "projects/4720-construction-of-1x3-crb-at-chimika-primary-school.html",
+                "name": "Construction of 1x3 CRB at Chimika Primary School",
+                "ward": "Chimika",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.375,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2024 Approved Community Projects — Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2024-Approved-Community-Projects.pdf",
+                  "date": "2024-03-07"
+                },
+                "fundingYear": 2024
+              },
+              {
+                "id": 4713,
+                "url": "projects/4713-construction-of-1x3-crb-at-chimoka-primary-school.html",
+                "name": "Construction of 1x3 CRB at Chimoka Primary School",
+                "ward": "Mibanga",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.142,
+                "status": "completed",
+                "completionPct": 100.0,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2023 Approved Community Projects — Mkushi South Constituency (MLGRD-headed status list)",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2023-Approved-community-projects.pdf",
+                  "date": "2023-12-05"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4757,
+                "url": "projects/4757-construction-of-1x3-crb-at-mapapa-primary.html",
+                "name": "Construction of 1x3 CRB at Mapapa Primary",
+                "ward": "Munda",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.6466,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4676,
+                "url": "projects/4676-construction-of-2-staff-houses-at-tumbwe-primary-school.html",
+                "name": "Construction of 2 staff houses at Tumbwe Primary School",
+                "ward": "Chipaba",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.2,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4723,
+                "url": "projects/4723-construction-of-3no-water-schemes-twikatane-mupandu-mapapa-and-kabula.html",
+                "name": "Construction of 3No. Water Schemes (Twikatane-Mupandu, Mapapa & Kabula)",
+                "ward": "Munda",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.6,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2024 Approved Community Projects — Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2024-Approved-Community-Projects.pdf",
+                  "date": "2024-03-07"
+                },
+                "fundingYear": 2024
+              },
+              {
+                "id": 4708,
+                "url": "projects/4708-construction-of-4-water-points-at-mboroma-community.html",
+                "name": "Construction of 4 water points at Mboroma Community",
+                "ward": "Muswishi",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.22,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4678,
+                "url": "projects/4678-construction-of-bailey-bridge-across-lunsemfwa-river-in-mboshya.html",
+                "name": "Construction of Bailey Bridge across Lunsemfwa River in Mboshya",
+                "ward": "Chipaba",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 1.2415,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4727,
+                "url": "projects/4727-construction-of-bridge-at-lusemfwa.html",
+                "name": "Construction of Bridge at Lusemfwa",
+                "ward": "Chipaba",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 1.4,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4715,
+                "url": "projects/4715-construction-of-double-vip-at-masansa-mini-hospital.html",
+                "name": "Construction of Double VIP at Masansa Mini Hospital",
+                "ward": null,
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": 0.0507,
+                "status": "completed",
+                "completionPct": 100.0,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2023 Approved Community Projects — Mkushi South Constituency (MLGRD-headed status list)",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2023-Approved-community-projects.pdf",
+                  "date": "2023-12-05"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4754,
+                "url": "projects/4754-construction-of-footbridge-across-kampoko-river.html",
+                "name": "Construction of Footbridge across Kampoko River",
+                "ward": "Ching'ombe",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 1.0,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4756,
+                "url": "projects/4756-construction-of-footbridge-across-lwambulu-stream.html",
+                "name": "Construction of Footbridge across Lwambulu Stream",
+                "ward": "Lwambulu",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 0.25,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4688,
+                "url": "projects/4688-construction-of-footbridge-across-mulungushi-river-at-lileta-community.html",
+                "name": "Construction of Footbridge across Mulungushi river at Lileta Community",
+                "ward": "Chimika",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 1.493,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4735,
+                "url": "projects/4735-construction-of-munda-bridge.html",
+                "name": "Construction of Munda Bridge",
+                "ward": "Munda",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 2.0,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4752,
+                "url": "projects/4752-construction-of-water-scheme-at-old-mkushi.html",
+                "name": "Construction of Water Scheme at Old Mkushi",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.35,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4672,
+                "url": "projects/4672-construction-of-water-point-at-kabasa-community-school.html",
+                "name": "Construction of Water point at Kabasa Community - School",
+                "ward": "Nkomashi",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
               {
                 "id": 3047,
                 "url": "projects/3047-construction-of-a-1x2-crb-at-kanshibulwa-primary-school.html",
@@ -59977,6 +60755,783 @@ window.CDF_DATA = {
                 "fundingYear": null
               },
               {
+                "id": 4736,
+                "url": "projects/4736-construction-of-a-1x3-crb-at-kangulwe-primary-school.html",
+                "name": "Construction of a 1x3 CRB at Kangulwe Primary School",
+                "ward": "Katukutu",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 1.1054,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4706,
+                "url": "projects/4706-construction-of-a-1x3-crb-at-katetaula-primary-school.html",
+                "name": "Construction of a 1x3 CRB at Katetaula Primary School",
+                "ward": "Ching'ombe",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.4,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4675,
+                "url": "projects/4675-construction-of-a-dip-tank-at-kaundula-camp-livestock-and-fisheries.html",
+                "name": "Construction of a Dip tank at Kaundula Camp (Livestock & Fisheries)",
+                "ward": "Nkomashi",
+                "component": "community",
+                "category": "infrastructure",
+                "contractor": null,
+                "budgetM": 0.1,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4685,
+                "url": "projects/4685-construction-of-a-health-post-at-chandemena-community.html",
+                "name": "Construction of a Health post at Chandemena Community",
+                "ward": "Lwambulu",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.2,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4658,
+                "url": "projects/4658-construction-of-a-mortuary.html",
+                "name": "Construction of a Mortuary",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.43,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4717,
+                "url": "projects/4717-construction-of-a-mortuary-phase-3.html",
+                "name": "Construction of a Mortuary phase 3",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.7,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2024 Approved Community Projects — Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2024-Approved-Community-Projects.pdf",
+                  "date": "2024-03-07"
+                },
+                "fundingYear": 2024
+              },
+              {
+                "id": 4718,
+                "url": "projects/4718-construction-of-a-radio-station-at-old-mkushi-phase-3.html",
+                "name": "Construction of a Radio Station at Old Mkushi phase 3",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "infrastructure",
+                "contractor": null,
+                "budgetM": 0.8,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2024 Approved Community Projects — Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2024-Approved-Community-Projects.pdf",
+                  "date": "2024-03-07"
+                },
+                "fundingYear": 2024
+              },
+              {
+                "id": 4663,
+                "url": "projects/4663-construction-of-a-water-point-at-pupwe-ngosa-village.html",
+                "name": "Construction of a Water point at Pupwe Ngosa Village",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4662,
+                "url": "projects/4662-construction-of-a-radio-station-at-old-mkushi.html",
+                "name": "Construction of a radio station at Old Mkushi",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "infrastructure",
+                "contractor": null,
+                "budgetM": 0.425,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4686,
+                "url": "projects/4686-construction-of-a-staff-house-at-chandemena-health-post.html",
+                "name": "Construction of a staff house at Chandemena Health post",
+                "ward": "Lwambulu",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.1,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4674,
+                "url": "projects/4674-construction-of-a-staff-house-at-kaundula-camp-livestock-and-fisheries.html",
+                "name": "Construction of a staff house at Kaundula Camp (Livestock & Fisheries)",
+                "ward": "Nkomashi",
+                "component": "community",
+                "category": "infrastructure",
+                "contractor": null,
+                "budgetM": 0.15,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4719,
+                "url": "projects/4719-construction-of-a-staff-house-at-kaundula-camp-livestock-and-fisheries.html",
+                "name": "Construction of a staff house at Kaundula Camp (Livestock & Fisheries)",
+                "ward": "Munda",
+                "component": "community",
+                "category": "infrastructure",
+                "contractor": null,
+                "budgetM": 0.57,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2024 Approved Community Projects — Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2024-Approved-Community-Projects.pdf",
+                  "date": "2024-03-07"
+                },
+                "fundingYear": 2024
+              },
+              {
+                "id": 4687,
+                "url": "projects/4687-construction-of-a-water-point-tandalwe-community.html",
+                "name": "Construction of a water point Tandalwe Community",
+                "ward": "Lwambulu",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4660,
+                "url": "projects/4660-construction-of-a-water-point-at-filinsa-community.html",
+                "name": "Construction of a water point at Filinsa Community",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4659,
+                "url": "projects/4659-construction-of-a-water-point-at-kasonka-community.html",
+                "name": "Construction of a water point at Kasonka Community",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4661,
+                "url": "projects/4661-construction-of-a-water-point-at-maunda-community.html",
+                "name": "Construction of a water point at Maunda Community",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4695,
+                "url": "projects/4695-construction-of-a-water-point-at-munda-namuko-community.html",
+                "name": "Construction of a water point at Munda Namuko Community",
+                "ward": "Munda",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4743,
+                "url": "projects/4743-construction-of-an-ablution-block-at-the-skills-development-center.html",
+                "name": "Construction of an Ablution Block at the Skills Development Center",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": 0.46,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4700,
+                "url": "projects/4700-construction-of-footbridge-across-mibanga-stream.html",
+                "name": "Construction of footbridge across Mibanga Stream",
+                "ward": "Mibanga",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 0.25,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4690,
+                "url": "projects/4690-construction-of-water-point-muchinda-community.html",
+                "name": "Construction of water point Muchinda Community",
+                "ward": "Chimika",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4670,
+                "url": "projects/4670-construction-of-water-point-at-anguleshi-community.html",
+                "name": "Construction of water point at Anguleshi Community",
+                "ward": "Katukutu",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4692,
+                "url": "projects/4692-construction-of-water-point-at-chembe-health-post.html",
+                "name": "Construction of water point at Chembe health post",
+                "ward": "Mwalala",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4684,
+                "url": "projects/4684-construction-of-water-point-at-chitambo-shimko-community-palace-area.html",
+                "name": "Construction of water point at Chitambo Shimko Community (Palace area)",
+                "ward": "Lwambulu",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4693,
+                "url": "projects/4693-construction-of-water-point-at-fichele-community.html",
+                "name": "Construction of water point at Fichele Community",
+                "ward": "Munda",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4682,
+                "url": "projects/4682-construction-of-water-point-at-kabololwe-community-rural-hp.html",
+                "name": "Construction of water point at Kabololwe Community- Rural HP",
+                "ward": "Lundashi",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4703,
+                "url": "projects/4703-construction-of-water-point-at-kafwimbi-community.html",
+                "name": "Construction of water point at Kafwimbi Community",
+                "ward": "Mibanga",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4667,
+                "url": "projects/4667-construction-of-water-point-at-kanwa-batembe-community.html",
+                "name": "Construction of water point at Kanwa-batembe Community",
+                "ward": "Katukutu",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4680,
+                "url": "projects/4680-construction-of-water-point-at-kanyensha-community.html",
+                "name": "Construction of water point at Kanyensha Community",
+                "ward": "Lundashi",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4669,
+                "url": "projects/4669-construction-of-water-point-at-katungu-section.html",
+                "name": "Construction of water point at Katungu Section",
+                "ward": "Katukutu",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4668,
+                "url": "projects/4668-construction-of-water-point-at-mashepete-community.html",
+                "name": "Construction of water point at Mashepete Community",
+                "ward": "Katukutu",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4704,
+                "url": "projects/4704-construction-of-water-point-at-mibanga-community.html",
+                "name": "Construction of water point at Mibanga Community",
+                "ward": "Mibanga",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4697,
+                "url": "projects/4697-construction-of-water-point-at-ntatilwa-a-village.html",
+                "name": "Construction of water point at Ntatilwa A Village",
+                "ward": "Munda",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4701,
+                "url": "projects/4701-construction-of-water-point-at-ntatilwa-b-village.html",
+                "name": "Construction of water point at Ntatilwa B Village",
+                "ward": "Mibanga",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4681,
+                "url": "projects/4681-construction-of-water-point-at-shimyolo-community.html",
+                "name": "Construction of water point at Shimyolo Community",
+                "ward": "Lundashi",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.055,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4665,
+                "url": "projects/4665-construction-of-water-scheme-at-chikupili-central-community.html",
+                "name": "Construction of water scheme at Chikupili Central Community",
+                "ward": "Katukutu",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.2084,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4702,
+                "url": "projects/4702-construction-of-water-scheme-at-mkushi-coppermine-central-community.html",
+                "name": "Construction of water scheme at Mkushi Coppermine Central community",
+                "ward": "Mibanga",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.2084,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4698,
+                "url": "projects/4698-construction-of-water-scheme-at-twikatane-community.html",
+                "name": "Construction of water scheme at Twikatane Community",
+                "ward": "Munda",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.2084,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
                 "id": 1762,
                 "url": "projects/1762-delivery-of-two-fuel-bowsers.html",
                 "name": "Delivery of Two Fuel Bowsers",
@@ -59996,6 +61551,615 @@ window.CDF_DATA = {
                   "date": null
                 },
                 "fundingYear": 2023
+              },
+              {
+                "id": 4755,
+                "url": "projects/4755-drilling-and-equipping-of-50-no-of-boreholes.html",
+                "name": "Drilling and Equipping of 50 No. of Boreholes",
+                "ward": "All wards",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 2.25,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4722,
+                "url": "projects/4722-drilling-of-18no-borehole.html",
+                "name": "Drilling of 18No. Borehole",
+                "ward": "All wards",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.8592,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2024 Approved Community Projects — Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2024-Approved-Community-Projects.pdf",
+                  "date": "2024-03-07"
+                },
+                "fundingYear": 2024
+              },
+              {
+                "id": 4710,
+                "url": "projects/4710-drilling-rig-servicing.html",
+                "name": "Drilling rig servicing",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "administration",
+                "contractor": null,
+                "budgetM": 0.1233,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4728,
+                "url": "projects/4728-electrification-by-rea.html",
+                "name": "Electrification by REA",
+                "ward": "All Wards",
+                "component": "community",
+                "category": "infrastructure",
+                "contractor": null,
+                "budgetM": 1.0,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4759,
+                "url": "projects/4759-insurance-and-servicing-of-motor-vehicle-and-earth-moving-equipment.html",
+                "name": "Insurance and Servicing of Motor Vehicle and Earth Moving Equipment",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "administration",
+                "contractor": null,
+                "budgetM": 0.9,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4745,
+                "url": "projects/4745-insurance-of-motor-vehicle-and-earth-moving-equipment.html",
+                "name": "Insurance of Motor Vehicle and Earth Moving Equipment",
+                "ward": "All Wards",
+                "component": "community",
+                "category": "administration",
+                "contractor": null,
+                "budgetM": 0.4,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4740,
+                "url": "projects/4740-mortuary-cold-room-variation-equipment.html",
+                "name": "Mortuary Cold Room Variation Equipment",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.155,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4664,
+                "url": "projects/4664-opening-up-of-5-km-township-roads-at-old-mkushi.html",
+                "name": "Opening up of 5 km Township roads at Old Mkushi",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "roads",
+                "contractor": null,
+                "budgetM": 0.2241,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4747,
+                "url": "projects/4747-presidential-constituency-energy-initiative.html",
+                "name": "Presidential Constituency Energy Initiative",
+                "ward": "Mibanga",
+                "component": "community",
+                "category": "infrastructure",
+                "contractor": null,
+                "budgetM": 10.0,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4725,
+                "url": "projects/4725-procurement-of-06-motorbikes-for-chiefs-retainers.html",
+                "name": "Procurement of (06) Motorbikes for Chiefs' Retainers",
+                "ward": "All wards",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": 0.66,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2024 Approved Community Projects — Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2024-Approved-Community-Projects.pdf",
+                  "date": "2024-03-07"
+                },
+                "fundingYear": 2024
+              },
+              {
+                "id": 4732,
+                "url": "projects/4732-procurement-of-2no-motor-bikes.html",
+                "name": "Procurement of 2No. Motor Bikes",
+                "ward": "All Wards",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": 0.07,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4753,
+                "url": "projects/4753-procurement-of-90-desks-for-kangulwe-primary.html",
+                "name": "Procurement of 90 Desks for Kangulwe Primary",
+                "ward": "Katukutu",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.156,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4712,
+                "url": "projects/4712-procurement-of-cdf-vehicle.html",
+                "name": "Procurement of CDF Vehicle",
+                "ward": "All Wards",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": 1.2,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4699,
+                "url": "projects/4699-procurement-of-earth-moving-equipment.html",
+                "name": "Procurement of Earth Moving Equipment",
+                "ward": "Munda",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": 3.0,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4731,
+                "url": "projects/4731-procurement-of-earth-moving-equipment.html",
+                "name": "Procurement of Earth Moving Equipment",
+                "ward": "Mwalala",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": 3.7004,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4730,
+                "url": "projects/4730-procurement-of-support-vehicle.html",
+                "name": "Procurement of Support Vehicle",
+                "ward": "Mwalala",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": 1.305,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4750,
+                "url": "projects/4750-procurement-of-tipper-truck.html",
+                "name": "Procurement of Tipper truck",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": 2.0,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4724,
+                "url": "projects/4724-procurement-of-an-ambulance.html",
+                "name": "Procurement of an Ambulance",
+                "ward": "All wards",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": 2.7,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2024 Approved Community Projects — Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2024-Approved-Community-Projects.pdf",
+                  "date": "2024-03-07"
+                },
+                "fundingYear": 2024
+              },
+              {
+                "id": 4748,
+                "url": "projects/4748-procuremnet-of-tlb-machine.html",
+                "name": "Procuremnet of TLB Machine",
+                "ward": "Mwalala",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": 2.7,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4738,
+                "url": "projects/4738-provision-of-steel-casing-and-drilling-extra-at-kaundula-primary-school.html",
+                "name": "Provision of Steel Casing and Drilling Extra at Kaundula Primary School",
+                "ward": "Nkomashi",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.0796,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4711,
+                "url": "projects/4711-purchase-of-drilling-rods.html",
+                "name": "Purchase of drilling rods",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "equipment",
+                "contractor": null,
+                "budgetM": 0.1,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4729,
+                "url": "projects/4729-radio-station.html",
+                "name": "Radio Station",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "infrastructure",
+                "contractor": null,
+                "budgetM": 1.2,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4709,
+                "url": "projects/4709-re-drilling-of-5-boreholes-dry-boreholes.html",
+                "name": "Re-drilling of 5 boreholes (dry boreholes)",
+                "ward": "Mibanga",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.034,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4741,
+                "url": "projects/4741-rehabilitation-of-defunked-boreholes.html",
+                "name": "Rehabilitation of Defunked Boreholes",
+                "ward": "All Wards",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.3,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4716,
+                "url": "projects/4716-rehabilitation-of-a-mother-s-shelter-at-chimika-rhp.html",
+                "name": "Rehabilitation of a Mother's Shelter at Chimika RHP",
+                "ward": "Chimika",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.115,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2023 Approved Community Projects — Mkushi South Constituency (MLGRD-headed status list)",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2023-Approved-community-projects.pdf",
+                  "date": "2023-12-05"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4751,
+                "url": "projects/4751-rehabilitation-of-at-least-35-no-boreholes.html",
+                "name": "Rehabilitation of at least 35 No. Boreholes",
+                "ward": "All wards",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.35,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2026 Community Projects — Luano Constituency (Mkushi South)",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2026-Approved-Community-Projects.pdf",
+                  "date": "2026-10-31"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4673,
+                "url": "projects/4673-rehabilitation-of-water-scheme-at-kaundula-rhc.html",
+                "name": "Rehabilitation of water scheme at Kaundula RHC",
+                "ward": "Nkomashi",
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": 0.1544,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "2022 Approved Community Projects — Mkushi South Constituency",
+                  "url": "http://www.luanocouncil.gov.zm/wp-content/uploads/2026/11/2022-Approved-Community-Projects.pdf",
+                  "date": "2022-03-19"
+                },
+                "fundingYear": 2022
+              },
+              {
+                "id": 4744,
+                "url": "projects/4744-servicing-of-machinery.html",
+                "name": "Servicing of Machinery",
+                "ward": "All Wards",
+                "component": "community",
+                "category": "administration",
+                "contractor": null,
+                "budgetM": 0.5,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
+              },
+              {
+                "id": 4737,
+                "url": "projects/4737-water-supply-system-fencing-and-landscaping-of-mortuary-at-old-mkushi.html",
+                "name": "Water Supply System, Fencing and Landscaping of Mortuary at Old Mkushi",
+                "ward": "Kamimbya",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.215,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Luano Town Council",
+                  "title": "Approved 2025 Community Projects — Luano District, Mkushi South Constituency",
+                  "url": "https://www.luanocouncil.gov.zm/wp-content/uploads/2025/12/2025-approved-community-project.pdf",
+                  "date": "2025-03-17"
+                },
+                "fundingYear": 2025
               }
             ]
           },
@@ -62233,10 +64397,10 @@ window.CDF_DATA = {
           {
             "name": "Serenje",
             "url": "constituencies/serenje.html",
-            "count": 54,
+            "count": 58,
             "budgetM": 30.57,
             "statusCounts": {
-              "completed": 25,
+              "completed": 29,
               "approved": 29
             },
             "projects": [
@@ -63081,6 +65245,27 @@ window.CDF_DATA = {
                 "fundingYear": 2024
               },
               {
+                "id": 4653,
+                "url": "projects/4653-rehabilitation-of-water-point-at-chilisha-community.html",
+                "name": "Rehabilitation of Water Point at Chilisha Community",
+                "ward": null,
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Serenje Town Council",
+                  "title": "Serenje Town Council Minutes July 2025 (incl. PWD&RE/105-110/06/25 CDF updates)",
+                  "url": "https://www.serenjecouncil.gov.zm/wp-content/uploads/2025/11/SERENJE-TOWN-COUNCIL-MINUTES-JULY-2025.pdf",
+                  "date": "2025-07"
+                },
+                "fundingYear": null
+              },
+              {
                 "id": 3832,
                 "url": "projects/3832-rehabilitation-of-water-point-at-chinsobwe-school.html",
                 "name": "Rehabilitation of Water Point at Chinsobwe School",
@@ -63186,6 +65371,27 @@ window.CDF_DATA = {
                 "fundingYear": 2024
               },
               {
+                "id": 4656,
+                "url": "projects/4656-rehabilitation-of-water-point-at-kalilanama-school.html",
+                "name": "Rehabilitation of Water Point at Kalilanama School",
+                "ward": null,
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Serenje Town Council",
+                  "title": "Serenje Town Council Minutes July 2025 (incl. PWD&RE/105-110/06/25 CDF updates)",
+                  "url": "https://www.serenjecouncil.gov.zm/wp-content/uploads/2025/11/SERENJE-TOWN-COUNCIL-MINUTES-JULY-2025.pdf",
+                  "date": "2025-07"
+                },
+                "fundingYear": null
+              },
+              {
                 "id": 3833,
                 "url": "projects/3833-rehabilitation-of-water-point-at-makopa-school.html",
                 "name": "Rehabilitation of Water Point at Makopa School",
@@ -63205,6 +65411,27 @@ window.CDF_DATA = {
                   "date": "2025-07"
                 },
                 "fundingYear": 2024
+              },
+              {
+                "id": 4654,
+                "url": "projects/4654-rehabilitation-of-water-point-at-makopa-school.html",
+                "name": "Rehabilitation of Water Point at Makopa School",
+                "ward": null,
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Serenje Town Council",
+                  "title": "Serenje Town Council Minutes July 2025 (incl. PWD&RE/105-110/06/25 CDF updates)",
+                  "url": "https://www.serenjecouncil.gov.zm/wp-content/uploads/2025/11/SERENJE-TOWN-COUNCIL-MINUTES-JULY-2025.pdf",
+                  "date": "2025-07"
+                },
+                "fundingYear": null
               },
               {
                 "id": 3843,
@@ -63247,6 +65474,27 @@ window.CDF_DATA = {
                   "date": "2025-07"
                 },
                 "fundingYear": 2024
+              },
+              {
+                "id": 4655,
+                "url": "projects/4655-rehabilitation-of-water-point-at-mbaswa-school.html",
+                "name": "Rehabilitation of Water Point at Mbaswa School",
+                "ward": null,
+                "component": "community",
+                "category": "water",
+                "contractor": null,
+                "budgetM": null,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": null,
+                "source": {
+                  "publisher": "Serenje Town Council",
+                  "title": "Serenje Town Council Minutes July 2025 (incl. PWD&RE/105-110/06/25 CDF updates)",
+                  "url": "https://www.serenjecouncil.gov.zm/wp-content/uploads/2025/11/SERENJE-TOWN-COUNCIL-MINUTES-JULY-2025.pdf",
+                  "date": "2025-07"
+                },
+                "fundingYear": null
               },
               {
                 "id": 3841,
@@ -103897,17 +106145,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4564,
+    "totalProjects": 4671,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
-      "2022": 543,
+      "2022": 602,
       "2023": 481,
-      "2024": 696,
-      "2025": 1231,
-      "2026": 708
+      "2024": 706,
+      "2025": 1250,
+      "2026": 722
     },
-    "fundingYearKnown": 3672
+    "fundingYearKnown": 3774
   },
   "people": {
     "bursaries": [
@@ -104037,12 +106285,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Central",
-        "tracked": 457,
-        "completed": 126,
+        "tracked": 564,
+        "completed": 134,
         "underway": 15,
-        "approved": 316,
+        "approved": 415,
         "other": 0,
-        "completedPct": 27.6,
+        "completedPct": 23.8,
         "ruralPct": 76.6,
         "urbanPct": 23.4
       },
@@ -104153,9 +106401,9 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3180,
-        "completed": 899,
-        "pct": 28.3
+        "projects": 3287,
+        "completed": 907,
+        "pct": 27.6
       },
       {
         "label": "Urban provinces",
@@ -104175,61 +106423,61 @@ window.CDF_DATA = {
     "typeMix": [
       {
         "cat": "Education",
-        "ruralN": 961,
+        "ruralN": 977,
         "urbanN": 205,
-        "ruralPct": 30.2,
+        "ruralPct": 29.7,
         "urbanPct": 22.0
       },
       {
         "cat": "Water & sanitation",
-        "ruralN": 857,
+        "ruralN": 899,
         "urbanN": 198,
-        "ruralPct": 26.9,
+        "ruralPct": 27.4,
         "urbanPct": 21.2
       },
       {
-        "cat": "Health",
-        "ruralN": 575,
-        "urbanN": 162,
-        "ruralPct": 18.1,
-        "urbanPct": 17.4
-      },
-      {
         "cat": "Other community works",
-        "ruralN": 543,
+        "ruralN": 568,
         "urbanN": 187,
-        "ruralPct": 17.1,
+        "ruralPct": 17.3,
         "urbanPct": 20.1
       },
       {
+        "cat": "Health",
+        "ruralN": 588,
+        "urbanN": 162,
+        "ruralPct": 17.9,
+        "urbanPct": 17.4
+      },
+      {
         "cat": "Roads & bridges",
-        "ruralN": 188,
+        "ruralN": 198,
         "urbanN": 148,
-        "ruralPct": 5.9,
+        "ruralPct": 6.0,
         "urbanPct": 15.9
       },
       {
         "cat": "Police & security",
-        "ruralN": 56,
+        "ruralN": 57,
         "urbanN": 32,
-        "ruralPct": 1.8,
+        "ruralPct": 1.7,
         "urbanPct": 3.4
       }
     ]
   },
   "record": {
-    "total": 4564,
+    "total": 4671,
     "statuses": {
-      "approved": 3090,
-      "completed": 1103,
+      "approved": 3189,
+      "completed": 1111,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 312,
       "stalled": 10,
       "unknown": 1
     },
-    "completedPct": 24.2,
-    "approvedPct": 67.9,
+    "completedPct": 23.8,
+    "approvedPct": 68.5,
     "withPhoto": 25,
     "constituencies": 156,
     "provinces": 10
