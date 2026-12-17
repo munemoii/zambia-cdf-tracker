@@ -84039,7 +84039,7 @@ window.CDF_DATA = {
       {
         "name": "Northern",
         "province": "Northern",
-        "totalProjects": 292,
+        "totalProjects": 293,
         "fundingYears": {
           "2021": 8,
           "2022": 67,
@@ -85665,11 +85665,11 @@ window.CDF_DATA = {
           {
             "name": "Kasama Central",
             "url": "constituencies/kasama-central.html",
-            "count": 24,
+            "count": 25,
             "budgetM": 26.41,
             "statusCounts": {
               "ongoing": 14,
-              "completed": 4,
+              "completed": 5,
               "approved": 5,
               "stalled": 1
             },
@@ -86177,6 +86177,27 @@ window.CDF_DATA = {
                   "date": "2024-03-28"
                 },
                 "fundingYear": 2023
+              },
+              {
+                "id": 4760,
+                "url": "projects/4760-zambia-agency-for-persons-with-disabilities-zapd-office.html",
+                "name": "Zambia Agency for Persons with Disabilities (ZAPD) Office",
+                "ward": null,
+                "component": "community",
+                "category": "administration",
+                "contractor": null,
+                "budgetM": null,
+                "status": "completed",
+                "completionPct": null,
+                "photo": null,
+                "note": "Handed over on 3 December 2026, per Kasama Municipal Council. The council states the office was built through CDF and values it at approximately K1.1 million; that figure is the council's approximate value, so no cost is carried as a published figure. The council's handover post notes the contractor still had minor works to complete at the handover. This is the project on which Government, through MLGRD, admitted negligence and waste of public funds on 10 December 2026 (see Developments).",
+                "source": {
+                  "publisher": "Kasama Municipal Council",
+                  "title": "KASAMA HANDS OVER K1.1 MILLION ZAPD OFFICE BUILT THROUGH CDF",
+                  "url": "https://www.facebook.com/KasamaMunicipalCouncil/posts/pfbid0ZGL8kW1VnbD2hTxjkUPRiA8u9tb9gyP9R2fRr9FZQRSuqCDwTCPT76rWaeiDDapfl",
+                  "date": "2026-12-03"
+                },
+                "fundingYear": null
               }
             ]
           },
@@ -106145,7 +106166,7 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4671,
+    "totalProjects": 4672,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
@@ -106274,12 +106295,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Northern",
-        "tracked": 292,
-        "completed": 79,
+        "tracked": 293,
+        "completed": 80,
         "underway": 40,
         "approved": 170,
         "other": 3,
-        "completedPct": 27.1,
+        "completedPct": 27.3,
         "ruralPct": 77.7,
         "urbanPct": 22.3
       },
@@ -106401,8 +106422,8 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3287,
-        "completed": 907,
+        "projects": 3288,
+        "completed": 908,
         "pct": 27.6
       },
       {
@@ -106432,12 +106453,12 @@ window.CDF_DATA = {
         "cat": "Water & sanitation",
         "ruralN": 899,
         "urbanN": 198,
-        "ruralPct": 27.4,
+        "ruralPct": 27.3,
         "urbanPct": 21.2
       },
       {
         "cat": "Other community works",
-        "ruralN": 568,
+        "ruralN": 569,
         "urbanN": 187,
         "ruralPct": 17.3,
         "urbanPct": 20.1
@@ -106466,10 +106487,10 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4671,
+    "total": 4672,
     "statuses": {
       "approved": 3189,
-      "completed": 1111,
+      "completed": 1112,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 312,

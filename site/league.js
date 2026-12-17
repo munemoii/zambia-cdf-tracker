@@ -2,11 +2,11 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4671,
-  "attributed": 4459,
+  "totalProjects": 4672,
+  "attributed": 4460,
   "unattributed": 212,
   "councils": 113,
-  "councilCompleted": 986
+  "councilCompleted": 987
  },
  "councils": [
   {
@@ -205,27 +205,6 @@ window.CDF_LEAGUE = {
    "rank": 11
   },
   {
-   "council": "Kasama Municipal Council",
-   "named": 59,
-   "completed": 6,
-   "statusPct": 100,
-   "yearPct": 98,
-   "amountPct": 95,
-   "composite": 97.7,
-   "latest": "2026-09-01",
-   "constituencies": [
-    {
-     "name": "Kasama Central",
-     "slug": "kasama-central"
-    },
-    {
-     "name": "Lukashya",
-     "slug": "lukashya"
-    }
-   ],
-   "rank": 12
-  },
-  {
    "council": "Chililabombwe Municipal Council",
    "named": 25,
    "completed": 2,
@@ -238,6 +217,27 @@ window.CDF_LEAGUE = {
     {
      "name": "Chililabombwe",
      "slug": "chililabombwe"
+    }
+   ],
+   "rank": 12
+  },
+  {
+   "council": "Kasama Municipal Council",
+   "named": 60,
+   "completed": 7,
+   "statusPct": 100,
+   "yearPct": 97,
+   "amountPct": 93,
+   "composite": 96.7,
+   "latest": "2026-12-03",
+   "constituencies": [
+    {
+     "name": "Kasama Central",
+     "slug": "kasama-central"
+    },
+    {
+     "name": "Lukashya",
+     "slug": "lukashya"
     }
    ],
    "rank": 13

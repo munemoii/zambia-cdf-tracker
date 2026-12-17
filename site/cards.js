@@ -2428,8 +2428,8 @@ window.CDF_CARDS = {
    "neverStarted": 4
   },
   "published": {
-   "named": 24,
-   "completed": 4,
+   "named": 25,
+   "completed": 5,
    "inProgress": 14,
    "approved": 5,
    "stalled": 1,
