@@ -2,8 +2,8 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_DATA = {
   "meta": {
-    "snapshotDate": "18 December 2026",
-    "lastChecked": "18 December 2026"
+    "snapshotDate": "19 December 2026",
+    "lastChecked": "19 December 2026"
   },
   "years": [
     {
