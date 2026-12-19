@@ -2,11 +2,11 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4674,
-  "attributed": 4462,
+  "totalProjects": 4675,
+  "attributed": 4463,
   "unattributed": 212,
   "councils": 113,
-  "councilCompleted": 989
+  "councilCompleted": 991
  },
  "councils": [
   {
@@ -742,6 +742,40 @@ window.CDF_LEAGUE = {
    "rank": 40
   },
   {
+   "council": "Chipangali Town Council",
+   "named": 10,
+   "completed": 8,
+   "statusPct": 100,
+   "yearPct": 70,
+   "amountPct": 70,
+   "composite": 80.0,
+   "latest": "2026-08-31",
+   "constituencies": [
+    {
+     "name": "Chipangali",
+     "slug": "chipangali"
+    }
+   ],
+   "rank": 41
+  },
+  {
+   "council": "Kazungula Town Council",
+   "named": 40,
+   "completed": 20,
+   "statusPct": 100,
+   "yearPct": 55,
+   "amountPct": 80,
+   "composite": 78.3,
+   "latest": null,
+   "constituencies": [
+    {
+     "name": "Katombola",
+     "slug": "katombola"
+    }
+   ],
+   "rank": 42
+  },
+  {
    "council": "Chibombo Town Council",
    "named": 18,
    "completed": 18,
@@ -760,7 +794,7 @@ window.CDF_LEAGUE = {
      "slug": "keembe"
     }
    ],
-   "rank": 41
+   "rank": 43
   },
   {
    "council": "Solwezi Municipal Council",
@@ -777,7 +811,7 @@ window.CDF_LEAGUE = {
      "slug": "solwezi-central"
     }
    ],
-   "rank": 42
+   "rank": 44
   },
   {
    "council": "Kaoma Town Council",
@@ -794,7 +828,7 @@ window.CDF_LEAGUE = {
      "slug": "mangango"
     }
    ],
-   "rank": 43
+   "rank": 45
   },
   {
    "council": "Kafue Town Council",
@@ -811,24 +845,7 @@ window.CDF_LEAGUE = {
      "slug": "kafue"
     }
    ],
-   "rank": 44
-  },
-  {
-   "council": "Kazungula Town Council",
-   "named": 40,
-   "completed": 20,
-   "statusPct": 100,
-   "yearPct": 52,
-   "amountPct": 80,
-   "composite": 77.3,
-   "latest": null,
-   "constituencies": [
-    {
-     "name": "Katombola",
-     "slug": "katombola"
-    }
-   ],
-   "rank": 45
+   "rank": 46
   },
   {
    "council": "Masaiti Town Council",
@@ -849,7 +866,7 @@ window.CDF_LEAGUE = {
      "slug": "masaiti"
     }
    ],
-   "rank": 46
+   "rank": 47
   },
   {
    "council": "Mbala Municipal Council",
@@ -866,7 +883,7 @@ window.CDF_LEAGUE = {
      "slug": "mbala"
     }
    ],
-   "rank": 47
+   "rank": 48
   },
   {
    "council": "Chinsali Municipal Council",
@@ -883,7 +900,7 @@ window.CDF_LEAGUE = {
      "slug": "chinsali"
     }
    ],
-   "rank": 48
+   "rank": 49
   },
   {
    "council": "Nsama Town Council",
@@ -900,7 +917,7 @@ window.CDF_LEAGUE = {
      "slug": "chimbamilonga"
     }
    ],
-   "rank": 49
+   "rank": 50
   },
   {
    "council": "Kabompo Town Council",
@@ -917,7 +934,7 @@ window.CDF_LEAGUE = {
      "slug": "kabompo"
     }
    ],
-   "rank": 50
+   "rank": 51
   },
   {
    "council": "Kalabo Town Council",
@@ -936,23 +953,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Liuwa",
      "slug": "liuwa"
-    }
-   ],
-   "rank": 51
-  },
-  {
-   "council": "Chipangali Town Council",
-   "named": 9,
-   "completed": 6,
-   "statusPct": 100,
-   "yearPct": 56,
-   "amountPct": 67,
-   "composite": 74.3,
-   "latest": "2026-06-26",
-   "constituencies": [
-    {
-     "name": "Chipangali",
-     "slug": "chipangali"
     }
    ],
    "rank": 52
@@ -1229,6 +1229,23 @@ window.CDF_LEAGUE = {
    "rank": 67
   },
   {
+   "council": "Namwala Town Council",
+   "named": 35,
+   "completed": 22,
+   "statusPct": 100,
+   "yearPct": 91,
+   "amountPct": 9,
+   "composite": 66.7,
+   "latest": "2026-02-23",
+   "constituencies": [
+    {
+     "name": "Namwala",
+     "slug": "namwala"
+    }
+   ],
+   "rank": 68
+  },
+  {
    "council": "Kawambwa Town Council",
    "named": 23,
    "completed": 0,
@@ -1247,7 +1264,7 @@ window.CDF_LEAGUE = {
      "slug": "pambashe"
     }
    ],
-   "rank": 68
+   "rank": 69
   },
   {
    "council": "Samfya Town Council",
@@ -1264,7 +1281,7 @@ window.CDF_LEAGUE = {
      "slug": "bangweulu"
     }
    ],
-   "rank": 69
+   "rank": 70
   },
   {
    "council": "Luwingu Town Council",
@@ -1281,7 +1298,7 @@ window.CDF_LEAGUE = {
      "slug": "lubansenshi"
     }
    ],
-   "rank": 70
+   "rank": 71
   },
   {
    "council": "Chilubi Town Council",
@@ -1298,7 +1315,7 @@ window.CDF_LEAGUE = {
      "slug": "chilubi"
     }
    ],
-   "rank": 71
+   "rank": 72
   },
   {
    "council": "Nchelenge Town Council",
@@ -1315,7 +1332,7 @@ window.CDF_LEAGUE = {
      "slug": "nchelenge"
     }
    ],
-   "rank": 72
+   "rank": 73
   },
   {
    "council": "Chifunabuli Town Council",
@@ -1332,7 +1349,7 @@ window.CDF_LEAGUE = {
      "slug": "chifunabuli"
     }
    ],
-   "rank": 73
+   "rank": 74
   },
   {
    "council": "Ngabwe Town Council",
@@ -1349,7 +1366,7 @@ window.CDF_LEAGUE = {
      "slug": "lufubu"
     }
    ],
-   "rank": 74
+   "rank": 75
   },
   {
    "council": "Chama Town Council",
@@ -1370,7 +1387,7 @@ window.CDF_LEAGUE = {
      "slug": "chama-south"
     }
    ],
-   "rank": 75
+   "rank": 76
   },
   {
    "council": "Mporokoso Town Council",
@@ -1387,7 +1404,7 @@ window.CDF_LEAGUE = {
      "slug": "mporokoso"
     }
    ],
-   "rank": 76
+   "rank": 77
   },
   {
    "council": "Chipili Town Council",
@@ -1404,7 +1421,7 @@ window.CDF_LEAGUE = {
      "slug": "chipili"
     }
    ],
-   "rank": 77
+   "rank": 78
   },
   {
    "council": "Monze Town Council",
@@ -1427,23 +1444,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Moomba",
      "slug": "moomba"
-    }
-   ],
-   "rank": 78
-  },
-  {
-   "council": "Namwala Town Council",
-   "named": 35,
-   "completed": 22,
-   "statusPct": 100,
-   "yearPct": 89,
-   "amountPct": 9,
-   "composite": 66.0,
-   "latest": "2026-02-23",
-   "constituencies": [
-    {
-     "name": "Namwala",
-     "slug": "namwala"
     }
    ],
    "rank": 79

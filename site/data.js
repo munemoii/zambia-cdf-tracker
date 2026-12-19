@@ -5944,15 +5944,15 @@ window.CDF_DATA = {
       {
         "name": "Eastern",
         "province": "Eastern",
-        "totalProjects": 788,
+        "totalProjects": 789,
         "fundingYears": {
           "2022": 139,
           "2023": 57,
-          "2024": 129,
+          "2024": 131,
           "2025": 221,
           "2026": 153
         },
-        "fundingYearKnown": 699,
+        "fundingYearKnown": 701,
         "constituencies": [
           {
             "name": "Chadiza",
@@ -8505,13 +8505,34 @@ window.CDF_DATA = {
           {
             "name": "Chipangali",
             "url": "constituencies/chipangali.html",
-            "count": 9,
-            "budgetM": 6.85,
+            "count": 10,
+            "budgetM": 7.45,
             "statusCounts": {
-              "ongoing": 3,
-              "completed": 6
+              "completed": 8,
+              "ongoing": 2
             },
             "projects": [
+              {
+                "id": 4763,
+                "url": "projects/4763-ablution-block-and-water-reticulation-system-at-nyauzi-health-post.html",
+                "name": "Ablution Block and Water Reticulation System at Nyauzi Health Post",
+                "ward": "Rukuzye",
+                "component": "community",
+                "category": "sanitation",
+                "contractor": null,
+                "budgetM": 0.6,
+                "status": "completed",
+                "completionPct": 100.0,
+                "photo": null,
+                "note": "Landed 2026-12-19 (Daily Blitz): Chipangali Town Council's status report 'STATUS OF PROJECTS AS AT 31ST AUGUST, 2026' (source 764, read firsthand by the coordinator) lists, in its 'STATUS OF ON-GOING 2024 CDF COMMUNITY PROJECTS' section, 'Construction of Ablution block and water reticulation at Nyauzi Health Post', Rukuzye Ward, at K600,000.00, '100% completed' — plain official proof of a completed 2024 CDF project; a published completion also implies the project was approved. The report names no contractor for this row, so none is published. This is the Nyauzi element of the held six-facility bundle row in eastern/held.csv, landed as its own row on the Sisinje (2026-12-04) element precedent; the bundle itself stays held for the remaining facilities (Mikunkhu, Kapatamoyo, Nguluwe, Changoma) and its unproved combined scope.",
+                "source": {
+                  "publisher": "Chipangali Town Council",
+                  "title": "STATUS OF PROJECTS AS AT 31ST AUGUST, 2026 (council status report PDF)",
+                  "url": "http://www.chipangalicouncil.gov.zm/wp-content/uploads/2026/09/STAUTUS-OF-ALL-COMMUNITY-PROJECTS-SEPTEMBER-2026.pdf",
+                  "date": "2026-08-31"
+                },
+                "fundingYear": 2024
+              },
               {
                 "id": 4571,
                 "url": "projects/4571-ablution-block-at-mkanda-local-court.html",
@@ -8563,17 +8584,17 @@ window.CDF_DATA = {
                 "category": "sanitation",
                 "contractor": null,
                 "budgetM": 0.5979,
-                "status": "ongoing",
-                "completionPct": 95.0,
+                "status": "completed",
+                "completionPct": 100.0,
                 "photo": null,
-                "note": "Landed 2026-12-04 (Daily Blitz): Chipangali Town Council's article 'UPDATE ON THE CONSTRUCTION OF THE ABLUTION BLOCK AT SISINJE HEALTH POST' (?p=4245), read in full on the coordinator's live-browser leg, states: 'The ablution block at Sisinje Health Post in Sisinje Ward is being constructed at a cost of K597,890.00 and is currently at 95 percent completion', and 'The project, funded under the Constituency Development Fund (CDF), includes the construction of 1X3 and 1X2 ablution blocks, installation of a 5,000-litre water tank, and the construction of a septic tank and soak away.' The article states no funding year and no contractor, so none is published. The held six-facility bundle row 'Construction of Ablution Block and Water Reticulation Systems at Mikunkhu and Kapatamoyo and Nguluwe and Nyauzi and Sisinje and Changoma Health Facilities' (eastern/held.csv) stays held for the other five facilities and its unproved combined scope.",
+                "note": "Landed 2026-12-04 (Daily Blitz): Chipangali Town Council's article 'UPDATE ON THE CONSTRUCTION OF THE ABLUTION BLOCK AT SISINJE HEALTH POST' (?p=4245), read in full on the coordinator's live-browser leg, states: 'The ablution block at Sisinje Health Post in Sisinje Ward is being constructed at a cost of K597,890.00 and is currently at 95 percent completion', and 'The project, funded under the Constituency Development Fund (CDF), includes the construction of 1X3 and 1X2 ablution blocks, installation of a 5,000-litre water tank, and the construction of a septic tank and soak away.' The article states no funding year and no contractor, so none is published. The held six-facility bundle row 'Construction of Ablution Block and Water Reticulation Systems at Mikunkhu and Kapatamoyo and Nguluwe and Nyauzi and Sisinje and Changoma Health Facilities' (eastern/held.csv) stays held for the other five facilities and its unproved combined scope. Updated 2026-12-19 (Daily Blitz): Chipangali Town Council's status report 'STATUS OF PROJECTS AS AT 31ST AUGUST, 2026' (source 764, read firsthand by the coordinator) lists, in its 'STATUS OF ON-GOING 2024 CDF COMMUNITY PROJECTS' section, 'Construction of Ablution block and water reticulation at Sisinje Health Post' at K600,000.00, '100% completed' — so this row is now recorded as completed under the 2024 CDF. The amount carried stays K597,890.00, the cost stated in the council's project article (source 736); the status report's K600,000.00 is its stated figure for the same project.",
                 "source": {
                   "publisher": "Chipangali Town Council",
                   "title": "UPDATE ON THE CONSTRUCTION OF THE ABLUTION BLOCK AT SISINJE HEALTH POST (council article)",
                   "url": "https://www.chipangalicouncil.gov.zm/?p=4245",
                   "date": "2026-05-20"
                 },
-                "fundingYear": null
+                "fundingYear": 2024
               },
               {
                 "id": 4572,
@@ -22759,13 +22780,13 @@ window.CDF_DATA = {
         "totalProjects": 767,
         "fundingYears": {
           "2021": 2,
-          "2022": 50,
-          "2023": 53,
+          "2022": 51,
+          "2023": 54,
           "2024": 135,
           "2025": 219,
           "2026": 157
         },
-        "fundingYearKnown": 616,
+        "fundingYearKnown": 618,
         "constituencies": [
           {
             "name": "Bweengwa",
@@ -28928,14 +28949,14 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": "Funding year pinned 2026-12-19 (Daily Blitz audit): the cited source (Kazungula Town Council's update report on 2022 and 2023 CDF projects, source 281), in its 2023 CDF section, item 14, states 'Purchase of Police Vehicle — 2023 CDF — MLGRD purchased and handed over the vehicle to Kazungula Police'; the live row had left the year unpublished.",
                 "source": {
                   "publisher": "Kazungula Town Council",
                   "title": "Update on 2022 and 2023 Constituency Development Fund Projects (report on projects funded from 2021, 2022 and 2023 CDF)",
                   "url": "https://www.kazungulacouncil.gov.zm/wp-content/uploads/2024/02/UPDATE-ON-2021_2022-AND-2023-CONSTITUENCY-DEVELOPMENT-FUND-PROJECTS.pdf",
                   "date": null
                 },
-                "fundingYear": null
+                "fundingYear": 2023
               },
               {
                 "id": 1291,
@@ -36654,14 +36675,14 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": "Funding year pinned 2026-12-19 (Daily Blitz audit): the cited source (Namwala Town Council's branded-projects table, source 272) row 6 plainly states 'Chisumpule Primary School — 1X2 CRB — 2022 — Ndema', matching this row's name and ward; the live row had left the year unpublished.",
                 "source": {
                   "publisher": "Namwala Town Council",
                   "title": "Namwala brands 21 CDF community projects (completed projects 2022-2024, with CDF year and ward)",
                   "url": "https://www.namwalacouncil.gov.zm/?p=3085",
                   "date": null
                 },
-                "fundingYear": null
+                "fundingYear": 2022
               },
               {
                 "id": 1138,
@@ -106208,17 +106229,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4674,
+    "totalProjects": 4675,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
-      "2022": 602,
-      "2023": 481,
-      "2024": 708,
+      "2022": 603,
+      "2023": 482,
+      "2024": 710,
       "2025": 1250,
       "2026": 722
     },
-    "fundingYearKnown": 3776
+    "fundingYearKnown": 3780
   },
   "people": {
     "bursaries": [
@@ -106315,12 +106336,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Eastern",
-        "tracked": 788,
-        "completed": 115,
-        "underway": 57,
+        "tracked": 789,
+        "completed": 117,
+        "underway": 56,
         "approved": 616,
         "other": 0,
-        "completedPct": 14.6,
+        "completedPct": 14.8,
         "ruralPct": 83.2,
         "urbanPct": 16.8
       },
@@ -106464,9 +106485,9 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3288,
-        "completed": 908,
-        "pct": 27.6
+        "projects": 3289,
+        "completed": 910,
+        "pct": 27.7
       },
       {
         "label": "Urban provinces",
@@ -106493,9 +106514,9 @@ window.CDF_DATA = {
       },
       {
         "cat": "Water & sanitation",
-        "ruralN": 899,
+        "ruralN": 900,
         "urbanN": 198,
-        "ruralPct": 27.3,
+        "ruralPct": 27.4,
         "urbanPct": 21.2
       },
       {
@@ -106529,17 +106550,17 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4674,
+    "total": 4675,
     "statuses": {
       "approved": 3189,
-      "completed": 1114,
+      "completed": 1116,
       "funded": 10,
       "in_progress": 38,
-      "ongoing": 312,
+      "ongoing": 311,
       "stalled": 10,
       "unknown": 1
     },
-    "completedPct": 23.8,
+    "completedPct": 23.9,
     "approvedPct": 68.4,
     "withPhoto": 25,
     "constituencies": 156,
