@@ -763,9 +763,9 @@ window.CDF_LEAGUE = {
    "named": 40,
    "completed": 20,
    "statusPct": 100,
-   "yearPct": 55,
+   "yearPct": 58,
    "amountPct": 80,
-   "composite": 78.3,
+   "composite": 79.3,
    "latest": null,
    "constituencies": [
     {

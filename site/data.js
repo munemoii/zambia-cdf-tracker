@@ -22781,12 +22781,12 @@ window.CDF_DATA = {
         "fundingYears": {
           "2021": 2,
           "2022": 51,
-          "2023": 54,
+          "2023": 55,
           "2024": 135,
           "2025": 219,
           "2026": 157
         },
-        "fundingYearKnown": 618,
+        "fundingYearKnown": 619,
         "constituencies": [
           {
             "name": "Bweengwa",
@@ -28697,14 +28697,14 @@ window.CDF_DATA = {
                 "status": "ongoing",
                 "completionPct": 25.0,
                 "photo": null,
-                "note": null,
+                "note": " Funding year pinned 2026-12-20 (Daily Blitz audit): the cited Kazungula Town Council report (source 281), in its 'REPORT ON PROJECTS IN KAZUNGULA DISTRICT FUNDED FROM 2023 CDF' section, lists this project as 'Construction of a maternity Annex at Chinkonzya Rural Health Center — 2023 CDF — 745,889.43 — Gemasy Epignosis Enterprises Ltd — Simango — 25%' — so the funding year is 2023. Coordinator re-read the source PDF firsthand before pinning.",
                 "source": {
                   "publisher": "Kazungula Town Council",
                   "title": "Update on 2022 and 2023 Constituency Development Fund Projects (report on projects funded from 2021, 2022 and 2023 CDF)",
                   "url": "https://www.kazungulacouncil.gov.zm/wp-content/uploads/2024/02/UPDATE-ON-2021_2022-AND-2023-CONSTITUENCY-DEVELOPMENT-FUND-PROJECTS.pdf",
                   "date": null
                 },
-                "fundingYear": null
+                "fundingYear": 2023
               },
               {
                 "id": 1314,
@@ -52340,7 +52340,7 @@ window.CDF_DATA = {
             "name": "Ndola Central",
             "url": "constituencies/ndola-central.html",
             "count": 39,
-            "budgetM": 27.73,
+            "budgetM": 28.93,
             "statusCounts": {
               "ongoing": 1,
               "approved": 30,
@@ -52859,11 +52859,11 @@ window.CDF_DATA = {
                 "component": "community",
                 "category": "infrastructure",
                 "contractor": null,
-                "budgetM": null,
+                "budgetM": 1.2,
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": " Amount pinned 2026-12-20 (Daily Blitz audit retry): the cited Ndola City Council article (source 617, 'Five CDF Projects Commissioned in Ndola Central Constituency'), read in full on the coordinator's live-browser retry leg (the text route cannot reach this host), states the Kwabunga footbridge 'has been completed at a cost of K1,200,000' — so the project cost is recorded as K1,200,000. The article names Twapia among the areas the footbridge connects; the ward carried (Twapia) is unchanged.",
                 "source": {
                   "publisher": "Ndola City Council",
                   "title": "Five CDF Projects Commissioned in Ndola Central Constituency",
@@ -106234,12 +106234,12 @@ window.CDF_DATA = {
       "2020": 2,
       "2021": 11,
       "2022": 603,
-      "2023": 482,
+      "2023": 483,
       "2024": 710,
       "2025": 1250,
       "2026": 722
     },
-    "fundingYearKnown": 3780
+    "fundingYearKnown": 3781
   },
   "people": {
     "bursaries": [
