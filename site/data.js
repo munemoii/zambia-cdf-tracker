@@ -84106,12 +84106,12 @@ window.CDF_DATA = {
         "fundingYears": {
           "2021": 8,
           "2022": 67,
-          "2023": 43,
+          "2023": 44,
           "2024": 28,
           "2025": 56,
           "2026": 50
         },
-        "fundingYearKnown": 252,
+        "fundingYearKnown": 253,
         "constituencies": [
           {
             "name": "Chilubi",
@@ -89435,14 +89435,14 @@ window.CDF_DATA = {
                 "status": "completed",
                 "completionPct": null,
                 "photo": null,
-                "note": null,
+                "note": " Funding year pinned 2026-12-23 (Daily Blitz audit): the cited Mbala Municipal Council Newsletter (Issue 1, 2023; source 131), article 'New Drainage Constructed at Mbulu Secondary School', states the council 'has constructed a new drainage at Mbulu Secondary School under the 2023 Disaster Management Component of Constituency Development Fund' at 'a total cost of K673,767.19' — matching the live budget exactly — so the funding year is 2023. Coordinator re-read the source PDF firsthand before pinning.",
                 "source": {
                   "publisher": "Mbala Municipal Council",
                   "title": "Mbala Municipal Council Newsletter, Issue 1 2023",
                   "url": "https://www.mbalacouncil.gov.zm/wp-content/uploads/2023/12/MBALA-MUNICIPAL-COUNCIL-NEWSLETTER-1.pdf",
                   "date": "2023"
                 },
-                "fundingYear": null
+                "fundingYear": 2023
               },
               {
                 "id": 1799,
@@ -106234,12 +106234,12 @@ window.CDF_DATA = {
       "2020": 2,
       "2021": 11,
       "2022": 603,
-      "2023": 483,
+      "2023": 484,
       "2024": 710,
       "2025": 1250,
       "2026": 722
     },
-    "fundingYearKnown": 3781
+    "fundingYearKnown": 3782
   },
   "people": {
     "bursaries": [

@@ -759,6 +759,23 @@ window.CDF_LEAGUE = {
    "rank": 41
   },
   {
+   "council": "Mbala Municipal Council",
+   "named": 10,
+   "completed": 7,
+   "statusPct": 100,
+   "yearPct": 80,
+   "amountPct": 60,
+   "composite": 80.0,
+   "latest": "2023",
+   "constituencies": [
+    {
+     "name": "Mbala",
+     "slug": "mbala"
+    }
+   ],
+   "rank": 42
+  },
+  {
    "council": "Kazungula Town Council",
    "named": 40,
    "completed": 20,
@@ -773,7 +790,7 @@ window.CDF_LEAGUE = {
      "slug": "katombola"
     }
    ],
-   "rank": 42
+   "rank": 43
   },
   {
    "council": "Chibombo Town Council",
@@ -794,7 +811,7 @@ window.CDF_LEAGUE = {
      "slug": "keembe"
     }
    ],
-   "rank": 43
+   "rank": 44
   },
   {
    "council": "Solwezi Municipal Council",
@@ -811,7 +828,7 @@ window.CDF_LEAGUE = {
      "slug": "solwezi-central"
     }
    ],
-   "rank": 44
+   "rank": 45
   },
   {
    "council": "Kaoma Town Council",
@@ -828,7 +845,7 @@ window.CDF_LEAGUE = {
      "slug": "mangango"
     }
    ],
-   "rank": 45
+   "rank": 46
   },
   {
    "council": "Kafue Town Council",
@@ -845,7 +862,7 @@ window.CDF_LEAGUE = {
      "slug": "kafue"
     }
    ],
-   "rank": 46
+   "rank": 47
   },
   {
    "council": "Masaiti Town Council",
@@ -864,23 +881,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Masaiti",
      "slug": "masaiti"
-    }
-   ],
-   "rank": 47
-  },
-  {
-   "council": "Mbala Municipal Council",
-   "named": 10,
-   "completed": 7,
-   "statusPct": 100,
-   "yearPct": 70,
-   "amountPct": 60,
-   "composite": 76.7,
-   "latest": "2023",
-   "constituencies": [
-    {
-     "name": "Mbala",
-     "slug": "mbala"
     }
    ],
    "rank": 48
