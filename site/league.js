@@ -2,11 +2,11 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4675,
-  "attributed": 4463,
+  "totalProjects": 4671,
+  "attributed": 4459,
   "unattributed": 212,
   "councils": 113,
-  "councilCompleted": 991
+  "councilCompleted": 987
  },
  "councils": [
   {
@@ -530,6 +530,27 @@ window.CDF_LEAGUE = {
    "rank": 28
   },
   {
+   "council": "Serenje Town Council",
+   "named": 112,
+   "completed": 37,
+   "statusPct": 100,
+   "yearPct": 79,
+   "amountPct": 71,
+   "composite": 83.3,
+   "latest": "2025-11",
+   "constituencies": [
+    {
+     "name": "Muchinga",
+     "slug": "muchinga"
+    },
+    {
+     "name": "Serenje",
+     "slug": "serenje"
+    }
+   ],
+   "rank": 29
+  },
+  {
    "council": "Chirundu Town Council",
    "named": 4,
    "completed": 2,
@@ -544,7 +565,7 @@ window.CDF_LEAGUE = {
      "slug": "chirundu"
     }
    ],
-   "rank": 29
+   "rank": 30
   },
   {
    "council": "Mungwi Town Council",
@@ -561,7 +582,7 @@ window.CDF_LEAGUE = {
      "slug": "malole"
     }
    ],
-   "rank": 30
+   "rank": 31
   },
   {
    "council": "Lufwanyama Town Council",
@@ -576,27 +597,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Lufwanyama",
      "slug": "lufwanyama"
-    }
-   ],
-   "rank": 31
-  },
-  {
-   "council": "Serenje Town Council",
-   "named": 116,
-   "completed": 41,
-   "statusPct": 100,
-   "yearPct": 79,
-   "amountPct": 69,
-   "composite": 82.7,
-   "latest": "2025-11",
-   "constituencies": [
-    {
-     "name": "Muchinga",
-     "slug": "muchinga"
-    },
-    {
-     "name": "Serenje",
-     "slug": "serenje"
     }
    ],
    "rank": 32

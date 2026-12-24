@@ -327,13 +327,13 @@ window.CDF_CARDS = {
    "neverStarted": 5
   },
   "published": {
-   "named": 58,
-   "completed": 29,
+   "named": 54,
+   "completed": 25,
    "inProgress": 0,
    "approved": 29,
    "stalled": 0,
    "notStated": 0,
-   "held": 0
+   "held": 4
   },
   "publishers": [
    "Serenje Town Council",

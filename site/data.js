@@ -53608,15 +53608,15 @@ window.CDF_DATA = {
       {
         "name": "Central",
         "province": "Central",
-        "totalProjects": 564,
+        "totalProjects": 560,
         "fundingYears": {
           "2022": 86,
           "2023": 32,
-          "2024": 69,
+          "2024": 66,
           "2025": 201,
           "2026": 71
         },
-        "fundingYearKnown": 459,
+        "fundingYearKnown": 456,
         "constituencies": [
           {
             "name": "Bwacha",
@@ -64418,10 +64418,10 @@ window.CDF_DATA = {
           {
             "name": "Serenje",
             "url": "constituencies/serenje.html",
-            "count": 58,
+            "count": 54,
             "budgetM": 30.57,
             "statusCounts": {
-              "completed": 29,
+              "completed": 25,
               "approved": 29
             },
             "projects": [
@@ -65266,27 +65266,6 @@ window.CDF_DATA = {
                 "fundingYear": 2024
               },
               {
-                "id": 4653,
-                "url": "projects/4653-rehabilitation-of-water-point-at-chilisha-community.html",
-                "name": "Rehabilitation of Water Point at Chilisha Community",
-                "ward": "Ibolelo",
-                "component": "community",
-                "category": "water",
-                "contractor": null,
-                "budgetM": null,
-                "status": "completed",
-                "completionPct": null,
-                "photo": null,
-                "note": " Ward and funding year pinned 2026-12-24 (Blitz Confirm pass 48): the Serenje Town Council Minutes July 2025 (source 649), minute PWD&RE/108/06/25 table 'CDF-Serenje Central', list this site under the ward cell Ibolelo (merged across its row group), status Rehabilitated, under the 2024 CDF allocation stated in the minute's introduction — read first-hand this pass from the Wayback Machine's archived copy of the cited PDF (capture 2026-01-14), the live council site being unreachable (TLS certificate mismatch). Status completed stands on the same table.",
-                "source": {
-                  "publisher": "Serenje Town Council",
-                  "title": "Serenje Town Council Minutes July 2025 (incl. PWD&RE/105-110/06/25 CDF updates)",
-                  "url": "https://www.serenjecouncil.gov.zm/wp-content/uploads/2025/11/SERENJE-TOWN-COUNCIL-MINUTES-JULY-2025.pdf",
-                  "date": "2025-07"
-                },
-                "fundingYear": 2024
-              },
-              {
                 "id": 3832,
                 "url": "projects/3832-rehabilitation-of-water-point-at-chinsobwe-school.html",
                 "name": "Rehabilitation of Water Point at Chinsobwe School",
@@ -65392,27 +65371,6 @@ window.CDF_DATA = {
                 "fundingYear": 2024
               },
               {
-                "id": 4656,
-                "url": "projects/4656-rehabilitation-of-water-point-at-kalilanama-school.html",
-                "name": "Rehabilitation of Water Point at Kalilanama School",
-                "ward": null,
-                "component": "community",
-                "category": "water",
-                "contractor": null,
-                "budgetM": null,
-                "status": "completed",
-                "completionPct": null,
-                "photo": null,
-                "note": null,
-                "source": {
-                  "publisher": "Serenje Town Council",
-                  "title": "Serenje Town Council Minutes July 2025 (incl. PWD&RE/105-110/06/25 CDF updates)",
-                  "url": "https://www.serenjecouncil.gov.zm/wp-content/uploads/2025/11/SERENJE-TOWN-COUNCIL-MINUTES-JULY-2025.pdf",
-                  "date": "2025-07"
-                },
-                "fundingYear": null
-              },
-              {
                 "id": 3833,
                 "url": "projects/3833-rehabilitation-of-water-point-at-makopa-school.html",
                 "name": "Rehabilitation of Water Point at Makopa School",
@@ -65425,27 +65383,6 @@ window.CDF_DATA = {
                 "completionPct": null,
                 "photo": null,
                 "note": "Ward pinned 2026-11-11 (Daily Blitz audit arm; coordinator re-verified via live browser): cited source 649 (Serenje Town Council Minutes, July 2025), minute PWD&RE/108/06/25 'Rehabilitation of Existing Water Points', table headed 'CDF-Serenje Central' (SN | NAME | WARD | STATUS), row 4 reads 'Makopa School | Mbaswa | Rehabilitated', in a section reporting rehabilitation of water points in Serenje Constituency using the 2024 CDF allocation. The ward was previously unpublished on this row.",
-                "source": {
-                  "publisher": "Serenje Town Council",
-                  "title": "Serenje Town Council Minutes July 2025 (incl. PWD&RE/105-110/06/25 CDF updates)",
-                  "url": "https://www.serenjecouncil.gov.zm/wp-content/uploads/2025/11/SERENJE-TOWN-COUNCIL-MINUTES-JULY-2025.pdf",
-                  "date": "2025-07"
-                },
-                "fundingYear": 2024
-              },
-              {
-                "id": 4654,
-                "url": "projects/4654-rehabilitation-of-water-point-at-makopa-school.html",
-                "name": "Rehabilitation of Water Point at Makopa School",
-                "ward": "Mbaswa",
-                "component": "community",
-                "category": "water",
-                "contractor": null,
-                "budgetM": null,
-                "status": "completed",
-                "completionPct": null,
-                "photo": null,
-                "note": " Ward and funding year pinned 2026-12-24 (Blitz Confirm pass 48): the Serenje Town Council Minutes July 2025 (source 649), minute PWD&RE/108/06/25 table 'CDF-Serenje Central', list this site under the ward cell Mbaswa (merged across its row group), status Rehabilitated, under the 2024 CDF allocation stated in the minute's introduction — read first-hand this pass from the Wayback Machine's archived copy of the cited PDF (capture 2026-01-14), the live council site being unreachable (TLS certificate mismatch). Status completed stands on the same table.",
                 "source": {
                   "publisher": "Serenje Town Council",
                   "title": "Serenje Town Council Minutes July 2025 (incl. PWD&RE/105-110/06/25 CDF updates)",
@@ -65488,27 +65425,6 @@ window.CDF_DATA = {
                 "completionPct": null,
                 "photo": null,
                 "note": "Ward pinned 2026-11-17 (Daily Blitz audit arm; coordinator live-browser retry read the source firsthand): cited source 649 (Serenje Town Council Minutes, July 2025), minute PWD&RE/108/06/25, table of water points rehabilitated in Serenje Central using the 2024 CDF allocation, row 5: 'Mbaswa School | Mbaswa | Rehabilitated'. The ward was previously unpublished on this row.",
-                "source": {
-                  "publisher": "Serenje Town Council",
-                  "title": "Serenje Town Council Minutes July 2025 (incl. PWD&RE/105-110/06/25 CDF updates)",
-                  "url": "https://www.serenjecouncil.gov.zm/wp-content/uploads/2025/11/SERENJE-TOWN-COUNCIL-MINUTES-JULY-2025.pdf",
-                  "date": "2025-07"
-                },
-                "fundingYear": 2024
-              },
-              {
-                "id": 4655,
-                "url": "projects/4655-rehabilitation-of-water-point-at-mbaswa-school.html",
-                "name": "Rehabilitation of Water Point at Mbaswa School",
-                "ward": "Mbaswa",
-                "component": "community",
-                "category": "water",
-                "contractor": null,
-                "budgetM": null,
-                "status": "completed",
-                "completionPct": null,
-                "photo": null,
-                "note": " Ward and funding year pinned 2026-12-24 (Blitz Confirm pass 48): the Serenje Town Council Minutes July 2025 (source 649), minute PWD&RE/108/06/25 table 'CDF-Serenje Central', list this site under the ward cell Mbaswa (merged across its row group), status Rehabilitated, under the 2024 CDF allocation stated in the minute's introduction — read first-hand this pass from the Wayback Machine's archived copy of the cited PDF (capture 2026-01-14), the live council site being unreachable (TLS certificate mismatch). Status completed stands on the same table.",
                 "source": {
                   "publisher": "Serenje Town Council",
                   "title": "Serenje Town Council Minutes July 2025 (incl. PWD&RE/105-110/06/25 CDF updates)",
@@ -106229,17 +106145,17 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4675,
+    "totalProjects": 4671,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
       "2022": 603,
       "2023": 484,
-      "2024": 713,
+      "2024": 710,
       "2025": 1250,
       "2026": 722
     },
-    "fundingYearKnown": 3785
+    "fundingYearKnown": 3782
   },
   "people": {
     "bursaries": [
@@ -106369,12 +106285,12 @@ window.CDF_DATA = {
       },
       {
         "name": "Central",
-        "tracked": 564,
-        "completed": 134,
+        "tracked": 560,
+        "completed": 130,
         "underway": 15,
         "approved": 415,
         "other": 0,
-        "completedPct": 23.8,
+        "completedPct": 23.2,
         "ruralPct": 76.6,
         "urbanPct": 23.4
       },
@@ -106485,9 +106401,9 @@ window.CDF_DATA = {
       {
         "label": "Rural provinces",
         "provinces": 7,
-        "projects": 3289,
-        "completed": 910,
-        "pct": 27.7
+        "projects": 3285,
+        "completed": 906,
+        "pct": 27.6
       },
       {
         "label": "Urban provinces",
@@ -106514,9 +106430,9 @@ window.CDF_DATA = {
       },
       {
         "cat": "Water & sanitation",
-        "ruralN": 900,
+        "ruralN": 896,
         "urbanN": 198,
-        "ruralPct": 27.4,
+        "ruralPct": 27.3,
         "urbanPct": 21.2
       },
       {
@@ -106550,18 +106466,18 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4675,
+    "total": 4671,
     "statuses": {
       "approved": 3189,
-      "completed": 1116,
+      "completed": 1112,
       "funded": 10,
       "in_progress": 38,
       "ongoing": 311,
       "stalled": 10,
       "unknown": 1
     },
-    "completedPct": 23.9,
-    "approvedPct": 68.4,
+    "completedPct": 23.8,
+    "approvedPct": 68.5,
     "withPhoto": 25,
     "constituencies": 156,
     "provinces": 10
