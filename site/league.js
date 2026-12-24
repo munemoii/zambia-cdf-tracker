@@ -581,6 +581,27 @@ window.CDF_LEAGUE = {
    "rank": 31
   },
   {
+   "council": "Serenje Town Council",
+   "named": 116,
+   "completed": 41,
+   "statusPct": 100,
+   "yearPct": 79,
+   "amountPct": 69,
+   "composite": 82.7,
+   "latest": "2025-11",
+   "constituencies": [
+    {
+     "name": "Muchinga",
+     "slug": "muchinga"
+    },
+    {
+     "name": "Serenje",
+     "slug": "serenje"
+    }
+   ],
+   "rank": 32
+  },
+  {
    "council": "Lumezi Town Council",
    "named": 39,
    "completed": 4,
@@ -595,7 +616,7 @@ window.CDF_LEAGUE = {
      "slug": "lumezi"
     }
    ],
-   "rank": 32
+   "rank": 33
   },
   {
    "council": "Lukulu Town Council",
@@ -610,27 +631,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Lukulu East",
      "slug": "lukulu-east"
-    }
-   ],
-   "rank": 33
-  },
-  {
-   "council": "Serenje Town Council",
-   "named": 116,
-   "completed": 41,
-   "statusPct": 100,
-   "yearPct": 77,
-   "amountPct": 69,
-   "composite": 82.0,
-   "latest": "2025-11",
-   "constituencies": [
-    {
-     "name": "Muchinga",
-     "slug": "muchinga"
-    },
-    {
-     "name": "Serenje",
-     "slug": "serenje"
     }
    ],
    "rank": 34
