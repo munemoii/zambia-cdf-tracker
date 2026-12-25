@@ -2293,16 +2293,17 @@ window.CDF_CARDS = {
    "neverStarted": 2
   },
   "published": {
-   "named": 22,
+   "named": 35,
    "completed": 1,
    "inProgress": 1,
-   "approved": 20,
+   "approved": 33,
    "stalled": 0,
    "notStated": 0,
    "held": 0
   },
   "publishers": [
    "Kalumbila Town Council",
+   "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
    "National Assembly of Zambia"
   ]
  },

@@ -2,8 +2,8 @@
 // Do not edit by hand: update the database, then re-run the generator.
 window.CDF_LEAGUE = {
  "meta": {
-  "totalProjects": 4671,
-  "attributed": 4459,
+  "totalProjects": 4684,
+  "attributed": 4472,
   "unattributed": 212,
   "councils": 113,
   "councilCompleted": 987
@@ -188,6 +188,23 @@ window.CDF_LEAGUE = {
    "rank": 10
   },
   {
+   "council": "Kalumbila Town Council",
+   "named": 34,
+   "completed": 0,
+   "statusPct": 100,
+   "yearPct": 97,
+   "amountPct": 97,
+   "composite": 98.0,
+   "latest": "2026-04-17",
+   "constituencies": [
+    {
+     "name": "Solwezi West",
+     "slug": "solwezi-west"
+    }
+   ],
+   "rank": 11
+  },
+  {
    "council": "Mambwe Town Council",
    "named": 17,
    "completed": 1,
@@ -202,7 +219,7 @@ window.CDF_LEAGUE = {
      "slug": "malambo"
     }
    ],
-   "rank": 11
+   "rank": 12
   },
   {
    "council": "Chililabombwe Municipal Council",
@@ -219,7 +236,7 @@ window.CDF_LEAGUE = {
      "slug": "chililabombwe"
     }
    ],
-   "rank": 12
+   "rank": 13
   },
   {
    "council": "Kasama Municipal Council",
@@ -240,7 +257,7 @@ window.CDF_LEAGUE = {
      "slug": "lukashya"
     }
    ],
-   "rank": 13
+   "rank": 14
   },
   {
    "council": "Mulobezi Town Council",
@@ -255,23 +272,6 @@ window.CDF_LEAGUE = {
     {
      "name": "Mulobezi",
      "slug": "mulobezi"
-    }
-   ],
-   "rank": 14
-  },
-  {
-   "council": "Kalumbila Town Council",
-   "named": 21,
-   "completed": 0,
-   "statusPct": 100,
-   "yearPct": 95,
-   "amountPct": 95,
-   "composite": 96.7,
-   "latest": "2024-10-09",
-   "constituencies": [
-    {
-     "name": "Solwezi West",
-     "slug": "solwezi-west"
     }
    ],
    "rank": 15

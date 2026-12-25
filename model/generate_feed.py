@@ -432,6 +432,8 @@ def main():
     _LG_OVERRIDE = {
         "findglocal (mirror of Luanshya Municipal Council social posts)":
             "Luanshya Municipal Council",
+        "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)":
+            "Kalumbila Town Council",
         "Shangombo Town Council": "Shang'ombo Town Council",
     }
     def _lg_council(pub):

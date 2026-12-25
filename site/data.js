@@ -65566,7 +65566,7 @@ window.CDF_DATA = {
       {
         "name": "North-Western",
         "province": "North-Western",
-        "totalProjects": 454,
+        "totalProjects": 467,
         "fundingYears": {
           "2020": 2,
           "2021": 1,
@@ -65574,9 +65574,9 @@ window.CDF_DATA = {
           "2023": 52,
           "2024": 67,
           "2025": 96,
-          "2026": 41
+          "2026": 54
         },
-        "fundingYearKnown": 323,
+        "fundingYearKnown": 336,
         "constituencies": [
           {
             "name": "Chavuma",
@@ -73619,10 +73619,10 @@ window.CDF_DATA = {
           {
             "name": "Solwezi West",
             "url": "constituencies/solwezi-west.html",
-            "count": 22,
-            "budgetM": 16.59,
+            "count": 35,
+            "budgetM": 30.73,
             "statusCounts": {
-              "approved": 20,
+              "approved": 33,
               "ongoing": 1,
               "completed": 1
             },
@@ -73649,6 +73649,27 @@ window.CDF_DATA = {
                 "fundingYear": 2024
               },
               {
+                "id": 4770,
+                "url": "projects/4770-construction-of-a-1x2-classroom-block-at-kamakechi-primary-school.html",
+                "name": "Construction of a 1x2 Classroom Block at Kamakechi Primary School",
+                "ward": "Kamakechi",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.85,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Approved under the 2026 CDF in Kalumbila Town Council's 'Notification of Approved 2026 CDF Community Projects' (stamped 15 April 2026; the document states PLGO approval), read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook on 17 April 2026 — the council's own website copy could not be reached. The notification's printed total is K27,525,196.30, which its text indicates also covers other CDF components; the 13 community projects listed add up to K14,140,000. This project's amount is as printed against its name. Landed on Caleb's ruling, 25 December 2026.",
+                "source": {
+                  "publisher": "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
+                  "title": "Kalumbila Town Council 'NOTIFICATION OF APPROVED 2026 CDF COMMUNITY PROJECTS' (council-stamped 15 Apr 2026, signed Council Secretary Liyungu B Mungandi, stating PLGO approval of 13 community projects for Solwezi West) — read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook, 17 Apr 2026; the council's own website copy remains unreachable",
+                  "url": "https://www.facebook.com/61576329295442",
+                  "date": "2026-04-17"
+                },
+                "fundingYear": 2026
+              },
+              {
                 "id": 1594,
                 "url": "projects/1594-construction-of-a-1x3-classroom-block-and-rehabilitation-of-5-staff-houses-at-chovwe-primary-school.html",
                 "name": "Construction of a 1x3 Classroom Block and Rehabilitation of 5 Staff Houses at Chovwe Primary School",
@@ -73668,6 +73689,153 @@ window.CDF_DATA = {
                   "date": "2024-10-09"
                 },
                 "fundingYear": 2024
+              },
+              {
+                "id": 4768,
+                "url": "projects/4768-construction-of-a-1x3-classroom-block-at-mukumbi-primary-school.html",
+                "name": "Construction of a 1x3 Classroom Block at Mukumbi Primary School",
+                "ward": "Wanyinwa",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 1.2,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Approved under the 2026 CDF in Kalumbila Town Council's 'Notification of Approved 2026 CDF Community Projects' (stamped 15 April 2026; the document states PLGO approval), read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook on 17 April 2026 — the council's own website copy could not be reached. The notification's printed total is K27,525,196.30, which its text indicates also covers other CDF components; the 13 community projects listed add up to K14,140,000. This project's amount is as printed against its name. Landed on Caleb's ruling, 25 December 2026.",
+                "source": {
+                  "publisher": "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
+                  "title": "Kalumbila Town Council 'NOTIFICATION OF APPROVED 2026 CDF COMMUNITY PROJECTS' (council-stamped 15 Apr 2026, signed Council Secretary Liyungu B Mungandi, stating PLGO approval of 13 community projects for Solwezi West) — read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook, 17 Apr 2026; the council's own website copy remains unreachable",
+                  "url": "https://www.facebook.com/61576329295442",
+                  "date": "2026-04-17"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4776,
+                "url": "projects/4776-construction-of-a-1x3-classroom-block-at-musele-primary-school.html",
+                "name": "Construction of a 1x3 Classroom Block at Musele Primary School",
+                "ward": "Musele",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 1.2,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Approved under the 2026 CDF in Kalumbila Town Council's 'Notification of Approved 2026 CDF Community Projects' (stamped 15 April 2026; the document states PLGO approval), read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook on 17 April 2026 — the council's own website copy could not be reached. The notification's printed total is K27,525,196.30, which its text indicates also covers other CDF components; the 13 community projects listed add up to K14,140,000. This project's amount is as printed against its name. Landed on Caleb's ruling, 25 December 2026.",
+                "source": {
+                  "publisher": "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
+                  "title": "Kalumbila Town Council 'NOTIFICATION OF APPROVED 2026 CDF COMMUNITY PROJECTS' (council-stamped 15 Apr 2026, signed Council Secretary Liyungu B Mungandi, stating PLGO approval of 13 community projects for Solwezi West) — read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook, 17 Apr 2026; the council's own website copy remains unreachable",
+                  "url": "https://www.facebook.com/61576329295442",
+                  "date": "2026-04-17"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4766,
+                "url": "projects/4766-construction-of-a-1x3-classroom-block-at-shikombwe-primary-school.html",
+                "name": "Construction of a 1x3 Classroom Block at Shikombwe Primary School",
+                "ward": "Kibanza",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 1.2,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Approved under the 2026 CDF in Kalumbila Town Council's 'Notification of Approved 2026 CDF Community Projects' (stamped 15 April 2026; the document states PLGO approval), read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook on 17 April 2026 — the council's own website copy could not be reached. The notification's printed total is K27,525,196.30, which its text indicates also covers other CDF components; the 13 community projects listed add up to K14,140,000. This project's amount is as printed against its name. Landed on Caleb's ruling, 25 December 2026.",
+                "source": {
+                  "publisher": "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
+                  "title": "Kalumbila Town Council 'NOTIFICATION OF APPROVED 2026 CDF COMMUNITY PROJECTS' (council-stamped 15 Apr 2026, signed Council Secretary Liyungu B Mungandi, stating PLGO approval of 13 community projects for Solwezi West) — read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook, 17 Apr 2026; the council's own website copy remains unreachable",
+                  "url": "https://www.facebook.com/61576329295442",
+                  "date": "2026-04-17"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4774,
+                "url": "projects/4774-construction-of-a-1x3-classroom-block-at-shinda-primary-school.html",
+                "name": "Construction of a 1x3 Classroom Block at Shinda Primary School",
+                "ward": "Shinda",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 1.2,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Approved under the 2026 CDF in Kalumbila Town Council's 'Notification of Approved 2026 CDF Community Projects' (stamped 15 April 2026; the document states PLGO approval), read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook on 17 April 2026 — the council's own website copy could not be reached. The notification's printed total is K27,525,196.30, which its text indicates also covers other CDF components; the 13 community projects listed add up to K14,140,000. This project's amount is as printed against its name. Landed on Caleb's ruling, 25 December 2026.",
+                "source": {
+                  "publisher": "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
+                  "title": "Kalumbila Town Council 'NOTIFICATION OF APPROVED 2026 CDF COMMUNITY PROJECTS' (council-stamped 15 Apr 2026, signed Council Secretary Liyungu B Mungandi, stating PLGO approval of 13 community projects for Solwezi West) — read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook, 17 Apr 2026; the council's own website copy remains unreachable",
+                  "url": "https://www.facebook.com/61576329295442",
+                  "date": "2026-04-17"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4764,
+                "url": "projects/4764-construction-of-a-maternity-annex-at-kamakechi-rural-health-post.html",
+                "name": "Construction of a Maternity Annex at Kamakechi Rural Health Post",
+                "ward": "Matebo",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 1.68,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Approved under the 2026 CDF in Kalumbila Town Council's 'Notification of Approved 2026 CDF Community Projects' (stamped 15 April 2026; the document states PLGO approval), read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook on 17 April 2026 — the council's own website copy could not be reached. The notification's printed total is K27,525,196.30, which its text indicates also covers other CDF components; the 13 community projects listed add up to K14,140,000. This project's amount is as printed against its name. Landed on Caleb's ruling, 25 December 2026.",
+                "source": {
+                  "publisher": "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
+                  "title": "Kalumbila Town Council 'NOTIFICATION OF APPROVED 2026 CDF COMMUNITY PROJECTS' (council-stamped 15 Apr 2026, signed Council Secretary Liyungu B Mungandi, stating PLGO approval of 13 community projects for Solwezi West) — read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook, 17 Apr 2026; the council's own website copy remains unreachable",
+                  "url": "https://www.facebook.com/61576329295442",
+                  "date": "2026-04-17"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4773,
+                "url": "projects/4773-construction-of-a-maternity-annex-at-mumena-rural-health-centre.html",
+                "name": "Construction of a Maternity Annex at Mumena Rural Health Centre",
+                "ward": "Mumena",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 1.68,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Approved under the 2026 CDF in Kalumbila Town Council's 'Notification of Approved 2026 CDF Community Projects' (stamped 15 April 2026; the document states PLGO approval), read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook on 17 April 2026 — the council's own website copy could not be reached. The notification's printed total is K27,525,196.30, which its text indicates also covers other CDF components; the 13 community projects listed add up to K14,140,000. This project's amount is as printed against its name. Landed on Caleb's ruling, 25 December 2026.",
+                "source": {
+                  "publisher": "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
+                  "title": "Kalumbila Town Council 'NOTIFICATION OF APPROVED 2026 CDF COMMUNITY PROJECTS' (council-stamped 15 Apr 2026, signed Council Secretary Liyungu B Mungandi, stating PLGO approval of 13 community projects for Solwezi West) — read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook, 17 Apr 2026; the council's own website copy remains unreachable",
+                  "url": "https://www.facebook.com/61576329295442",
+                  "date": "2026-04-17"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4765,
+                "url": "projects/4765-construction-of-a-maternity-annex-at-shilenda-rural-health-post.html",
+                "name": "Construction of a Maternity Annex at Shilenda Rural Health Post",
+                "ward": "Shilenda",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 1.68,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Approved under the 2026 CDF in Kalumbila Town Council's 'Notification of Approved 2026 CDF Community Projects' (stamped 15 April 2026; the document states PLGO approval), read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook on 17 April 2026 — the council's own website copy could not be reached. The notification's printed total is K27,525,196.30, which its text indicates also covers other CDF components; the 13 community projects listed add up to K14,140,000. This project's amount is as printed against its name. Landed on Caleb's ruling, 25 December 2026.",
+                "source": {
+                  "publisher": "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
+                  "title": "Kalumbila Town Council 'NOTIFICATION OF APPROVED 2026 CDF COMMUNITY PROJECTS' (council-stamped 15 Apr 2026, signed Council Secretary Liyungu B Mungandi, stating PLGO approval of 13 community projects for Solwezi West) — read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook, 17 Apr 2026; the council's own website copy remains unreachable",
+                  "url": "https://www.facebook.com/61576329295442",
+                  "date": "2026-04-17"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 1578,
@@ -73710,6 +73878,48 @@ window.CDF_DATA = {
                   "date": "2024-10-09"
                 },
                 "fundingYear": 2024
+              },
+              {
+                "id": 4771,
+                "url": "projects/4771-construction-of-a-staff-house-at-chitungu-primary-school.html",
+                "name": "Construction of a Staff House at Chitungu Primary School",
+                "ward": "Chitungu",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.85,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Approved under the 2026 CDF in Kalumbila Town Council's 'Notification of Approved 2026 CDF Community Projects' (stamped 15 April 2026; the document states PLGO approval), read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook on 17 April 2026 — the council's own website copy could not be reached. The notification's printed total is K27,525,196.30, which its text indicates also covers other CDF components; the 13 community projects listed add up to K14,140,000. This project's amount is as printed against its name. Landed on Caleb's ruling, 25 December 2026.",
+                "source": {
+                  "publisher": "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
+                  "title": "Kalumbila Town Council 'NOTIFICATION OF APPROVED 2026 CDF COMMUNITY PROJECTS' (council-stamped 15 Apr 2026, signed Council Secretary Liyungu B Mungandi, stating PLGO approval of 13 community projects for Solwezi West) — read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook, 17 Apr 2026; the council's own website copy remains unreachable",
+                  "url": "https://www.facebook.com/61576329295442",
+                  "date": "2026-04-17"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4767,
+                "url": "projects/4767-construction-of-a-staff-house-at-mumena-primary-school.html",
+                "name": "Construction of a Staff House at Mumena Primary School",
+                "ward": "Musele",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.85,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Approved under the 2026 CDF in Kalumbila Town Council's 'Notification of Approved 2026 CDF Community Projects' (stamped 15 April 2026; the document states PLGO approval), read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook on 17 April 2026 — the council's own website copy could not be reached. The notification's printed total is K27,525,196.30, which its text indicates also covers other CDF components; the 13 community projects listed add up to K14,140,000. This project's amount is as printed against its name. Landed on Caleb's ruling, 25 December 2026.",
+                "source": {
+                  "publisher": "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
+                  "title": "Kalumbila Town Council 'NOTIFICATION OF APPROVED 2026 CDF COMMUNITY PROJECTS' (council-stamped 15 Apr 2026, signed Council Secretary Liyungu B Mungandi, stating PLGO approval of 13 community projects for Solwezi West) — read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook, 17 Apr 2026; the council's own website copy remains unreachable",
+                  "url": "https://www.facebook.com/61576329295442",
+                  "date": "2026-04-17"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 1577,
@@ -74067,6 +74277,69 @@ window.CDF_DATA = {
                   "date": "2024-10-09"
                 },
                 "fundingYear": 2024
+              },
+              {
+                "id": 4769,
+                "url": "projects/4769-rehabilitation-of-a-1x3-classroom-block-at-kiyombo-primary-school.html",
+                "name": "Rehabilitation of a 1x3 Classroom Block at Kiyombo Primary School",
+                "ward": "Kiyombo",
+                "component": "community",
+                "category": "education",
+                "contractor": null,
+                "budgetM": 0.45,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Approved under the 2026 CDF in Kalumbila Town Council's 'Notification of Approved 2026 CDF Community Projects' (stamped 15 April 2026; the document states PLGO approval), read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook on 17 April 2026 — the council's own website copy could not be reached. The notification's printed total is K27,525,196.30, which its text indicates also covers other CDF components; the 13 community projects listed add up to K14,140,000. This project's amount is as printed against its name. Landed on Caleb's ruling, 25 December 2026.",
+                "source": {
+                  "publisher": "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
+                  "title": "Kalumbila Town Council 'NOTIFICATION OF APPROVED 2026 CDF COMMUNITY PROJECTS' (council-stamped 15 Apr 2026, signed Council Secretary Liyungu B Mungandi, stating PLGO approval of 13 community projects for Solwezi West) — read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook, 17 Apr 2026; the council's own website copy remains unreachable",
+                  "url": "https://www.facebook.com/61576329295442",
+                  "date": "2026-04-17"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4772,
+                "url": "projects/4772-rehabilitation-of-a-health-post-at-kalumbila.html",
+                "name": "Rehabilitation of a Health Post at Kalumbila",
+                "ward": "Kalumbila",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.65,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Approved under the 2026 CDF in Kalumbila Town Council's 'Notification of Approved 2026 CDF Community Projects' (stamped 15 April 2026; the document states PLGO approval), read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook on 17 April 2026 — the council's own website copy could not be reached. The notification's printed total is K27,525,196.30, which its text indicates also covers other CDF components; the 13 community projects listed add up to K14,140,000. This project's amount is as printed against its name. Landed on Caleb's ruling, 25 December 2026.",
+                "source": {
+                  "publisher": "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
+                  "title": "Kalumbila Town Council 'NOTIFICATION OF APPROVED 2026 CDF COMMUNITY PROJECTS' (council-stamped 15 Apr 2026, signed Council Secretary Liyungu B Mungandi, stating PLGO approval of 13 community projects for Solwezi West) — read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook, 17 Apr 2026; the council's own website copy remains unreachable",
+                  "url": "https://www.facebook.com/61576329295442",
+                  "date": "2026-04-17"
+                },
+                "fundingYear": 2026
+              },
+              {
+                "id": 4775,
+                "url": "projects/4775-rehabilitation-of-a-maternity-annex-at-mukumbi-rural-health-post.html",
+                "name": "Rehabilitation of a Maternity Annex at Mukumbi Rural Health Post",
+                "ward": "Mukumbi",
+                "component": "community",
+                "category": "health",
+                "contractor": null,
+                "budgetM": 0.65,
+                "status": "approved",
+                "completionPct": null,
+                "photo": null,
+                "note": "Approved under the 2026 CDF in Kalumbila Town Council's 'Notification of Approved 2026 CDF Community Projects' (stamped 15 April 2026; the document states PLGO approval), read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook on 17 April 2026 — the council's own website copy could not be reached. The notification's printed total is K27,525,196.30, which its text indicates also covers other CDF components; the 13 community projects listed add up to K14,140,000. This project's amount is as printed against its name. Landed on Caleb's ruling, 25 December 2026.",
+                "source": {
+                  "publisher": "Kalumbila Community Radio 96.9FM (mirror of Kalumbila Town Council's approved 2026 CDF notification)",
+                  "title": "Kalumbila Town Council 'NOTIFICATION OF APPROVED 2026 CDF COMMUNITY PROJECTS' (council-stamped 15 Apr 2026, signed Council Secretary Liyungu B Mungandi, stating PLGO approval of 13 community projects for Solwezi West) — read from photographs of the document posted by Kalumbila Community Radio 96.9FM on Facebook, 17 Apr 2026; the council's own website copy remains unreachable",
+                  "url": "https://www.facebook.com/61576329295442",
+                  "date": "2026-04-17"
+                },
+                "fundingYear": 2026
               },
               {
                 "id": 1822,
@@ -106145,7 +106418,7 @@ window.CDF_DATA = {
         ]
       }
     ],
-    "totalProjects": 4671,
+    "totalProjects": 4684,
     "fundingYears": {
       "2020": 2,
       "2021": 11,
@@ -106153,9 +106426,9 @@ window.CDF_DATA = {
       "2023": 484,
       "2024": 710,
       "2025": 1250,
-      "2026": 722
+      "2026": 735
     },
-    "fundingYearKnown": 3782
+    "fundingYearKnown": 3795
   },
   "people": {
     "bursaries": [
@@ -106307,12 +106580,12 @@ window.CDF_DATA = {
       },
       {
         "name": "North-Western",
-        "tracked": 454,
+        "tracked": 467,
         "completed": 58,
         "underway": 12,
-        "approved": 382,
+        "approved": 395,
         "other": 2,
-        "completedPct": 12.8,
+        "completedPct": 12.4,
         "ruralPct": 58.3,
         "urbanPct": 41.7
       },
@@ -106415,9 +106688,9 @@ window.CDF_DATA = {
       {
         "label": "In between",
         "provinces": 1,
-        "projects": 454,
+        "projects": 467,
         "completed": 58,
-        "pct": 12.8
+        "pct": 12.4
       }
     ],
     "typeMix": [
@@ -106466,9 +106739,9 @@ window.CDF_DATA = {
     ]
   },
   "record": {
-    "total": 4671,
+    "total": 4684,
     "statuses": {
-      "approved": 3189,
+      "approved": 3202,
       "completed": 1112,
       "funded": 10,
       "in_progress": 38,
@@ -106476,8 +106749,8 @@ window.CDF_DATA = {
       "stalled": 10,
       "unknown": 1
     },
-    "completedPct": 23.8,
-    "approvedPct": 68.5,
+    "completedPct": 23.7,
+    "approvedPct": 68.6,
     "withPhoto": 25,
     "constituencies": 156,
     "provinces": 10
