@@ -1024,7 +1024,7 @@ window.CDF_CARDS = {
    "approved": 0,
    "stalled": 0,
    "notStated": 0,
-   "held": 1
+   "held": 22
   },
   "publishers": [
    "Kasenengwa Town Council"
